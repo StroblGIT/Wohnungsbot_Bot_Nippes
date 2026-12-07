@@ -152,5 +152,68 @@
   },
   "duplicates": 3,
   "active": 20
+ },
+ {
+  "ts": "2026-12-07T22:56:05+00:00",
+  "sources": {
+   "manual": {
+    "ok": true,
+    "found": 1,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "ksk": {
+    "ok": true,
+    "found": 77,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "sparkasse": {
+    "ok": true,
+    "found": 120,
+    "kept": 20,
+    "new": 0,
+    "updated": 20
+   },
+   "engelvoelkers": {
+    "ok": true,
+    "found": 11,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonpoll": {
+    "ok": true,
+    "found": 29,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "ohnemakler": {
+    "ok": true,
+    "found": 192,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "gag": {
+    "ok": true,
+    "found": 1,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zvg": {
+    "ok": true,
+    "found": 9,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   }
+  },
+  "duplicates": 3,
+  "active": 20
  }
 ]

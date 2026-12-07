@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:08:14+00:00",
+ "updated": "2026-12-07T22:58:17+00:00",
  "listings": [
   {
    "source": "sparkasse",
@@ -25,7 +25,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/0/a/e/7/0ae77254-f5a8-4e43-a856-c6b9273afdd5.jpg?ci_seal=bc51eca485f5c2b6b2b2b023a39adc123636bb42",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "ohnemakler:375432",
    "flags": [
@@ -58,7 +58,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/2/1/1/8/211828d7-8207-4a7a-bd32-0af88b0c5062.jpg?ci_seal=e51c266117a3ef66c6ef6e5f2682f979a342c6ff",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "sparkasse:FID-F14-250-681",
    "flags": [],
@@ -89,7 +89,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/3/a/f/a/3afabfd4-37f8-4905-b072-a8a5ce5f1da7.jpg?ci_seal=e6602e04ac2f532d88c29f00c6a67e1b39ba8ba8",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "manual:is24-173040518",
    "flags": [
@@ -122,7 +122,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/4/3/2/a/432ad7d2-daa8-41ff-8cea-db0a97ec61a6.jpg?ci_seal=d1c46b402f6edf65cf6e9d005bf0471215d30bf3",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -155,7 +155,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/d/e/b/3/deb3b256-fba3-48c8-b110-d50033a804bf.jpg?ci_seal=adc888887c40b35cf3bd614b48735be41a987f76",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -188,7 +188,7 @@
    "description": "Sparkassen-Partnerangebot",
    "image_url": "https://portal.fio.de/cdn/media/apiv1?token=oJ7SUzC-2fMDVHXe6uMYnNBgt-2bhLtqYQFZvCECW3y9RydFr8yQa20FEJ4E9l7myYmw",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [],
@@ -219,7 +219,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/8/3/d/4/83d4b3ab-3133-4825-8d7c-45429bb8bd1d.jpg?ci_seal=e3fb465a125af4fde1c94a69581fe5dcf1296538",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [],
@@ -250,7 +250,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/1/1/e/5/11e5384d-f38f-4d77-b6f6-8a30065b8b2f.jpg?ci_seal=d153f38cdfae149ff5239ef1a8bbb1a5d35737fb",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -283,7 +283,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/c/b/e/3/cbe3306e-c2ad-4939-b78d-bde4e0c3bf0e.jpg?ci_seal=361be39d544f8e8c234672937ffe8e75184a2ba7",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [],
@@ -314,7 +314,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/e/e/2/7/ee27dd18-35cf-4f9b-b422-5dddf5f0391f.jpg?ci_seal=d9e71327f464ef068f7e632bf5bd91be57028ca1",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -347,7 +347,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/0/6/6/9/066916c2-553a-4bbe-83da-3710ace78b17.jpg?ci_seal=d601cc51ebb33252437cc7ad1ec97bf1a05e8a7e",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [],
@@ -378,7 +378,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/5/c/d/e/5cde3a43-ef4c-4974-9cc2-f854ed6c2b6b.jpg?ci_seal=af8de3d1f8d548fee081f55eaa37850a3c66c497",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -412,7 +412,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/8/5/4/a/854a1eb1-f095-4aad-a39d-362e4a7aabb2.jpg?ci_seal=d5f0feee6b6b97643ecf41ce550901afbcd2e470",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -445,7 +445,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/8/3/4/4/83440f32-9beb-4cd2-a336-ee6217992fd7.jpg?ci_seal=d6005437549d90ba7211f345023408b071bf1eea",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -480,7 +480,7 @@
    "description": "Sparkassen-Partnerangebot",
    "image_url": "https://portal.fio.de/cdn/media/apiv1?token=oJ7SUzC-2fMDVHXe6uMYnNBvMs4jgNDCWaWQcX-2fUYeVf-2bZuKAHD7XkqPFoP-2fECpcmy",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -513,7 +513,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/5/7/b/d/57bdadab-1be4-439f-b8ef-68e0b9765c4b.png?ci_seal=03292f6ab4092183d8683b8a2b753739202b2501",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -547,7 +547,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/e/2/d/8/e2d8b5d7-cce2-4636-a80c-4035ecf60b97.jpg?ci_seal=0e9c32c9c65aa687fdba8d7457e72da9130bb019",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -581,7 +581,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/0/b/a/1/0ba17e29-8e0a-4d73-80e2-9f618b4a8b29.jpg?ci_seal=557abf25dcf58d931f81ad5a3be7a1bb22bff73e",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -615,7 +615,7 @@
    "description": "immowelt-Kooperationsangebot",
    "image_url": "https://cdnihddipa.cloudimg.io/6/b/7/1/6b711f5b-a03d-4a06-b290-c775b1f6221c.jpg?ci_seal=2c06f856771714d1242fb466bcbd3faa1ce232df",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -648,7 +648,7 @@
    "description": "Sparkassen-Partnerangebot",
    "image_url": "https://portal.fio.de/cdn/media/apiv1?token=V5m5mbMRlTcUqpuAbFcBB8Gk2ubQMQUDwJCofncYOrmRs68UIIh2rpM9rm-2f-2bl2ku",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -681,7 +681,7 @@
    "description": "",
    "image_url": "",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -715,7 +715,7 @@
    "description": "",
    "image_url": "",
    "first_seen": "2026-12-07T22:02:34+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
@@ -748,7 +748,7 @@
    "description": "",
    "image_url": "",
    "first_seen": "2026-12-07T21:38:43+00:00",
-   "last_seen": "2026-12-07T22:06:08+00:00",
+   "last_seen": "2026-12-07T22:56:05+00:00",
    "active": true,
    "duplicate_of": "",
    "flags": [
