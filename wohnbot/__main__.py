@@ -1,0 +1,94 @@
+"""CLI: python -m wohnbot run [--dry-run] [--only quelle1,quelle2]"""
+from __future__ import annotations
+
+import argparse
+import logging
+import sys
+import traceback
+
+from . import dedup, store
+from .config import load_config
+from .filter import enrich_from_text, evaluate
+from .sources import REGISTRY, Http
+
+log = logging.getLogger("wohnbot")
+
+
+def run(dry_run: bool = False, only: list[str] | None = None) -> int:
+    cfg = load_config()
+    crit = cfg["criteria"]
+    http = Http(cfg)
+    listings = store.load_listings()
+    ts = store.now_iso()
+    run_info: dict = {"ts": ts, "sources": {}}
+    failures = 0
+
+    names = [s for s in cfg.get("sources", []) if not only or s in only]
+    for name in names:
+        fetch = REGISTRY.get(name)
+        if fetch is None:
+            log.error("Unbekannte Quelle: %s", name)
+            run_info["sources"][name] = {"ok": False, "error": "unbekannte Quelle"}
+            failures += 1
+            continue
+        try:
+            raw = fetch(cfg, http)
+        except Exception as e:  # eine kaputte Quelle darf den Lauf nicht stoppen
+            log.error("Quelle %s fehlgeschlagen: %s", name, e)
+            log.debug(traceback.format_exc())
+            run_info["sources"][name] = {"ok": False, "error": f"{type(e).__name__}: {e}"[:300]}
+            failures += 1
+            continue
+
+        kept, rejected = [], []
+        for lst in raw:
+            enrich_from_text(lst)
+            v = evaluate(lst, crit)
+            lst.flags = list(dict.fromkeys(lst.flags + v.flags))  # Quellen-Flags behalten
+            (kept if v.keep else rejected).append((lst, v))
+
+        log.info("%-22s %3d gefunden, %3d passen", name, len(raw), len(kept))
+        if dry_run:
+            for lst, v in kept:
+                print(f"  + {lst.kind:6} {lst.price or '?':>9} € {lst.sqm or '?':>5} m² "
+                      f"{lst.rooms or '?':>3} Zi  {lst.title[:60]}  [{', '.join(v.flags)}]")
+            for lst, v in rejected:
+                print(f"  - {lst.title[:60]}  ({'; '.join(v.reasons)})")
+        new, upd = store.merge(listings, [l for l, _ in kept], name, ts)
+        run_info["sources"][name] = {
+            "ok": True, "found": len(raw), "kept": len(kept), "new": new, "updated": upd,
+        }
+
+    dupes = dedup.mark_duplicates(listings)
+    run_info["duplicates"] = dupes
+    run_info["active"] = sum(1 for l in listings.values() if l.active and not l.duplicate_of)
+
+    if dry_run:
+        log.info("Dry-run: nichts gespeichert. Aktiv: %d, Duplikate: %d", run_info["active"], dupes)
+    else:
+        store.save_listings(listings)
+        store.append_run(run_info)
+        log.info("Gespeichert. Aktiv: %d, Duplikate: %d", run_info["active"], dupes)
+
+    # Exit-Code 0, solange nicht ALLE Quellen ausgefallen sind
+    return 1 if names and failures == len(names) else 0
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(prog="wohnbot")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="Alle Quellen abfragen")
+    r.add_argument("--dry-run", action="store_true", help="nichts speichern, Treffer anzeigen")
+    r.add_argument("--only", help="kommagetrennte Quellennamen")
+    r.add_argument("-v", "--verbose", action="store_true")
+    a = p.parse_args()
+    logging.basicConfig(
+        level=logging.DEBUG if a.verbose else logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S",
+    )
+    if a.cmd == "run":
+        sys.exit(run(dry_run=a.dry_run, only=a.only.split(",") if a.only else None))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,62 @@
+# Suchkriterien für den Wohnungs-Bot Köln-Nippes
+# Stand: Kriterien-Interview 2026-12-07
+
+criteria:
+  # Stadtteil Nippes. PLZ 50733 ist der Kern; 50735/50739 nur, wenn der
+  # Stadtteil ausdrücklich "Nippes" genannt wird (sonst Riehl/Niehl/Bilderstöckchen).
+  districts: ["nippes"]
+  postcodes_core: ["50733"]
+  postcodes_partial: ["50735", "50739"]
+  # Anzeigen ohne jede Lageangabe (stadtweite Quellen, nur "Köln") verwerfen?
+  # false = verwerfen (weniger Rauschen), true = behalten mit Hinweis "Lage?"
+  keep_unknown_location: false
+
+  rooms_min: 2
+  rooms_max: 4.5        # 4,5 Zimmer zählen noch als "bis 4"
+  sqm_min: 70
+
+  rent:
+    enabled: true
+    max_warm: 2300      # € warm/Monat
+    # Wenn nur die Kaltmiete bekannt ist: warm ≈ kalt + sqm * nebenkosten_per_sqm
+    nebenkosten_per_sqm: 3.5
+
+  buy:
+    enabled: true
+    max_price: 700000   # € ohne Nebenkosten
+
+  # Harte Filter: Treffer ohne diese Punkte werden verworfen,
+  # aber nur, wenn die Quelle die Angabe sicher liefert (unbekannt = behalten + markieren).
+  must:
+    outdoor_space: true        # Balkon / Terrasse / Loggia / Garten
+    elevator_from_floor: 3     # ab dem 3. OG Aufzug Pflicht
+
+  # Pluspunkte, nur Markierung im Dashboard
+  nice_to_have:
+    - altbau
+    - neubau_oder_effizient    # Baujahr >= 2000 oder Energieklasse A+/A/B/C
+    - stellplatz
+
+  offer_types:
+    makler: true
+    genossenschaft: true
+    zwangsversteigerung: true
+    exclude_wbs: true          # Wohnungen mit WBS-Pflicht ausschließen
+
+# Höflichkeit beim Abrufen
+http:
+  user_agent: "wohnungsbot-nippes/0.1 (private Wohnungssuche; low-frequency)"
+  delay_seconds: 3
+  timeout_seconds: 30
+
+# Aktive Quellen (Adapter in wohnbot/sources/). Reihenfolge = Abrufreihenfolge.
+# Bewusst NICHT dabei: ImmoScout24, Immowelt, Kleinanzeigen (Nutzungsbedingungen verbieten Scraper).
+sources:
+  - manual          # data/manual.yaml (z. B. ImmoScout24-Links)
+  - ksk             # KSK-Immobilien (Kreissparkasse Köln), JSON-API
+  - sparkasse       # immobilien.sparkasse.de, Umkreis 2 km um Nippes
+  - engelvoelkers   # Engel & Völkers Köln (nur Kauf)
+  - vonpoll         # Von Poll Köln
+  - ohnemakler      # Ohne-Makler.net Köln (privat)
+  - gag             # GAG (städtisch, Miete)
+  - zvg             # Zwangsversteigerungen Amtsgericht Köln

@@ -1,0 +1,433 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="de" lang="de">
+    <head>
+        <title>Justizportal - Verfahren</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+        <meta content="Justizportal des Bundes und der Länder" name="DC.Description" />
+        <meta content="Referat Öffentlichkeitsarbeit" name="DC.Author" />
+        <meta content="Justizportal des Bundes und der Länder" name="DC.Page-topic" />
+	
+	<meta content="noindex,nofollow,nosnippet,noarchive,noodp" name="Robots" />
+
+        <link href="mailto:redaktion@justiz.de" title="Mail" rel="author" />
+        <link href="https://justiz.de/Uebersicht.php" title="Inhaltsverzeichnis" rel="contents" />
+        <link href="https://justiz.de/index.php" title="Startseite" rel="start" />
+        <link href="https://justiz.de/Impressum.php" title="Impressum" rel="copyright" />
+        <link href="https://justiz.de/index.php#suchzeile" title="Suchen" rel="search" />
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<LINK title=Basis-Stylesheet href="images/basis.css" type=text/css rel=stylesheet >
+
+    </head>
+
+<SCRIPT>
+function blaettern(nseite,nl,nr,norder_by,ndesc)
+{
+
+var seite='';
+var l='';
+var r='';
+var all='1';
+var order_by='';
+var desc='';
+
+
+//alert(seite+'-'+l+'-'+r+'-'+order_by+'-'+desc);
+
+//dropdown -> alle
+if(nseite=='all'){
+	var URL='index.php?button=Suchen&all=1';
+	//return location.replace(URL);
+ 	document.form_sucheZvg.action=URL;
+	document.form_sucheZvg.submit();
+return;
+}
+//dorpdown menue
+if(nl==-1 && nr==-1 && norder_by==-1 && ndesc==-1){
+        x=nseite.split("-");
+ 	var URL='index.php?button=Suchen&seite='+x[0]+'&l='+x[1]+'&r='+x[2]+'&order_by='+order_by+'&desc='+desc;
+//	return location.replace(URL);
+ 	document.form_sucheZvg.action=URL;
+        document.form_sucheZvg.submit();
+return;
+}
+//sortieren, nicht blaettern
+if(norder_by!=-1){
+ 	var URL='index.php?button=Suchen&seite='+seite+'&l='+l+'&r='+r+'&all='+all+'&order_by='+norder_by+'&desc='+ndesc+'';
+//return location.replace(URL);
+ 	document.form_sucheZvg.action=URL;
+        document.form_sucheZvg.submit();
+return;
+
+}
+var URL='index.php?button=Suchen&seite='+nseite+'&l='+nl+'&r='+nr+'&all='+all+'&order_by='+norder_by+'&desc='+ndesc;
+//return location.replace(URL);
+ document.form_sucheZvg.action=URL;
+        document.form_sucheZvg.submit();
+
+
+}
+</SCRIPT>
+
+    <body>
+        <!-- Kopfbereich -->
+        <a name="top"></a>
+        <a href="https://justiz.de/" aria-label="Link zur Startseite"><img src="images/justitia.gif" aria-label="Link zur Startseite" alt="Justitia auf Deutschlandkarte" id="logo" height="132" width="160"></a>
+        <h1 id="kopf">Zwangsversteigerungstermine</h1>
+        <div id="micronavi" ><!-- Micronavi -->
+        Sie sind hier:
+            <ul>
+                <li><a href="index.php?button=Termine suchen"><span class=pfeil>&gt;</span>Termine suchen</a></li>            </ul>
+        </div><!-- ende Micronavi -->
+
+
+
+        <!-- Ende Kopfbereich -->
+
+<div id="container"><!-- Container -->
+<div id="navi" class="noprint"> <!-- Navigation linke Seite -->
+            <ul class="hinterlegt"> 
+		<li><a aria-label='Termine suchen' href='index.php?button=Termine suchen'
+					 >Termine suchen</a></li>
+		
+		 <li><a aria-label='&Uuml;bersicht' href='index.php?button=Uebersicht'
+                                         >&Uuml;bersicht</a></li>
+
+		 <li><a aria-label='Hinweise fuer Bieter' href='index.php?button=Hinweise fuer Bieter'
+                                         >Hinweise f&uuml;r Bieter</a></li>
+
+		 <!--li><a aria-label='Bieter Handbuch' href='index.php?button=handbuch&sess_clean=1' target=_blanc
+                                         >Bieter Handbuch</a></li-->
+
+		 <li><a aria-label='Bieter Handbuch' href='index.php?button=Bieter Handbuch'
+                                         >Bieter Handbuch</a></li>
+            </ul>
+            <ul class="binnennavi">
+                <li><a aria-label='Startseite' href="index.php?button=Startseite" title="Startseite">Startseite</a></li>
+                <li><a aria-label='Impressum' href="index.php?button=Impressum">Impressum</a></li>
+                <li><a aria-label='Rechtliche Hinweise' href="https://justiz.de/datenschutz/index.php" target=_blank>Rechtliche Hinweise</a></li>
+    		<li><a aria-label='Kontakt' href="index.php?button=Kontakt">Kontakt</a></li>
+            </ul>
+                <div id="zusatznavi">
+
+</div>
+
+            <form action="https://justiz.de/suchergebnis/index.php" method="get"><label class="small" for="query">Suche</label><br>
+                <input name="q" id="suchzeile" type="text"><input src="images/lupe.gif" aria-label='Suche' type="image">
+            </form>
+        </div> <!-- Ende Navigation -->
+
+        <div id="inhalt"><!-- Inhalt main -->
+                
+<nobr><H2>Alle Termine, Insgesamt 21</h2>
+
+<!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->
+
+
+<button aria-label='Suche Ã¤ndern' style='float: inline-end;' onClick="document.form_sucheZvg.action='index.php?button=Termine suchen';document.form_sucheZvg.submit();">Suche Ã¤ndern</button></nobr>
+<form name=form_sucheZvg method=post>
+<input type=hidden name=ger_name value='KÃ¶ln'>
+<input type=hidden name=order_by value='2'>
+<input type=hidden name=land_abk value='nw'>
+<input type=hidden name=ger_id value='R3306'>
+<input type=hidden name=az1 value=''>
+<input type=hidden name=az2 value=''>
+<input type=hidden name=az3 value=''>
+<input type=hidden name=az4 value=''>
+<input type=hidden name=art value=''>
+<input type=hidden name=obj value=''>
+<input type=hidden name=str value=''>
+<input type=hidden name=hnr value=''>
+<input type=hidden name=plz value=''>
+<input type=hidden name=ort value=''>
+<input type=hidden name=ortsteil value=''>
+<input type=hidden name=vtermin value=''>
+<input type=hidden name=btermin value=''>
+<!--Seiten zum Blaettern-->
+		<table border=1><tr><td><SELECT  size=1  onChange="blaettern(this.options[this.selectedIndex].value,'-1','-1','-1','-1')"><OPTION VALUE="1-1-11" SELECTED>1-3</option><OPTION VALUE="all" SELECTED>alle</option></SELECT></td><td></td></tr></table>
+		<!--Seiten zum Blaettern Ende--><table border=0>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169119&land_abk=nw>
+		<nobr>0092 K 0023/2024&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 08-10-2026 10:32)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Einfamilienhaus<!--Lage--->:</strong> Pescher Str. 10, 50765 KÃ¶ln, Esch/Auweiler</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>825.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 09. Dezember 2026, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=380823&zvg_id=169119 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.21 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169118&land_abk=nw>
+		<nobr>0093 K 0012/2024&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 08-10-2026 09:05)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> Am Morsdorfer Hof 4, Vincenz-Statz-Str. 7, 50935 KÃ¶ln, Braunsfeld</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>1.110.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 14. Dezember 2026, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=380818&zvg_id=169118 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.52 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169302&land_abk=nw>
+		<nobr>0093 K 0065/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 29-10-2026 07:33)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Kfz-Stellplatz, Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> Guntherstr. Wh 56, 51147 KÃ¶ln, Wahnheide</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>167.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 11. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381410&zvg_id=169302 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>71.72 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169406&land_abk=nw>
+		<nobr>0092 K 0045/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 06-11-2026 14:46)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Garage, Doppelhaush&auml;lfte<!--Lage--->:</strong> Butterblumenweg 34, 50999 KÃ¶ln, Rodenkirchen</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>1.100.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Dienstag, 12. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381758&zvg_id=169406 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.93 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169145&land_abk=nw>
+		<nobr>0093 K 0070/2024&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 13-10-2026 08:52)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Mehrfamilienhaus, Reihenhaus<!--Lage--->:</strong> RÃ¶srather StraÃŸe 152, 154, 51107 KÃ¶ln, Ostheim</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>762.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 13. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=380904&zvg_id=169145 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.35 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169309&land_abk=nw>
+		<nobr>0093 K 0083/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 29-10-2026 09:42)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Mehrfamilienhaus, Reihenhaus<!--Lage--->:</strong> GiselherstraÃŸe 14, 50739 KÃ¶ln, Mauenheim</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>451.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 18. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381436&zvg_id=169309 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.97 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169289&land_abk=nw>
+		<nobr>0093 K 0021/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 28-10-2026 09:36)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Dreifamilienwohnhaus<!--Lage--->:</strong> Thurner Heide 2, 51069 KÃ¶ln, DellbrÃ¼ck</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>649.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 25. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381365&zvg_id=169289 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.15 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169616&land_abk=nw>
+		<nobr>0092 K 0055/2024&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 30-11-2026 09:56)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>sonstiges Teileigentum (z.B. Keller, Hobbyraum)<!--Lage--->:</strong> ZehnthofstraÃŸe 44, 51107 KÃ¶ln, Ostheim</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>98.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Dienstag, 26. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382463&zvg_id=169616 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.41 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169270&land_abk=nw>
+		<nobr>0093 K 0009/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 26-10-2026 12:02)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Mehrfamilienhaus, Einfamilienhaus<!--Lage--->:</strong> RÃ¶srather Str. 665, 51107 KÃ¶ln, Rath/Heumar</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>525.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 27. Januar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381296&zvg_id=169270 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.2 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169332&land_abk=nw>
+		<nobr>0093 K 0011/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 02-11-2026 09:18)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>unbebautes GrundstÃ¼ck / Weg<!--Lage--->:</strong> FauststraÃŸe 98, 51145 KÃ¶ln, Urbach</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>48.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 01. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381501&zvg_id=169332 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>71.27 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169244&land_abk=nw>
+		<nobr>0093 K 0010/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 22-10-2026 09:55)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> Paulshofstr. 2, 50767 KÃ¶ln, Pesch</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>230.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 10. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381218&zvg_id=169244 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.75 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169626&land_abk=nw>
+		<nobr>0092 K 0012/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 30-11-2026 13:05)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Reihenhaus, Garage, Miteigentumsanteil am Erbbaurecht  des umbauten MÃ¼llltonnenplatzes<!--Lage--->:</strong> Karl-Begas-StraÃŸe 20, 50939 KÃ¶ln, Klettenberg</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>405.500,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 10. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382496&zvg_id=169626 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.77 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169307&land_abk=nw>
+		<nobr>0093 K 0075/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 29-10-2026 08:48)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Eigentumswohnung (1 bis 2 Zimmer)<!--Lage--->:</strong> KrÃ¶ver StraÃŸe 4, 50969 KÃ¶ln, Zollstock</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>230.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 15. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381428&zvg_id=169307 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.64 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169670&land_abk=nw>
+		<nobr>0092 K 0034/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 02-12-2026 11:47)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Kfz-Stellplatz (Tiefgarage), Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> Rodderweg 48, 50999 KÃ¶ln, SÃ¼rth</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>215.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Dienstag, 16. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382627&zvg_id=169670 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.94 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169340&land_abk=nw>
+		<nobr>0093 K 0049/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 02-11-2026 13:04)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Garage, Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> EtzelstraÃŸe 231, 233, 50739 KÃ¶ln, Longerich</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>206.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 17. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381533&zvg_id=169340 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>75.67 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169359&land_abk=nw>
+		<nobr>0092 K 0139/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 03-11-2026 11:23)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Eigentumswohnung (3 bis 4 Zimmer)<!--Lage--->:</strong> Paul-LÃ¶be-Weg 4, 50769 KÃ¶ln, Seeberg</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>184.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 22. Februar 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381595&zvg_id=169359 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.39 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169355&land_abk=nw>
+		<nobr>0093 K 0081/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 03-11-2026 09:38)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Einfamilienhaus mit Anbau<!--Lage--->:</strong> Andersenstr. 19, 51067 KÃ¶ln, Holweide</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>140.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 01. MÃ¤rz 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381584&zvg_id=169355 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>74.55 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169445&land_abk=nw>
+		<nobr>0093 K 0070/2022&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 12-11-2026 10:39)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Garage, Eigentumswohnung (ab 5 Zimmer), Einfamilienhaus<!--Lage--->:</strong> LÃ¶nsstraÃŸe 31, 50858 KÃ¶ln, Weiden</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>840.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Mittwoch, 03. MÃ¤rz 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=381877&zvg_id=169445 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.93 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169570&land_abk=nw>
+		<nobr>0093 K 0082/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 25-11-2026 09:24)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Eigentumswohnung (1 bis 2 Zimmer)<!--Lage--->:</strong> Vincenzstr. 13, 51065 KÃ¶ln, MÃ¼lheim</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>190.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 08. MÃ¤rz 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382314&zvg_id=169570 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>72.16 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169569&land_abk=nw>
+		<nobr>0093 K 0052/2024&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 25-11-2026 08:42)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Garage, Doppelhaush&auml;lfte<!--Lage--->:</strong> Hauptstr. 93 i, 51143 KÃ¶ln, ZÃ¼ndorf</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>530.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 12. April 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382309&zvg_id=169569 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.93 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr>   <!--Aktenzeichen--->
+		<TR><TD vAlign=top align=left ><nobr>Aktenzeichen&nbsp;&nbsp;</nobr></td><td vAlign=center align=left><strong>
+		<a aria-label='Zwangsversteigerung Detailansicht' target=blank_ href=index.php?button=showZvg&zvg_id=169651&land_abk=nw>
+		<nobr>0093 K 0094/2025&nbsp;(Detailansicht)</nobr></a></strong>&nbsp;</td>
+		<TD vAlign=top align=right ><nobr>(letzte Aktualisierung 01-12-2026 13:42)</nobr></td></tr>
+		<!--Amtsgericht--->
+		<TR><TD vAlign=top align=left >Amtsgericht</td><td vAlign=center align=left  colspan=2><strong>KÃ¶ln in Nordrhein-Westfalen</strong></td></tr>
+		<TR ><TD vAlign=top align=left >Objekt/Lage</td><td vAlign=center align=left colspan=2><strong>Wohn-/Gesch&auml;ftshaus<!--Lage--->:</strong> Olpener Str. 128, 51103 KÃ¶ln, HÃ¶henberg</td></tr>
+  		<TR><TD vAlign=top align=left ><nobr>Verkehrswert in &#128;&nbsp;</nobr></td><td vAlign=center align=left  colspan=2><strong>510.000,00 â‚¬</strong></td></tr>
+		<TR><TD vAlign=top align=left >Termin</td><td vAlign=center align=left  
+				colspan=2>Montag, 19. April 2027, 10:00 Uhr</td></tr><tr><td></td><td align=left colspan=2><a aria-label='Amtliche Bekanntmachung' target=_blank href="?button=showAnhang&land_abk=nw&file_id=382574&zvg_id=169651 "/>Amtliche Bekanntmachung</a><img src=images/pdf.gif class=icon alt='PDF-Dokument, Ã¶ffnet neues Browserfenster' height=18 width=18>
+<span class=kleinereSchrift>73.79 kB</span>
+</td></tr><tr><td  colspan=3><hr></td></tr></table>
+<!--Zwangsversteigerungen Ende--></table>
+<nobr><H3>Alle Termine, Insgesamt 21</h3><!--
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->
+<button aria-label='Suche Ã¤ndern' style='float: inline-end;' onClick="document.form_sucheZvg.action='index.php?button=Termine suchen';document.form_sucheZvg.submit();">Suche Ã¤ndern</button></h3></nobr>
+<!--Seiten zum Blaettern-->
+		<table border=1><tr><td><SELECT  size=1  onChange="blaettern(this.options[this.selectedIndex].value,'-1','-1','-1','-1')"><OPTION VALUE="1-1-11" SELECTED>1-3</option><OPTION VALUE="all" SELECTED>alle</option></SELECT></td><td></td></tr></table>
+		<!--Seiten zum Blaettern Ende--></form>        </div><!-- ende Inhalt main -->
+
+         <div id="addinfo"><!-- ende Addinfo -->
+            <h3>Weitere Infos</h3>
+            <ul>
+                <li class="publication"><a aria-label='Justizportal des Bundes und der L&auml;nder' target=_blank  href="https://justiz.de">Justizportal des Bundes und der L&auml;nder</a></li>
+                <li class="publication"><a aria-label='Gemeinsames Registerportal der L&auml;nder' target=_blank  href="http://www.handelsregister.de">Gemeinsames Registerportal der L&auml;nder</a></li>
+                <!-- li class="publication"><a target=_blank  href="Zustaendigkeitsliste.pdf">Liste der zust&auml;ndigen Registrierungsbeh&ouml;rden</a></li -->
+                <!-- li class="publication"><a  href="index.php?button=Antragsformulare&sess_clean=1">Antragsformulare</a></li-->
+            </ul>
+        </div><!-- ende Addinfo -->
+
+<div class="screen" id="footer"><!-- Footer -->
+             <p><nobr><a href="javascript:window.print()" aria-label='Seite drucken' >Seite drucken</a>&nbsp;.&nbsp;<a href="#inhalt" aria-label='zum Anfang'>zum Anfang</a></nobr></p>
+        </div><!-- Ende Footer -->
+
+ </div><!-- ende Container -->
+
+    </body>
+</html>
+

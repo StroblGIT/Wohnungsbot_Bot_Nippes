@@ -1,0 +1,4 @@
+# Einheitlich LF: Der Bot läuft auf Linux (GitHub Actions) und committet data/ selbst.
+* text=auto eol=lf
+*.png binary
+*.jpg binary

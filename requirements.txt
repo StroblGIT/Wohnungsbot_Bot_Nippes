@@ -1,0 +1,4 @@
+# Für Streamlit Community Cloud (Dashboard) und lokale Entwicklung
+-r requirements-bot.txt
+streamlit>=1.40
+pandas>=2.2

@@ -1,0 +1,14 @@
+# Manuell erfasste Anzeigen (z. B. von ImmoScout24 / Immowelt).
+# Pflicht: url. Alles andere so weit bekannt. Unbekannte Merkmale weglassen.
+# kind: miete | kauf | versteigerung     price_type: kauf | warm | kalt
+
+- url: https://www.immobilienscout24.de/expose/173040518
+  title: "4-Zimmer-Eigentumswohnung, 100 m², Nippes"
+  kind: kauf
+  price: 565000
+  rooms: 4
+  sqm: 100
+  postcode: "50733"
+  district: Nippes
+  address: "50733 Köln-Nippes"
+  added: 2026-12-07
