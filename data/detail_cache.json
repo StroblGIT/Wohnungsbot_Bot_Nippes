@@ -1,4 +1,10 @@
 {
+ "kampmeyer:10056": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "postcode": "51503",
+  "sqm": 83.0
+ },
  "kampmeyer:10060": {
   "_type": "Etagenwohnung",
   "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
@@ -19,6 +25,14 @@
   "floor": 1,
   "postcode": "51503",
   "sqm": 103.0
+ },
+ "kampmeyer:1035": {
+  "_type": "Etagenwohnung",
+  "address": "Düsseldorfer Straße 106, 51063 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51063",
+  "sqm": 60.0
  },
  "kampmeyer:11225": {
   "_type": "Etagenwohnung",
@@ -1252,6 +1266,122 @@
   "price": 1285.0,
   "price_type": "warm",
   "sqm": 38.0
+ },
+ "kampmeyer:2550": {
+  "_type": "Einfamilienhaus",
+  "address": "Schneppensiefen 3, 51491 Overath-Marialinden",
+  "postcode": "51491",
+  "sqm": 143.0
+ },
+ "kampmeyer:2684": {
+  "_type": "Etagenwohnung",
+  "address": "Am Vogelsang, 53121 Bonn-Endenich",
+  "postcode": "53121"
+ },
+ "kampmeyer:2757": {
+  "_type": "Etagenwohnung",
+  "address": "Am Vogelsang, 53121 Bonn-Endenich",
+  "postcode": "53121"
+ },
+ "kampmeyer:2780": {
+  "_type": "Eigentumswohnung",
+  "address": "Theodor-Heuss-Ring 42, 50668 Köln-I+KOE+IN+NSN",
+  "elevator": true,
+  "postcode": "50668",
+  "sqm": 117.0
+ },
+ "kampmeyer:2907": {
+  "_type": "Geschäftshaus",
+  "address": "Carl-Schurz-Straße 32, 50374 Erftstadt-Liblar",
+  "postcode": "50374"
+ },
+ "kampmeyer:2921": {
+  "_type": "Doppelhaushälfte",
+  "address": "An der Wasserburg 4, 51067 Köln-Holweide",
+  "district": "Holweide",
+  "postcode": "51067",
+  "sqm": 180.0
+ },
+ "kampmeyer:6137": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Burggartenstr. 24, 53115 Bonn-Poppelsdorf",
+  "postcode": "53115",
+  "sqm": 177.0
+ },
+ "kampmeyer:6286": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Burggartenstr. 24, 53115 Bonn-Poppelsdorf",
+  "postcode": "53115",
+  "sqm": 177.0
+ },
+ "kampmeyer:6298": {
+  "_type": "Eigentumswohnung",
+  "address": "Wichterichstraße 25, 50937 Köln-I+KOE+LRW+SUE",
+  "elevator": true,
+  "postcode": "50937",
+  "sqm": 30.0
+ },
+ "kampmeyer:9228": {
+  "_type": "Einfamilienhaus",
+  "address": "Dachsweg 12, 51109 Köln-Brück",
+  "district": "Brück",
+  "elevator": true,
+  "postcode": "51109",
+  "sqm": 510.0
+ },
+ "kampmeyer:9304": {
+  "_type": "Reiheneckhaus",
+  "address": "Alte Straße 13, 50859 Köln-Widdersdorf",
+  "district": "Widdersdorf",
+  "postcode": "50859",
+  "sqm": 132.0
+ },
+ "kampmeyer:9305": {
+  "_type": "Zweifamilienhaus",
+  "address": "Starenweg 3, 50389 Wesseling-Keldenich",
+  "postcode": "50389",
+  "sqm": 130.0
+ },
+ "kampmeyer:9733": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "postcode": "51503",
+  "sqm": 83.0
+ },
+ "kampmeyer:9752": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "postcode": "51503",
+  "sqm": 30.0
+ },
+ "kampmeyer:978": {
+  "_type": "Eigentumswohnung",
+  "address": "Düsseldorfer Straße 106, 51063 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51063",
+  "sqm": 60.0
+ },
+ "kampmeyer:9791": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "postcode": "51503",
+  "sqm": 111.0
+ },
+ "kampmeyer:9910": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "postcode": "51503",
+  "sqm": 83.0
+ },
+ "kampmeyer:996": {
+  "_type": "Eigentumswohnung",
+  "address": "Riehler Straße 25, 50668 Köln-I+KOE+IN+NSN",
+  "floor": 4,
+  "postcode": "50668",
+  "sqm": 67.0
  },
  "ksk:105300_16": {
   "address": "50859 Köln",
