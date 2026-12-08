@@ -10,6 +10,10 @@ criteria:
   # Anzeigen ohne jede Lageangabe (stadtweite Quellen, nur "Köln") verwerfen?
   # false = verwerfen (weniger Rauschen), true = behalten mit Hinweis "Lage?"
   keep_unknown_location: false
+  # Nennt der Titel einen dieser Stadtteile (und nicht Nippes), wird die Anzeige verworfen,
+  # auch wenn die PLZ (50735/50739) zu Nippes passen könnte.
+  other_districts: [Mauenheim, Weidenpesch, Riehl, Niehl, Longerich, Bilderstöckchen,
+                    Neuehrenfeld, Ehrenfeld, Agnesviertel, Neustadt-Nord, Lindweiler, Heimersdorf]
 
   rooms_min: 2
   rooms_max: 4.5        # 4,5 Zimmer zählen noch als "bis 4"
@@ -50,13 +54,20 @@ http:
   timeout_seconds: 30
 
 # Aktive Quellen (Adapter in wohnbot/sources/). Reihenfolge = Abrufreihenfolge.
-# Bewusst NICHT dabei: ImmoScout24, Immowelt, Kleinanzeigen (Nutzungsbedingungen verbieten Scraper).
+# Bewusst NICHT dabei: ImmoScout24, Immowelt, Kleinanzeigen (Nutzungsbedingungen verbieten Scraper);
+# Rudkowski & Hag und S Immobilienpartner (Bot-Sperre "Sicherheitscheck", wird nicht umgangen).
 sources:
   - manual          # data/manual.yaml (z. B. ImmoScout24-Links)
   - ksk             # KSK-Immobilien (Kreissparkasse Köln), JSON-API
   - sparkasse       # immobilien.sparkasse.de, Umkreis 2 km um Nippes
   - engelvoelkers   # Engel & Völkers Köln (nur Kauf)
   - vonpoll         # Von Poll Köln
+  - roehricht       # Röhricht Immobilien (onOffice)
+  - cityhouse       # Cityhouse Immobilien (onOffice)
+  - kampmeyer       # KAMPMEYER Köln/Bonn (REST-Liste + Detailseiten)
+  - citak           # CITAK Immobilien (Büro in Nippes)
+  - apartmentsb2b   # Apartments B2B, möbliert auf Zeit (Nippes-Seite)
+  - zeitwohnen      # zeitwohnen.de, möbliert auf Zeit (Köln)
   - ohnemakler      # Ohne-Makler.net Köln (privat)
   - gag             # GAG (städtisch, Miete)
   - zvg             # Zwangsversteigerungen Amtsgericht Köln

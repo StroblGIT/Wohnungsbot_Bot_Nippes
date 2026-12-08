@@ -30,19 +30,28 @@ Muss-Kriterien greifen nur, wenn die Quelle die Angabe sicher liefert. Unbekannt
 | `sparkasse` | immobilien.sparkasse.de, 2-km-Umkreis um Nippes; enthält auch immowelt-Kooperationsangebote | JSON in der Seite |
 | `engelvoelkers` | Engel & Völkers, eigene Nippes-Seite (nur Kauf) | JSON in der Seite |
 | `vonpoll` | Von Poll Köln, Kauf und Miete | HTML |
+| `roehricht`, `cityhouse` | Röhricht und Cityhouse Immobilien | onOffice-Plugin (gemeinsamer Adapter `onoffice.py`; weitere onOffice-Makler dort in `BROKERS` ergänzen) |
+| `kampmeyer` | KAMPMEYER Köln/Bonn | REST-Liste + Detailseiten (einmalig, im `data/detail_cache.json` gemerkt) |
+| `citak` | CITAK Immobilien (Büro in Nippes), Kauf | HTML |
+| `apartmentsb2b` | Apartments B2B, möbliert auf Zeit, Nippes-Seite | HTML |
+| `zeitwohnen` | zeitwohnen.de, möbliert auf Zeit, ganz Köln (PLZ von der Detailseite) | HTML |
 | `ohnemakler` | Ohne-Makler.net Köln (private Anbieter) | HTML |
 | `gag` | GAG (städtische Wohnungsgesellschaft), Miete | HTML |
 | `zvg` | Zwangsversteigerungen beim Amtsgericht Köln (nur die Liste; Detailseiten sind per robots.txt gesperrt) | Formular-POST |
 
 **Bewusst nicht dabei:**
 - ImmoScout24, Immowelt und Kleinanzeigen: Ihre Nutzungsbedingungen verbieten Scraper.
-- S-Immobilienpartner (Sparkasse KölnBonn): blockt Bots, ist aber teilweise über `sparkasse` abgedeckt.
+- S-Immobilienpartner (Sparkasse KölnBonn) und Rudkowski & Hag: Bot-Sperre („Sicherheitscheck“), wird nicht umgangen. S-Immobilienpartner ist teilweise über `sparkasse` abgedeckt.
+- Philipp Weiß Immobilien: keine eigene Angebotsliste; die Angebote erscheinen im Sparkassen-Portal.
+- Cloudberry „TRIO am Nordpark“: Neubauprojekt ohne Einzelliste; die Einheiten erscheinen im Sparkassen-Portal.
+- FALC Köln, Schmidt Immobilien Köln: keine funktionierende Webseite gefunden.
 - Volksbank/VR, Dahler, Vonovia: brauchen JavaScript und sind für Phase 2 mit Playwright vorgesehen.
 - Kölner Wohnungsgenossenschaft: veröffentlicht nur über ImmoScout24.
 - Erbbauverein: veröffentlicht keine Angebote online, nur Anfrage per Mail.
 
 **Annahmen:**
 - Bei KSK, Von Poll und Ohne-Makler gilt der Mietpreis als Kaltmiete. Die Warmmiete wird mit 3,50 €/m² Nebenkosten geschätzt und im Dashboard als „warm geschätzt“ markiert.
+- Bei möblierten Wohnungen auf Zeit (Apartments B2B, Zeitwohnen) ist der Preis eine Pauschalmiete inklusive Nebenkosten. Sie wird wie eine Warmmiete behandelt und im Dashboard als „möbliert auf Zeit“ markiert.
 - Wenn das Sparkassen-Portal nur Koordinaten liefert, wird Nippes über ein grobes Rechteck bestimmt (`wohnbot/geo.py`). Solche Treffer heißen im Dashboard „Lage per Koordinaten“.
 
 ## ImmoScout24 / Immowelt

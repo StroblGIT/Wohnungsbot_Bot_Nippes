@@ -8,7 +8,10 @@ from pathlib import Path
 import pytest
 
 from wohnbot.geo import in_nippes_bbox, split_koeln_location
-from wohnbot.sources import engelvoelkers, gag, ksk, ohnemakler, sparkasse, vonpoll, zvg
+from wohnbot.sources import (
+    apartmentsb2b, citak, engelvoelkers, gag, kampmeyer, ksk, ohnemakler, onoffice, sparkasse, vonpoll,
+    zeitwohnen, zvg,
+)
 
 F = Path(__file__).parent / "fixtures"
 
@@ -37,6 +40,9 @@ def assert_sane(listings, min_count=1, need=("price", "rooms", "sqm", "title", "
     ("51063 Köln – Mülheim", ("51063", "Mülheim")),
     ("Eigentumswohnung : Etzelstraße 231, 50739 Köln, Longerich", ("50739", "Longerich")),
     ("Köln / Nippes", ("", "Nippes")),
+    ("50737 Köln / Nippes", ("50737", "Nippes")),
+    ("51105 Köln / Humboldt-Gremberg", ("51105", "Humboldt-Gremberg")),
+    ("Köln / Esch/Auweiler", ("", "Esch/Auweiler")),
     ("Köln-Grengel", ("", "Grengel")),
     ("Köln", ("", "")),
 ])
@@ -57,6 +63,83 @@ def test_ksk():
     ls = ksk.parse(json.loads(read("ksk.json")))
     assert_sane(ls)
     assert all(l.address.startswith("Köln") for l in ls)
+
+
+def test_ksk_detail_lage():
+    assert ksk.parse_detail_location(read("ksk_detail_nippes.html")) == "50737 Köln / Nippes"
+    assert ksk.parse_detail_location(read("ksk_detail_koeln.html")) == "51105 Köln"
+    assert ksk.parse_detail_location("<html></html>") == ""
+
+
+def test_ksk_enrich_nutzt_cache_und_fragt_nur_passende_ab(tmp_path, monkeypatch):
+    from wohnbot.config import load_config
+    from wohnbot.models import Listing
+    from wohnbot.sources import base
+
+    monkeypatch.setattr(base, "DATA_DIR", tmp_path)
+    calls = []
+
+    class FakeHttp:
+        def get(self, url):
+            calls.append(url)
+            class R:
+                text = read("ksk_detail_nippes.html")
+            return R()
+
+    def mk(sid, sqm):
+        return Listing(source="ksk", source_id=sid, url=f"https://x/{sid}", kind="kauf", price=400000,
+                       price_type="kauf", rooms=3, sqm=sqm, outdoor_space=True, address="Köln")
+
+    cfg = load_config()
+    ls = [mk("1", 80), mk("2", 40)]          # 2 ist zu klein -> keine Detailabfrage
+    assert ksk.enrich_locations(ls, cfg, FakeHttp()) == 1
+    assert ls[0].district == "Nippes" and ls[0].postcode == "50737"
+    assert calls == ["https://x/1"]
+    # zweiter Lauf: aus dem Cache, keine neue Anfrage
+    ls2 = [mk("1", 80)]
+    assert ksk.enrich_locations(ls2, cfg, FakeHttp()) == 0
+    assert ls2[0].district == "Nippes" and len(calls) == 1
+
+
+@pytest.mark.parametrize("fixture,name", [("roehricht.html", "roehricht"), ("cityhouse_kauf.html", "cityhouse")])
+def test_onoffice(fixture, name):
+    ls = onoffice.parse(read(fixture), name)
+    assert_sane(ls)
+    assert all(l.source == name and l.offer_type == "makler" for l in ls)
+    assert all("detailseite" in l.url for l in ls)
+    assert all(l.district or l.postcode for l in ls)
+
+
+def test_kampmeyer_detail():
+    info = kampmeyer.parse_detail(read("kampmeyer_detail.html"))
+    assert info["postcode"] == "50733" and info["sqm"] == 38
+    assert info["kind"] == "miete" and info["price_type"] == "warm" and info["price"] == 1285
+    assert info["elevator"] is True
+    assert kampmeyer.is_flat(info)
+    assert not kampmeyer.is_flat({"_type": "Einfamilienhaus"})
+    assert kampmeyer.SKIP_TITLE.search("Charmantes Einfamilienhaus mit Garten")
+    assert not kampmeyer.SKIP_TITLE.search("Helle 3-Zimmer-Wohnung mit Balkon in Nippes")
+
+
+def test_citak():
+    ls = citak.parse(read("citak.html"))
+    assert_sane(ls)
+    assert all(l.kind == "kauf" and "/kaufen/wohnung/" in l.url for l in ls)   # keine verkauften/Häuser
+    assert all(l.postcode for l in ls)
+
+
+def test_apartmentsb2b():
+    ls = apartmentsb2b.parse(read("apartmentsb2b.html"))
+    assert_sane(ls, 5)
+    assert any(l.district.startswith("Nippes") and l.postcode == "50733" for l in ls)
+    assert all("moebliert_auf_zeit" in l.flags and l.price_type == "warm" for l in ls)
+
+
+def test_zeitwohnen():
+    ls = zeitwohnen.parse(read("zeitwohnen.html"))
+    assert_sane(ls, 10)
+    assert all(l.kind == "miete" and "moebliert_auf_zeit" in l.flags for l in ls)
+    assert zeitwohnen.parse_detail(read("zeitwohnen_detail.html")) == {"postcode": "50674", "address": "50674 Köln"}
 
 
 def test_sparkasse():

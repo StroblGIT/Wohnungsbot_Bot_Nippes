@@ -27,7 +27,7 @@ def split_koeln_location(text: str) -> tuple[str, str]:
     m = re.search(r"\b(5\d{4})\b", text)
     postcode = m.group(1) if m else ""
     district = ""
-    for pat in (r"Köln\s*/\s*([^–\-(,|]+)", r"Köln\s*\(([^)]+)\)", r"Köln,\s*([A-ZÄÖÜ][\wäöüß./-]+)",
+    for pat in (r"Köln\s*/\s*(.+?)(?:\s+[–-]\s+|\s*[(,|]|$)", r"Köln\s*\(([^)]+)\)", r"Köln,\s*([A-ZÄÖÜ][\wäöüß./-]+)",
                 r"Köln\s+[–-]\s+([A-ZÄÖÜ][^–(|]+)", r"Köln-([A-ZÄÖÜ][\w./ -]+)",
                 r"Köln\s+([A-ZÄÖÜ][\wäöüß./-]+)$"):
         m = re.search(pat, text)

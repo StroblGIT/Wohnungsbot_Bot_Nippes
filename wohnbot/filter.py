@@ -43,6 +43,15 @@ def enrich_from_text(listing: Listing) -> Listing:
     return listing
 
 
+def _names_other_district(listing: Listing, crit: dict[str, Any]) -> str:
+    """Nennt der Titel ausdrücklich einen anderen Stadtteil (z. B. '... in Köln-Mauenheim')?"""
+    title = listing.title.lower()
+    for d in crit.get("other_districts", []):
+        if re.search(rf"\b{re.escape(d.lower())}\b", title):
+            return d
+    return ""
+
+
 def estimated_warm_rent(listing: Listing, crit: dict[str, Any]) -> float | None:
     if listing.price is None:
         return None
@@ -65,6 +74,8 @@ def evaluate(listing: Listing, crit: dict[str, Any]) -> Verdict:
         pass
     elif listing.district:
         reject(f"Lage {listing.district}")
+    elif _names_other_district(listing, crit):
+        reject(f"Titel nennt {_names_other_district(listing, crit)}")
     elif listing.postcode in crit.get("postcodes_core", []):
         pass
     elif listing.postcode in crit.get("postcodes_partial", []):

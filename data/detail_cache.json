@@ -1,0 +1,1382 @@
+{
+ "kampmeyer:10060": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "postcode": "51503",
+  "sqm": 111.0
+ },
+ "kampmeyer:10062": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "postcode": "51503",
+  "sqm": 83.0
+ },
+ "kampmeyer:10064": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "postcode": "51503",
+  "sqm": 103.0
+ },
+ "kampmeyer:11225": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 55.0
+ },
+ "kampmeyer:11230": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 63.0
+ },
+ "kampmeyer:11254": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 3,
+  "postcode": "50823",
+  "sqm": 55.0
+ },
+ "kampmeyer:11275": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 103.0
+ },
+ "kampmeyer:11277": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 55.0
+ },
+ "kampmeyer:11278": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 56.0
+ },
+ "kampmeyer:11282": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 56.0
+ },
+ "kampmeyer:11285": {
+  "_type": "Dachgeschosswohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 5,
+  "postcode": "50823",
+  "sqm": 101.0
+ },
+ "kampmeyer:11289": {
+  "_type": "Dachgeschosswohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 5,
+  "postcode": "50823",
+  "sqm": 53.0
+ },
+ "kampmeyer:11292": {
+  "_type": "Dachgeschosswohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 5,
+  "postcode": "50823",
+  "sqm": 119.0
+ },
+ "kampmeyer:11296": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 51.0
+ },
+ "kampmeyer:11513": {
+  "_type": "Doppelhaushälfte",
+  "address": "Von-Werth-Straße 208 D, 50259 Pulheim",
+  "kind": "miete",
+  "postcode": "50259",
+  "price": 3660.0,
+  "price_type": "warm",
+  "sqm": 237.0
+ },
+ "kampmeyer:11571": {
+  "_type": "Einfamilienhaus",
+  "address": "Agnetendorfer Straße 55, 53119 Bonn-Tannenbusch",
+  "postcode": "53119",
+  "sqm": 230.0
+ },
+ "kampmeyer:11659": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Paul-Schallück-Straße 3, 50939 Köln-Sülz",
+  "district": "Sülz",
+  "elevator": true,
+  "postcode": "50939",
+  "sqm": 25.0
+ },
+ "kampmeyer:11864": {
+  "_type": "Reiheneckhaus",
+  "address": "Rochusstraße 56, 53123 Bonn-Duisdorf",
+  "postcode": "53123",
+  "sqm": 131.0
+ },
+ "kampmeyer:12040": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 54.0
+ },
+ "kampmeyer:12081": {
+  "_type": "Reihenhaus",
+  "address": "Weichselring 127, 50765 Köln-Chorweiler",
+  "district": "Chorweiler",
+  "postcode": "50765",
+  "sqm": 100.0
+ },
+ "kampmeyer:12193": {
+  "_type": "Maisonettewohnung",
+  "address": "Marsdorfer Str. 36, 50858 Köln-Junkersdorf",
+  "district": "Junkersdorf",
+  "floor": 3,
+  "postcode": "50858",
+  "sqm": 87.0
+ },
+ "kampmeyer:12352": {
+  "_type": "besondere Immobilie",
+  "address": "Mönchstraße 7, 53881 Euskirchen-Flamersheim",
+  "postcode": "53881",
+  "sqm": 164.0
+ },
+ "kampmeyer:12412": {
+  "_type": "Etagenwohnung",
+  "address": "Edith-Stein-Anlage 19, 53123 Bonn-Duisdorf",
+  "floor": 1,
+  "postcode": "53123",
+  "sqm": 73.0
+ },
+ "kampmeyer:12439": {
+  "_type": "Eigentumswohnung",
+  "address": "Edith-Stein-Anlage 19, 53123 Bonn-Duisdorf",
+  "floor": 1,
+  "postcode": "53123",
+  "sqm": 73.0
+ },
+ "kampmeyer:12742": {
+  "_type": "Etagenwohnung",
+  "address": "Splickgasse 26-28, 53179 Bonn-Lannesdorf",
+  "elevator": true,
+  "postcode": "53179",
+  "sqm": 91.0
+ },
+ "kampmeyer:12779": {
+  "_type": "Etagenwohnung",
+  "address": "An Groß St.-Martin 1, 50667 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "elevator": true,
+  "floor": 2,
+  "postcode": "50667",
+  "sqm": 49.0
+ },
+ "kampmeyer:12795": {
+  "_type": "Etagenwohnung",
+  "address": "Geschwister-Scholl-Str. 17, 52072 Aachen",
+  "floor": 5,
+  "kind": "miete",
+  "postcode": "52072",
+  "price": 945.0,
+  "price_type": "warm",
+  "sqm": 22.0
+ },
+ "kampmeyer:12834": {
+  "_type": "Eigentumswohnung",
+  "address": "An Groß St.-Martin 1, 50667 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "elevator": true,
+  "floor": 2,
+  "postcode": "50667",
+  "sqm": 49.0
+ },
+ "kampmeyer:13036": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 50.0
+ },
+ "kampmeyer:13087": {
+  "_type": "Etagenwohnung",
+  "address": "Im Sionstal 13, 50678 Köln-Altstadt-Süd",
+  "district": "Altstadt-Süd",
+  "elevator": true,
+  "floor": 2,
+  "postcode": "50678",
+  "sqm": 78.0
+ },
+ "kampmeyer:13110": {
+  "_type": "Einfamilienhaus",
+  "address": "Brüsseler Straße 96, 50672 Köln-Neustadt-Nord",
+  "district": "Neustadt-Nord",
+  "postcode": "50672",
+  "sqm": 115.0
+ },
+ "kampmeyer:13205": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Buchenhöhe 6A, 50169 Kerpen-Horrem",
+  "kind": "miete",
+  "postcode": "50169",
+  "price": 1185.23,
+  "price_type": "warm",
+  "sqm": 113.0
+ },
+ "kampmeyer:13207": {
+  "_type": "Hochparterre-Wohnung",
+  "address": "53115 Bonn-Weststadt",
+  "kind": "miete",
+  "postcode": "53115",
+  "price": 1540.0,
+  "price_type": "warm",
+  "sqm": 80.0
+ },
+ "kampmeyer:13227": {
+  "_type": "Doppelhaushälfte",
+  "address": "Leostraße 35, 53844 Troisdorf-Sieglar",
+  "postcode": "53844",
+  "sqm": 117.0
+ },
+ "kampmeyer:13336": {
+  "_type": "Etagenwohnung",
+  "address": "Gaußstraße 28, 51063 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 1,
+  "postcode": "51063",
+  "sqm": 47.0
+ },
+ "kampmeyer:13343": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Adenauerallee 132a, 53113 Bonn-Zentrum",
+  "postcode": "53113",
+  "sqm": 345.0
+ },
+ "kampmeyer:13346": {
+  "_type": "Etagenwohnung",
+  "address": "Am Heidstamm 47, 50859 Köln-Lövenich",
+  "district": "Lövenich",
+  "elevator": true,
+  "postcode": "50859",
+  "sqm": 84.0
+ },
+ "kampmeyer:13362": {
+  "_type": "Etagenwohnung",
+  "address": "Ostlandstraße 50, 50858 Köln-Weiden",
+  "district": "Weiden",
+  "elevator": true,
+  "floor": 12,
+  "kind": "miete",
+  "postcode": "50858",
+  "price": 1869.0,
+  "price_type": "warm",
+  "sqm": 105.0
+ },
+ "kampmeyer:13396": {
+  "_type": "Einfamilienhaus",
+  "address": "Arnold-Freund-Straße 19, 50181 Bedburg-Zentrum",
+  "postcode": "50181",
+  "sqm": 232.0
+ },
+ "kampmeyer:13397": {
+  "_type": "Etagenwohnung",
+  "address": "Hohe Straße 12, 50667 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "floor": 2,
+  "postcode": "50667",
+  "sqm": 39.0
+ },
+ "kampmeyer:13400": {
+  "_type": "Eigentumswohnung",
+  "address": "Hohe Straße 12, 50667 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "floor": 2,
+  "postcode": "50667",
+  "sqm": 39.0
+ },
+ "kampmeyer:13412": {
+  "_type": "Eigentumswohnung",
+  "address": "Gaußstraße 28, 51063 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 1,
+  "postcode": "51063",
+  "sqm": 47.0
+ },
+ "kampmeyer:13419": {
+  "_type": "Wohn- und Geschäftshaus",
+  "address": "Rheingasse 4, 53113 Bonn-Zentrum",
+  "postcode": "53113",
+  "sqm": 176.0
+ },
+ "kampmeyer:13427": {
+  "_type": "Eigentumswohnung",
+  "address": "Bernkasteler Straße 18, 53175 Bonn-Friesdorf",
+  "postcode": "53175",
+  "sqm": 104.0
+ },
+ "kampmeyer:13441": {
+  "_type": "Grundstück Wohnen",
+  "address": "Im Kläfberg 22, 51503 Rösrath-Hoffnungsthal",
+  "postcode": "51503"
+ },
+ "kampmeyer:13454": {
+  "_type": "Zimmer",
+  "address": "Geschwister-Scholl-Str. 17, 52072 Aachen",
+  "floor": 5,
+  "kind": "miete",
+  "postcode": "52072",
+  "price": 945.0,
+  "price_type": "warm",
+  "sqm": 22.0
+ },
+ "kampmeyer:13457": {
+  "_type": "Eigentumswohnung",
+  "address": "Ehrenfeldgürtel 136, 50823 Köln-Neuehrenfeld",
+  "district": "Neuehrenfeld",
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 127.0
+ },
+ "kampmeyer:13461": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 1,
+  "postcode": "50823",
+  "sqm": 73.0
+ },
+ "kampmeyer:13502": {
+  "_type": "Einfamilienhaus",
+  "address": "Ortsbitze 16, 53819 Neunkirchen-Seelscheid",
+  "postcode": "53819",
+  "sqm": 150.0
+ },
+ "kampmeyer:13507": {
+  "_type": "Reihenhaus",
+  "address": "Von-Stephan-Straße 118, 52428 Jülich",
+  "kind": "miete",
+  "postcode": "52428",
+  "price": 2110.0,
+  "price_type": "warm",
+  "sqm": 145.0
+ },
+ "kampmeyer:13535": {
+  "_type": "Etagenwohnung",
+  "address": "Iltisstr. 164, 50825 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 6,
+  "kind": "miete",
+  "postcode": "50825",
+  "price": 1810.0,
+  "price_type": "warm",
+  "sqm": 75.0
+ },
+ "kampmeyer:13538": {
+  "_type": "Etagenwohnung",
+  "address": "Nonnenpfad 2, 53229 Bonn-Beuel-Ost",
+  "floor": 1,
+  "postcode": "53229",
+  "sqm": 79.0
+ },
+ "kampmeyer:13543": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Rosenburgweg 63, 53115 Bonn-Kessenich",
+  "postcode": "53115",
+  "sqm": 105.0
+ },
+ "kampmeyer:13548": {
+  "_type": "Eigentumswohnung",
+  "address": "Im Sionstal 13, 50678 Köln-Altstadt-Süd",
+  "district": "Altstadt-Süd",
+  "elevator": true,
+  "floor": 2,
+  "postcode": "50678",
+  "sqm": 78.0
+ },
+ "kampmeyer:13663": {
+  "_type": "Etagenwohnung",
+  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51065",
+  "sqm": 52.0
+ },
+ "kampmeyer:13664": {
+  "_type": "Etagenwohnung",
+  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51065",
+  "sqm": 62.0
+ },
+ "kampmeyer:13668": {
+  "_type": "Eigentumswohnung",
+  "address": "Wöhlerstraße 16, 50823 Köln-Neuehrenfeld",
+  "district": "Neuehrenfeld",
+  "elevator": true,
+  "floor": 5,
+  "postcode": "50823",
+  "sqm": 21.0
+ },
+ "kampmeyer:13669": {
+  "_type": "Eigentumswohnung",
+  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51065",
+  "sqm": 52.0
+ },
+ "kampmeyer:13670": {
+  "_type": "Eigentumswohnung",
+  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
+  "district": "Mülheim",
+  "floor": 2,
+  "postcode": "51065",
+  "sqm": 62.0
+ },
+ "kampmeyer:13672": {
+  "_type": "Eigentumswohnung",
+  "address": "Rosenburgweg 63, 53115 Bonn-Kessenich",
+  "postcode": "53115",
+  "sqm": 105.0
+ },
+ "kampmeyer:13702": {
+  "_type": "Wohn- und Geschäftshaus",
+  "address": "Weiherstr./ Maxstraße 6 & 6a & 19, 53111 Bonn-Zentrum",
+  "postcode": "53111",
+  "sqm": 757.0
+ },
+ "kampmeyer:13801": {
+  "_type": "Etagenwohnung",
+  "address": "Hebbelstraße 74, 50968 Köln-Bayenthal",
+  "district": "Bayenthal",
+  "floor": 1,
+  "postcode": "50968",
+  "sqm": 121.0
+ },
+ "kampmeyer:13802": {
+  "_type": "Etagenwohnung",
+  "address": "Römergasse 3, 50672 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "elevator": true,
+  "floor": 3,
+  "postcode": "50672",
+  "sqm": 42.0
+ },
+ "kampmeyer:13850": {
+  "_type": "Eigentumswohnung",
+  "address": "Römergasse 3, 50672 Köln-Altstadt-Nord",
+  "district": "Altstadt-Nord",
+  "elevator": true,
+  "floor": 3,
+  "postcode": "50672",
+  "sqm": 42.0
+ },
+ "kampmeyer:13854": {
+  "_type": "Etagenwohnung",
+  "address": "Elisenstraße 98, 51149 Köln-Ensen",
+  "district": "Ensen",
+  "floor": 2,
+  "postcode": "51149",
+  "sqm": 56.0
+ },
+ "kampmeyer:13856": {
+  "_type": "Eigentumswohnung",
+  "address": "Elisenstraße 98, 51149 Köln-Ensen",
+  "district": "Ensen",
+  "floor": 2,
+  "postcode": "51149",
+  "sqm": 56.0
+ },
+ "kampmeyer:13931": {
+  "_type": "Etagenwohnung",
+  "address": "Aachener Straße 329, 50933 Köln-Lindenthal",
+  "district": "Lindenthal",
+  "floor": 4,
+  "postcode": "50933",
+  "sqm": 98.0
+ },
+ "kampmeyer:13943": {
+  "_type": "Doppelhaushälfte",
+  "address": "Auf dem Orth 3, 51069 Köln-Dellbrück",
+  "district": "Dellbrück",
+  "kind": "miete",
+  "postcode": "51069",
+  "price": 2770.0,
+  "price_type": "warm",
+  "sqm": 142.0
+ },
+ "kampmeyer:13944": {
+  "_type": "Hochparterre-Wohnung",
+  "address": "53115 Bonn-Weststadt",
+  "kind": "miete",
+  "postcode": "53115",
+  "price": 1540.0,
+  "price_type": "warm",
+  "sqm": 80.0
+ },
+ "kampmeyer:13951": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Frenzenstraße 24, 50374 Erftstadt-Lechenich",
+  "elevator": true,
+  "kind": "miete",
+  "postcode": "50374",
+  "price": 1859.5,
+  "price_type": "warm",
+  "sqm": 109.0
+ },
+ "kampmeyer:13960": {
+  "_type": "Eigentumswohnung",
+  "address": "Hebbelstraße 74, 50968 Köln-Bayenthal",
+  "district": "Bayenthal",
+  "floor": 1,
+  "postcode": "50968",
+  "sqm": 121.0
+ },
+ "kampmeyer:13979": {
+  "_type": "Zweifamilienhaus",
+  "address": "Hoholzstraße 95, 53229 Bonn-Hoholz",
+  "postcode": "53229",
+  "sqm": 183.0
+ },
+ "kampmeyer:14007": {
+  "_type": "Apartment",
+  "address": "Breitestraße 68, 53111 Bonn-Altstadt",
+  "elevator": true,
+  "floor": 3,
+  "postcode": "53111",
+  "sqm": 26.0
+ },
+ "kampmeyer:14009": {
+  "_type": "Eigentumswohnung",
+  "address": "Breitestraße 68, 53111 Bonn-Altstadt",
+  "elevator": true,
+  "floor": 3,
+  "postcode": "53111",
+  "sqm": 26.0
+ },
+ "kampmeyer:14011": {
+  "_type": "Eigentumswohnung",
+  "address": "Aachener Straße 329, 50933 Köln-Lindenthal",
+  "district": "Lindenthal",
+  "floor": 4,
+  "postcode": "50933",
+  "sqm": 98.0
+ },
+ "kampmeyer:14119": {
+  "_type": "Etagenwohnung",
+  "address": "Lübecker Straße 19, 50858 Köln-Weiden",
+  "district": "Weiden",
+  "floor": 5,
+  "postcode": "50858",
+  "sqm": 106.0
+ },
+ "kampmeyer:14121": {
+  "_type": "Zweifamilienhaus",
+  "address": "Merschfeldweg 4, 50859 Köln-Lövenich",
+  "district": "Lövenich",
+  "postcode": "50859",
+  "sqm": 297.0
+ },
+ "kampmeyer:14123": {
+  "_type": "Grundstück Wohnen",
+  "address": "Am Tannenhof 11, 50999 Köln-Rodenkirchen",
+  "district": "Rodenkirchen",
+  "postcode": "50999"
+ },
+ "kampmeyer:14128": {
+  "_type": "Etagenwohnung",
+  "address": "Follerstraße 94, 50676 Köln-Altstadt-Süd",
+  "district": "Altstadt-Süd",
+  "floor": 4,
+  "postcode": "50676",
+  "sqm": 38.0
+ },
+ "kampmeyer:14145": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenstraße 92, 50674 Köln-Neustadt-Süd",
+  "district": "Neustadt-Süd",
+  "floor": 1,
+  "postcode": "50674",
+  "sqm": 71.0
+ },
+ "kampmeyer:14154": {
+  "_type": "Eigentumswohnung",
+  "address": "Lindenstraße 92, 50674 Köln-Neustadt-Süd",
+  "district": "Neustadt-Süd",
+  "floor": 1,
+  "postcode": "50674",
+  "sqm": 71.0
+ },
+ "kampmeyer:14159": {
+  "_type": "Eigentumswohnung",
+  "address": "Lübecker Straße 19, 50858 Köln-Weiden",
+  "district": "Weiden",
+  "floor": 5,
+  "postcode": "50858",
+  "sqm": 106.0
+ },
+ "kampmeyer:14172": {
+  "_type": "Reihenmittelhaus",
+  "address": "Kessenicher Straße 11, 53129 Bonn-Kessenich",
+  "postcode": "53129",
+  "sqm": 100.0
+ },
+ "kampmeyer:14176": {
+  "_type": "Etagenwohnung",
+  "address": "Dieringhauser Str. 12, 51109 Köln-Brück",
+  "district": "Brück",
+  "postcode": "51109",
+  "sqm": 128.0
+ },
+ "kampmeyer:14209": {
+  "_type": "Eigentumswohnung",
+  "address": "Richard-Scherer-Straße 26, 53229 Bonn-Vilich",
+  "postcode": "53229",
+  "sqm": 80.0
+ },
+ "kampmeyer:14222": {
+  "_type": "Eigentumswohnung",
+  "address": "Dieringhauser Str. 12, 51109 Köln-Brück",
+  "district": "Brück",
+  "postcode": "51109",
+  "sqm": 128.0
+ },
+ "kampmeyer:14223": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Kessenicher Straße 11, 53129 Bonn-Kessenich",
+  "postcode": "53129",
+  "sqm": 100.0
+ },
+ "kampmeyer:14232": {
+  "_type": "Wohn- und Geschäftshaus",
+  "address": "Rheingasse 4, 53113 Bonn-Zentrum",
+  "postcode": "53113",
+  "sqm": 176.0
+ },
+ "kampmeyer:14234": {
+  "_type": "Reihenhaus",
+  "address": "Am Klepperhof 3, 50181 Bedburg-Blerichen, Kreis Bergheim, Erft",
+  "kind": "miete",
+  "postcode": "50181",
+  "price": 2350.0,
+  "price_type": "warm",
+  "sqm": 145.0
+ },
+ "kampmeyer:14249": {
+  "_type": "Maisonettewohnung",
+  "address": "Kekuléstraße 31, 53115 Bonn-Poppelsdorf",
+  "floor": 4,
+  "postcode": "53115",
+  "sqm": 123.0
+ },
+ "kampmeyer:14253": {
+  "_type": "Etagenwohnung",
+  "address": "Deutschherrenstraße 98, 53177 Bonn-Muffendorf",
+  "floor": 2,
+  "postcode": "53177",
+  "sqm": 38.0
+ },
+ "kampmeyer:14254": {
+  "_type": "Eigentumswohnung",
+  "address": "Deutschherrenstraße 98, 53177 Bonn-Muffendorf",
+  "floor": 2,
+  "postcode": "53177",
+  "sqm": 38.0
+ },
+ "kampmeyer:14262": {
+  "_type": "Reihenmittelhaus",
+  "address": "Gütergasse 25, 51143 Köln-Zündorf",
+  "district": "Zündorf",
+  "postcode": "51143",
+  "sqm": 138.0
+ },
+ "kampmeyer:14268": {
+  "_type": "Etagenwohnung",
+  "address": "Thurner Str. 84a, 51069 Köln-Dellbrück",
+  "district": "Dellbrück",
+  "floor": 1,
+  "postcode": "51069",
+  "sqm": 90.0
+ },
+ "kampmeyer:14269": {
+  "_type": "Dachgeschosswohnung",
+  "address": "Namibiastraße 36, 50733 Köln-Nippes",
+  "district": "Nippes",
+  "floor": 3,
+  "postcode": "50733",
+  "sqm": 48.0
+ },
+ "kampmeyer:14272": {
+  "_type": "Mehrfamilienhaus",
+  "address": "50676 Köln-Altstadt-Süd",
+  "district": "Altstadt-Süd",
+  "postcode": "50676",
+  "sqm": 319.0
+ },
+ "kampmeyer:14274": {
+  "_type": "Eigentumswohnung",
+  "address": "Namibiastraße 36, 50733 Köln-Nippes",
+  "district": "Nippes",
+  "floor": 3,
+  "postcode": "50733",
+  "sqm": 48.0
+ },
+ "kampmeyer:14311": {
+  "_type": "Einfamilienhaus",
+  "address": "Brunnenstraße 18, 50354 Hürth-Alstädten / Burbach",
+  "postcode": "50354",
+  "sqm": 110.0
+ },
+ "kampmeyer:14332": {
+  "_type": "Eigentumswohnung",
+  "address": "Nonnenpfad 2, 53229 Bonn-Beuel-Ost",
+  "floor": 1,
+  "postcode": "53229",
+  "sqm": 79.0
+ },
+ "kampmeyer:14337": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1240.0,
+  "price_type": "warm",
+  "sqm": 58.0
+ },
+ "kampmeyer:14339": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath-Hoffnungsthal",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1690.0,
+  "price_type": "warm",
+  "sqm": 82.0
+ },
+ "kampmeyer:14341": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1400.0,
+  "price_type": "warm",
+  "sqm": 66.0
+ },
+ "kampmeyer:14342": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 2,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2535.0,
+  "price_type": "warm",
+  "sqm": 116.0
+ },
+ "kampmeyer:14344": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1470.0,
+  "price_type": "warm",
+  "sqm": 69.0
+ },
+ "kampmeyer:14346": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1470.0,
+  "price_type": "warm",
+  "sqm": 70.0
+ },
+ "kampmeyer:14348": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2000.0,
+  "price_type": "warm",
+  "sqm": 99.0
+ },
+ "kampmeyer:14349": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2370.0,
+  "price_type": "warm",
+  "sqm": 117.0
+ },
+ "kampmeyer:14350": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 755.0,
+  "price_type": "warm",
+  "sqm": 35.0
+ },
+ "kampmeyer:14353": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath-Venauen",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1170.0,
+  "price_type": "warm",
+  "sqm": 54.0
+ },
+ "kampmeyer:14355": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 1170.0,
+  "price_type": "warm",
+  "sqm": 55.0
+ },
+ "kampmeyer:14356": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2180.0,
+  "price_type": "warm",
+  "sqm": 109.0
+ },
+ "kampmeyer:14357": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 2,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2650.0,
+  "price_type": "warm",
+  "sqm": 123.0
+ },
+ "kampmeyer:14359": {
+  "_type": "Etagenwohnung",
+  "address": "Hauptstraße 126, 51503 Rösrath",
+  "floor": 2,
+  "kind": "miete",
+  "postcode": "51503",
+  "price": 2170.0,
+  "price_type": "warm",
+  "sqm": 100.0
+ },
+ "kampmeyer:14364": {
+  "_type": "Eigentumswohnung",
+  "address": "Am Heidstamm 47, 50859 Köln-Lövenich",
+  "district": "Lövenich",
+  "elevator": true,
+  "postcode": "50859",
+  "sqm": 84.0
+ },
+ "kampmeyer:14366": {
+  "_type": "Etagenwohnung",
+  "address": "Simon-Meister-Straße 25b, 50733 Köln-Nippes",
+  "district": "Nippes",
+  "floor": 2,
+  "postcode": "50733",
+  "sqm": 55.0
+ },
+ "kampmeyer:14370": {
+  "_type": "Einfamilienhaus",
+  "address": "Gerottener Weg 29 a, 51503 Rösrath",
+  "postcode": "51503",
+  "sqm": 120.0
+ },
+ "kampmeyer:14382": {
+  "_type": "Eigentumswohnung",
+  "address": "Simon-Meister-Straße 25b, 50733 Köln-Nippes",
+  "district": "Nippes",
+  "floor": 2,
+  "postcode": "50733",
+  "sqm": 55.0
+ },
+ "kampmeyer:14465": {
+  "_type": "Erdgeschosswohnung",
+  "address": "Mengenicher Str. 47, 50829 Köln-Bocklemünd-Mengenich",
+  "district": "Bocklemünd-Mengenich",
+  "elevator": true,
+  "postcode": "50829",
+  "sqm": 86.0
+ },
+ "kampmeyer:14475": {
+  "_type": "Wohn- und Geschäftshaus",
+  "address": "Bonner Wall 118, 50677 Köln-Neustadt-Süd",
+  "district": "Neustadt-Süd",
+  "elevator": true,
+  "postcode": "50677",
+  "sqm": 418.0
+ },
+ "kampmeyer:14478": {
+  "_type": "Eigentumswohnung",
+  "address": "Mengenicher Str. 47, 50829 Köln-Bocklemünd-Mengenich",
+  "district": "Bocklemünd-Mengenich",
+  "elevator": true,
+  "postcode": "50829",
+  "sqm": 86.0
+ },
+ "kampmeyer:14480": {
+  "_type": "Doppelhaushälfte",
+  "address": "Von-Werth-Straße 208 A, 50259 Pulheim",
+  "kind": "miete",
+  "postcode": "50259",
+  "price": 3510.0,
+  "price_type": "warm",
+  "sqm": 237.0
+ },
+ "kampmeyer:14482": {
+  "_type": "Etagenwohnung",
+  "address": "Von-Ketteler-Straße 28, 53229 Bonn-Pützchen",
+  "floor": 0,
+  "kind": "miete",
+  "postcode": "53229",
+  "price": 1350.0,
+  "price_type": "warm",
+  "sqm": 83.0
+ },
+ "kampmeyer:14502": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Soldiner Straße 44, 50767 Köln-Chorweiler",
+  "district": "Chorweiler",
+  "postcode": "50767",
+  "sqm": 266.0
+ },
+ "kampmeyer:14503": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Soldiner Straße 44, 50767 Köln-Chorweiler",
+  "district": "Chorweiler",
+  "postcode": "50767",
+  "sqm": 266.0
+ },
+ "kampmeyer:14520": {
+  "_type": "Mehrfamilienhaus",
+  "address": "Hoholzstraße 95, 53229 Bonn-Hoholz",
+  "postcode": "53229",
+  "sqm": 183.0
+ },
+ "kampmeyer:14522": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 50.0
+ },
+ "kampmeyer:14524": {
+  "_type": "Etagenwohnung",
+  "address": "Iltisstr. 166, 50825 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "floor": 1,
+  "kind": "miete",
+  "postcode": "50825",
+  "price": 1370.0,
+  "price_type": "warm",
+  "sqm": 58.0
+ },
+ "kampmeyer:14525": {
+  "_type": "Etagenwohnung",
+  "address": "Ostlandstraße 58, 50858 Köln-Weiden",
+  "district": "Weiden",
+  "elevator": true,
+  "floor": 6,
+  "kind": "miete",
+  "postcode": "50858",
+  "price": 700.0,
+  "price_type": "warm",
+  "sqm": 33.0
+ },
+ "kampmeyer:14529": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 50.0
+ },
+ "kampmeyer:14530": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 67.0
+ },
+ "kampmeyer:14531": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 66.0
+ },
+ "kampmeyer:14533": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 4,
+  "postcode": "53121",
+  "sqm": 70.0
+ },
+ "kampmeyer:14572": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14573": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 50.0
+ },
+ "kampmeyer:14574": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 54.0
+ },
+ "kampmeyer:14575": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 68.0
+ },
+ "kampmeyer:14576": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 57.0
+ },
+ "kampmeyer:14577": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 51.0
+ },
+ "kampmeyer:14578": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14579": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 66.0
+ },
+ "kampmeyer:14580": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14581": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 4,
+  "postcode": "53121",
+  "sqm": 61.0
+ },
+ "kampmeyer:14582": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 4,
+  "postcode": "53121",
+  "sqm": 70.0
+ },
+ "kampmeyer:14583": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 62.0
+ },
+ "kampmeyer:14584": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 54.0
+ },
+ "kampmeyer:14585": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 50.0
+ },
+ "kampmeyer:14586": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 62.0
+ },
+ "kampmeyer:14587": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14588": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 51.0
+ },
+ "kampmeyer:14589": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 63.0
+ },
+ "kampmeyer:14590": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 2,
+  "postcode": "53121",
+  "sqm": 54.0
+ },
+ "kampmeyer:14591": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 62.0
+ },
+ "kampmeyer:14592": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14593": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 3,
+  "postcode": "53121",
+  "sqm": 51.0
+ },
+ "kampmeyer:14594": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 4,
+  "postcode": "53121",
+  "sqm": 61.0
+ },
+ "kampmeyer:14595": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 54.0
+ },
+ "kampmeyer:14596": {
+  "_type": "Erdgeschosswohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "postcode": "53121",
+  "sqm": 56.0
+ },
+ "kampmeyer:14597": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 51.0
+ },
+ "kampmeyer:14598": {
+  "_type": "Etagenwohnung",
+  "address": "53121 Bonn-Dransdorf",
+  "floor": 1,
+  "postcode": "53121",
+  "sqm": 55.0
+ },
+ "kampmeyer:14626": {
+  "_type": "Zimmer",
+  "address": "Xantener Straße 38, 50733 Köln",
+  "elevator": true,
+  "kind": "miete",
+  "postcode": "50733",
+  "price": 1285.0,
+  "price_type": "warm",
+  "sqm": 38.0
+ },
+ "ksk:105300_16": {
+  "address": "50859 Köln",
+  "district": "",
+  "postcode": "50859"
+ },
+ "ksk:113653": {
+  "address": "50823 Köln",
+  "district": "",
+  "postcode": "50823"
+ },
+ "ksk:135658": {
+  "address": "50676 Köln",
+  "district": "",
+  "postcode": "50676"
+ },
+ "ksk:138157": {
+  "address": "50859 Köln",
+  "district": "",
+  "postcode": "50859"
+ },
+ "ksk:145425_3": {
+  "address": "51107 Köln",
+  "district": "",
+  "postcode": "51107"
+ },
+ "ksk:164773": {
+  "address": "50858 Köln",
+  "district": "",
+  "postcode": "50858"
+ },
+ "ksk:167684": {
+  "address": "50769 Köln",
+  "district": "",
+  "postcode": "50769"
+ },
+ "ksk:168058": {
+  "address": "50767 Köln Stadtteil",
+  "district": "Stadtteil",
+  "postcode": "50767"
+ },
+ "ksk:169651": {
+  "address": "50858 Köln Stadtteil",
+  "district": "Stadtteil",
+  "postcode": "50858"
+ },
+ "ksk:172274": {
+  "address": "50739 Köln",
+  "district": "",
+  "postcode": "50739"
+ },
+ "ksk:174351": {
+  "address": "50739 Köln",
+  "district": "",
+  "postcode": "50739"
+ },
+ "ksk:174915": {
+  "address": "50823 Köln Stadtteil",
+  "district": "Stadtteil",
+  "postcode": "50823"
+ },
+ "ksk:175275_2": {
+  "address": "50859 Köln",
+  "district": "",
+  "postcode": "50859"
+ },
+ "ksk:175275_5": {
+  "address": "50859 Köln",
+  "district": "",
+  "postcode": "50859"
+ },
+ "ksk:175275_9": {
+  "address": "50859 Köln",
+  "district": "",
+  "postcode": "50859"
+ },
+ "ksk:177170": {
+  "address": "50996 Köln",
+  "district": "",
+  "postcode": "50996"
+ },
+ "ksk:178511_4": {
+  "address": "50825 Köln",
+  "district": "",
+  "postcode": "50825"
+ },
+ "ksk:178511_6": {
+  "address": "50825 Köln",
+  "district": "",
+  "postcode": "50825"
+ },
+ "ksk:178511_8": {
+  "address": "50825 Köln",
+  "district": "",
+  "postcode": "50825"
+ },
+ "ksk:178660": {
+  "address": "50825 Köln",
+  "district": "",
+  "postcode": "50825"
+ },
+ "ksk:178719": {
+  "address": "50997 Köln Stadtteil",
+  "district": "Stadtteil",
+  "postcode": "50997"
+ },
+ "ksk:181412": {
+  "address": "50968 Köln",
+  "district": "",
+  "postcode": "50968"
+ },
+ "ksk:183564": {
+  "address": "50996 Köln",
+  "district": "",
+  "postcode": "50996"
+ },
+ "ksk:185658": {
+  "address": "50769 Köln",
+  "district": "",
+  "postcode": "50769"
+ },
+ "ksk:185896": {
+  "address": "51105 Köln",
+  "district": "",
+  "postcode": "51105"
+ },
+ "zeitwohnen:20120": {}
+}

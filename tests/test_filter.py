@@ -54,6 +54,11 @@ def test_lage():
     assert not evaluate(mk(postcode="50739", district="Bilderstöckchen"), CRIT).keep
     # "Nippes" im Titel reicht
     assert evaluate(mk(postcode="", district="", title="Altbau in Köln-Nippes"), CRIT).keep
+    # Teil-PLZ, aber Titel nennt anderen Stadtteil -> raus (echter KSK-Fall)
+    assert not evaluate(mk(postcode="50739", district="",
+                           title="Attraktive 4-Zimmer-Wohnung mit Balkon in ruhiger Lage von Köln-Mauenheim"), CRIT).keep
+    # Titel nennt Nippes UND Nachbarviertel -> Nippes gewinnt
+    assert evaluate(mk(postcode="50733", district="", title="Nippes, nahe Riehl"), CRIT).keep
     # ganz ohne Lage: per Default verwerfen, optional behalten
     assert not evaluate(mk(postcode="", district=""), CRIT).keep
     v = evaluate(mk(postcode="", district=""), {**CRIT, "keep_unknown_location": True})

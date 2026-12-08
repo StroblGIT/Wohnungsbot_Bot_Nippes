@@ -1,0 +1,1614 @@
+<!doctype html>
+<html lang="de" class="no-js">
+<head> <script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+<meta charset="utf-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+  
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="theme-color" content="#EE0000" />
+    <link rel="icon" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/resources/favicon.png"/>
+  <link type="image/png" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/resources/favicon.png" rel="icon">
+  <link type="image/png" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/resources/favicon.png" rel="shortcut icon">
+  <link type="image/png" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/resources/favicon.png" rel="apple-touch-icon">
+  
+
+<link rel="preload" as="font" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/fonts/Sparkasse/Sparkasse_web_Lt_cb52eddc93005b92f0487cca56009acd.woff" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/fonts/Sparkasse/Sparkasse_web_Rg_1e97dfafb57fb87f40f5cc9941fdab7e.woff" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/fonts/Sparkasse/Sparkasse_web_Md_8938a571b77cfdf397aefa7998a2ee51.woff" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/fonts/Sparkasse/SparkasseHead_web_Rg_5a911fc2334116b54575054fced6701d.woff" type="font/woff2" crossorigin>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script type="text/rocketlazyloadscript">
+    document.querySelector('html').classList.remove('no-js')
+</script>
+<style>
+    .no-js img.lazyload {
+        display: none;
+    }
+</style>
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon &#187; KSK-Immobilien</title>
+<link data-rocket-prefetch href="https://js-eu1.hs-analytics.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://js-eu1.hs-banner.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://js-eu1.hubspot.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://www.googletagmanager.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://connect.facebook.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://cdn.consentmanager.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://images.ksk-immobilien.de" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://c.delivery.consentmanager.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://js-eu1.hs-scripts.com" rel="dns-prefetch"><link rel="preload" data-rocket-preload as="image" href="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/onoffice/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg" fetchpriority="high">
+	<meta name="description" content="Kauf: Wohnung - 3 Zimmer - 75.43 m2 - Köln - Objektnr 185896 bei KSK-Immobilien" />
+	<link rel="canonical" href="https://www.ksk-immobilien.de/immobilien/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896/" />
+	<meta property="og:locale" content="de_DE" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon &#187; KSK-Immobilien" />
+	<meta property="og:description" content="Kauf: Wohnung - 3 Zimmer - 75.43 m2 - Köln - Objektnr 185896 bei KSK-Immobilien" />
+	<meta property="og:url" content="https://www.ksk-immobilien.de/immobilien/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896/" />
+	<meta property="og:site_name" content="KSK-Immobilien" />
+	<meta property="article:modified_time" content="2026-12-07T21:20:41+00:00" />
+	<meta property="og:image" content="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/onoffice/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg" />
+	<meta property="og:image:width" content="1" />
+	<meta property="og:image:height" content="1" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/","url":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/","name":"Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon &#187; KSK-Immobilien","isPartOf":{"@id":"https:\/\/www.ksk-immobilien.de\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/#primaryimage"},"image":{"@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/#primaryimage"},"thumbnailUrl":"https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg","datePublished":"2026-08-28T12:04:56+00:00","dateModified":"2026-12-07T21:20:41+00:00","description":"Kauf: Wohnung - 3 Zimmer - 75.43 m2 - Köln - Objektnr 185896 bei KSK-Immobilien","breadcrumb":{"@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/#breadcrumb"},"inLanguage":"de","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/"]}]},{"@type":"ImageObject","inLanguage":"de","@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/#primaryimage","url":"https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg","contentUrl":"https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg"},{"@type":"BreadcrumbList","@id":"https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.ksk-immobilien.de\/"},{"@type":"ListItem","position":2,"name":"Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon"}]},{"@type":"WebSite","@id":"https:\/\/www.ksk-immobilien.de\/#website","url":"https:\/\/www.ksk-immobilien.de\/","name":"KSK-Immobilien","description":"größter Immobilienmakler in Köln &amp; der Region","publisher":{"@id":"https:\/\/www.ksk-immobilien.de\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.ksk-immobilien.de\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"de"},{"@type":"Organization","@id":"https:\/\/www.ksk-immobilien.de\/#organization","name":"KSK-Immobilien","url":"https:\/\/www.ksk-immobilien.de\/","logo":{"@type":"ImageObject","inLanguage":"de","@id":"https:\/\/www.ksk-immobilien.de\/#\/schema\/logo\/image\/","url":"https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/ksk-immobilien-logo-2.svg","contentUrl":"https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/ksk-immobilien-logo-2.svg","width":1,"height":1,"caption":"KSK-Immobilien"},"image":{"@id":"https:\/\/www.ksk-immobilien.de\/#\/schema\/logo\/image\/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//w19.captcha.at' />
+<link rel='dns-prefetch' href='//images.ksk-immobilien.de' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.ksk-immobilien.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ksk-immobilien.de%2Fimmobilien%2Fbezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.ksk-immobilien.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ksk-immobilien.de%2Fimmobilien%2Fbezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the block styles printed at wp_footer." }
+/*# sourceURL=wp-block-styles-placeholder-inline-css */
+</style>
+<style id="wp-global-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
+/*# sourceURL=wp-global-styles-placeholder-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='sage/main.css-css' href='https://www.ksk-immobilien.de/wp-content/cache/min/1/wp-content/themes/360vier-theme/dist/styles/main_9f7c416b35d6dcfd2b40.css?ver=1796658228' media='all' />
+<script id="wp-sentry-browser-bundle-js" src="https://www.ksk-immobilien.de/wp-content/plugins/wp-sentry-integration/public/wp-sentry-browser.min.js?ver=8.12.0" data-rocket-defer defer></script>
+<script id="wp-sentry-browser-js-extra">
+var wp_sentry = {"environment":"production","release":"2.0.57","context":{"tags":{"wordpress":"7.1.5","language":"de"}},"dsn":"https://77d4a868c5f4467b9b722f3318e146cf@o149539.ingest.sentry.io/5793876"};
+//# sourceURL=wp-sentry-browser-js-extra
+</script>
+<script data-minify="1" id="wp-sentry-browser-js" src="https://www.ksk-immobilien.de/wp-content/cache/min/1/wp-content/plugins/wp-sentry-integration/public/wp-sentry-init.js?ver=1796658228" data-rocket-defer defer></script>
+<script id="sage/lazyload.js-js" src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/scripts/lazyload.js" data-rocket-defer defer></script>
+<script data-minify="1" id="captcha-eu-sdk-js" src="https://www.ksk-immobilien.de/wp-content/cache/min/1/sdk.js?ver=1796658229" data-rocket-defer defer></script>
+<script id="jquery-core-js" src="https://www.ksk-immobilien.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js-before">
+temp_jm_logconsole = window.console.log; window.console.log=null;
+//# sourceURL=jquery-migrate-js-before
+</script>
+<script id="jquery-migrate-js" src="https://www.ksk-immobilien.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-migrate-js-after">
+window.console.log=temp_jm_logconsole;
+//# sourceURL=jquery-migrate-js-after
+</script>
+<script id="captcha-eu-wp-js-extra">
+var captchaAt = {"publicKey":"gvgkpbMwSLccyBuVJRni-x-7246c151bd00302d4c464a6c2d8d6bd512aa6272","host":"https://w19.captcha.at","plugins":["gravityforms"],"gformSoftFail":""};
+//# sourceURL=captcha-eu-wp-js-extra
+</script>
+<script data-minify="1" id="captcha-eu-wp-js" src="https://www.ksk-immobilien.de/wp-content/cache/min/1/wp-content/plugins/captcha-eu/assets/frontend.js?ver=1796658229" data-rocket-defer defer></script>
+<script id="captcha-eu-wp-js-after">
+(function($) {
+    function initializeForm($form) {
+        if (!$form || !$form.length || $form.hasClass("cpt_disable") || $form.data('krot-initialized')) {
+            return;
+        }
+
+        var formElementId = $form.attr('id');
+        if (typeof formElementId !== 'string' || formElementId.indexOf('gform_') !== 0) {
+            return;
+        }
+
+        var formId = formElementId.replace('gform_', '');
+        var hiddenInputId = 'captcha_at_solution_' + formId;
+
+        if (captchaAt.plugins.includes("gravityforms-widget")) {
+            var targetPage = parseInt($('#gform_target_page_number_' + formId).val());
+            if (targetPage > 0) {
+                return;
+            }
+
+            var $submitBtn = $form.find('input[type="submit"], button[type="submit"]').first();
+            if (!$submitBtn.length) {
+                return;
+            }
+
+            $form.data('krot-initialized', true);
+
+            if (!$form.find('#' + hiddenInputId).length) {
+                $submitBtn.before(
+                    '<div id="cpt_widget_' + formId + '" class="cpt_widget" ' +
+                    'data-field-selector="#' + hiddenInputId + '" ' +
+                    'data-key="' + captchaAt.publicKey + '"></div>' +
+                    '<input type="hidden" id="' + hiddenInputId + '" name="captcha_at_solution">'
+                );
+            }
+
+            setTimeout(function() {
+                KROT.init();
+
+                if (!captchaAt.gformSoftFail) {
+                    var hiddenInput = document.getElementById(hiddenInputId);
+
+                    if (hiddenInput) {
+                        var updateSubmitState = function() {
+                            $submitBtn.attr('disabled', hiddenInput.value === '');
+                        };
+
+                        updateSubmitState();
+
+                        new MutationObserver(updateSubmitState).observe(hiddenInput, {
+                            attributes: true,
+                            attributeFilter: ['value']
+                        });
+                    }
+                }
+            }, 50);
+
+            $form.on('submit', function(e) {
+                if (parseInt($('#gform_target_page_number_' + formId).val()) > 0) {
+                    return;
+                }
+
+                e.preventDefault();
+                var hiddenInput = document.getElementById(hiddenInputId);
+                if (!hiddenInput) {
+                    return;
+                }
+                var form = this;
+
+                $submitBtn.attr('disabled', true);
+
+                KROT.getSolution()
+                    .then(function(sol) {
+                        hiddenInput.value = JSON.stringify(sol);
+                        $submitBtn.attr('disabled', false);
+                        HTMLFormElement.prototype.submit.call(form);
+                    })
+                    .catch(function(err) {
+                        console.error('[captcha.eu] getSolution failed:', err);
+                        $submitBtn.attr('disabled', false);
+                        HTMLFormElement.prototype.submit.call(form);
+                    });
+            });
+
+            return;
+        }
+
+        $form.data('krot-initialized', true);
+
+        KROT.interceptForm($form[0], true);
+
+        $form.on('submit', function(e) {
+            if (parseInt($('#gform_target_page_number_' + formId).val()) > 0) {
+                return;
+            }
+
+            e.preventDefault();
+            var form = this;
+            var $currentBtn = $form.find(':submit');
+
+            $currentBtn.attr('disabled', true);
+
+            KROT.getSolution()
+                .then(function(sol) {
+                    var hidden = form.querySelector('.captcha_at_hidden_field');
+                    if (hidden) {
+                        hidden.value = JSON.stringify(sol);
+                    } else {
+                        console.error('[captcha.eu] captcha_at_hidden_field not found on form');
+                    }
+                    $currentBtn.attr('disabled', false);
+                    HTMLFormElement.prototype.submit.call(form);
+                })
+                .catch(function(err) {
+                    console.error('[captcha.eu] getSolution failed:', err);
+                    $currentBtn.attr('disabled', false);
+                    HTMLFormElement.prototype.submit.call(form);
+                });
+        });
+    }
+
+    // Initialize existing forms
+    function initializeExistingForms() {
+        $('.gform_wrapper form').each(function() {
+            var $form = $(this);
+            var formId = $form.attr('id').replace('gform_', '');
+            var targetPage = parseInt($('#gform_target_page_number_' + formId).val());
+
+            // multistep form -> skip
+            if (targetPage > 0) {
+                return;
+            }
+
+            // single page or last step
+            initializeForm($form);
+        });
+    }
+
+    // Set up MutationObserver to watch for new forms
+    function setupFormObserver() {
+        new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                mutation.addedNodes.forEach(function(node) {
+                    if (node.nodeType !== 1) {
+                        return;
+                    }
+
+                    $(node).find('.gform_wrapper form').each(function() {
+                        initializeForm($(this));
+                    });
+
+                    if ($(node).is('.gform_wrapper form')) {
+                        initializeForm($(node));
+                    }
+                });
+            });
+        }).observe(document.body, { childList: true, subtree: true });
+    }
+
+    // Initialize when DOM is ready
+    $(document).ready(function() {
+        initializeExistingForms();
+        setupFormObserver();
+    });
+
+    // Also handle forms that might be loaded via AJAX
+    $(document).on('gform_post_render', function(event, formId) {
+        var $form = $('#gform_' + formId);
+        var targetPage = parseInt($('#gform_target_page_number_' + formId).val());
+
+        // multistep form and not the last page
+        if (targetPage > 0) {
+            return;
+        }
+
+        // single page or last step of multistep
+        initializeForm($form);
+    });
+})(jQuery);
+//# sourceURL=captcha-eu-wp-js-after
+</script>
+<link rel="https://api.w.org/" href="https://www.ksk-immobilien.de/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.ksk-immobilien.de/wp-json/wp/v2/estate/302177" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.ksk-immobilien.de/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://www.ksk-immobilien.de/?p=302177' />
+<link rel="icon" href="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/cropped-favicon.png?fit=32%2C32" sizes="32x32" />
+<link rel="icon" href="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/cropped-favicon.png?fit=192%2C192" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/cropped-favicon.png?fit=180%2C180" />
+<meta name="msapplication-TileImage" content="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/cropped-favicon.png?fit=270%2C270" />
+<style id="wp-custom-css">
+a:not(.wp-element-button):not(p a) {
+    text-decoration: none !important;
+}
+</style>
+      <script type="text/rocketlazyloadscript">window.gdprAppliesGlobally=true;if(!("cmp_id" in window)||window.cmp_id<1){window.cmp_id=0}if(!("cmp_cdid" in window)){window.cmp_cdid="8fa261eccdca"}if(!("cmp_params" in window)){window.cmp_params=""}if(!("cmp_host" in window)){window.cmp_host="c.delivery.consentmanager.net"}if(!("cmp_cdn" in window)){window.cmp_cdn="cdn.consentmanager.net"}if(!("cmp_proto" in window)){window.cmp_proto="https:"}if(!("cmp_codesrc" in window)){window.cmp_codesrc="1"}window.cmp_getsupportedLangs=function(){var b=["DE","EN","FR","IT","NO","DA","FI","ES","PT","RO","BG","ET","EL","GA","HR","LV","LT","MT","NL","PL","SV","SK","SL","CS","HU","RU","SR","ZH","TR","UK","AR","BS"];if("cmp_customlanguages" in window){for(var a=0;a<window.cmp_customlanguages.length;a++){b.push(window.cmp_customlanguages[a].l.toUpperCase())}}return b};window.cmp_getRTLLangs=function(){return["AR"]};window.cmp_getlang=function(j){if(typeof(j)!="boolean"){j=true}if(j&&typeof(cmp_getlang.usedlang)=="string"&&cmp_getlang.usedlang!==""){return cmp_getlang.usedlang}var g=window.cmp_getsupportedLangs();var c=[];var f=location.hash;var e=location.search;var a="languages" in navigator?navigator.languages:[];if(f.indexOf("cmplang=")!=-1){c.push(f.substr(f.indexOf("cmplang=")+8,2).toUpperCase())}else{if(e.indexOf("cmplang=")!=-1){c.push(e.substr(e.indexOf("cmplang=")+8,2).toUpperCase())}else{if("cmp_setlang" in window&&window.cmp_setlang!=""){c.push(window.cmp_setlang.toUpperCase())}else{if(a.length>0){for(var d=0;d<a.length;d++){c.push(a[d])}}}}}if("language" in navigator){c.push(navigator.language)}if("userLanguage" in navigator){c.push(navigator.userLanguage)}var h="";for(var d=0;d<c.length;d++){var b=c[d].toUpperCase();if(g.indexOf(b)!=-1){h=b;break}if(b.indexOf("-")!=-1){b=b.substr(0,2)}if(g.indexOf(b)!=-1){h=b;break}}if(h==""&&typeof(cmp_getlang.defaultlang)=="string"&&cmp_getlang.defaultlang!==""){return cmp_getlang.defaultlang}else{if(h==""){h="EN"}}h=h.toUpperCase();return h};(function(){var n=document;var p=window;var f="";var b="_en";if("cmp_getlang" in p){f=p.cmp_getlang().toLowerCase();if("cmp_customlanguages" in p){for(var h=0;h<p.cmp_customlanguages.length;h++){if(p.cmp_customlanguages[h].l.toUpperCase()==f.toUpperCase()){f="en";break}}}b="_"+f}function g(e,d){var l="";e+="=";var i=e.length;if(location.hash.indexOf(e)!=-1){l=location.hash.substr(location.hash.indexOf(e)+i,9999)}else{if(location.search.indexOf(e)!=-1){l=location.search.substr(location.search.indexOf(e)+i,9999)}else{return d}}if(l.indexOf("&")!=-1){l=l.substr(0,l.indexOf("&"))}return l}var j=("cmp_proto" in p)?p.cmp_proto:"https:";var o=["cmp_id","cmp_params","cmp_host","cmp_cdn","cmp_proto"];for(var h=0;h<o.length;h++){if(g(o[h],"%%%")!="%%%"){window[o[h]]=g(o[h],"")}}var k=("cmp_ref" in p)?p.cmp_ref:location.href;var q=n.createElement("script");q.setAttribute("data-cmp-ab","1");var c=g("cmpdesign","");var a=g("cmpregulationkey","");q.src=j+"//"+p.cmp_host+"/delivery/cmp.php?"+("cmp_id" in p&&p.cmp_id>0?"id="+p.cmp_id:"")+("cmp_cdid" in p?"cdid="+p.cmp_cdid:"")+"&h="+encodeURIComponent(k)+(c!=""?"&cmpdesign="+encodeURIComponent(c):"")+(a!=""?"&cmpregulationkey="+encodeURIComponent(a):"")+("cmp_params" in p?"&"+p.cmp_params:"")+(n.cookie.length>0?"&__cmpfcc=1":"")+"&l="+f.toLowerCase()+"&o="+(new Date()).getTime();q.type="text/javascript";q.async=true;if(n.currentScript){n.currentScript.parentElement.appendChild(q)}else{if(n.body){n.body.appendChild(q)}else{var m=n.getElementsByTagName("body");if(m.length==0){m=n.getElementsByTagName("div")}if(m.length==0){m=n.getElementsByTagName("span")}if(m.length==0){m=n.getElementsByTagName("ins")}if(m.length==0){m=n.getElementsByTagName("script")}if(m.length==0){m=n.getElementsByTagName("head")}if(m.length>0){m[0].appendChild(q)}}}var q=n.createElement("script");q.src=j+"//"+p.cmp_cdn+"/delivery/js/cmp"+b+".min.js";q.type="text/javascript";q.setAttribute("data-cmp-ab","1");q.async=true;if(n.currentScript){n.currentScript.parentElement.appendChild(q)}else{if(n.body){n.body.appendChild(q)}else{var m=n.getElementsByTagName("body");if(m.length==0){m=n.getElementsByTagName("div")}if(m.length==0){m=n.getElementsByTagName("span")}if(m.length==0){m=n.getElementsByTagName("ins")}if(m.length==0){m=n.getElementsByTagName("script")}if(m.length==0){m=n.getElementsByTagName("head")}if(m.length>0){m[0].appendChild(q)}}}})();window.cmp_addFrame=function(b){if(!window.frames[b]){if(document.body){var a=document.createElement("iframe");a.style.cssText="display:none";a.name=b;document.body.appendChild(a)}else{window.setTimeout(window.cmp_addFrame,10,b)}}};window.cmp_rc=function(h){var b=document.cookie;var f="";var d=0;while(b!=""&&d<100){d++;while(b.substr(0,1)==" "){b=b.substr(1,b.length)}var g=b.substring(0,b.indexOf("="));if(b.indexOf(";")!=-1){var c=b.substring(b.indexOf("=")+1,b.indexOf(";"))}else{var c=b.substr(b.indexOf("=")+1,b.length)}if(h==g){f=c}var e=b.indexOf(";")+1;if(e==0){e=b.length}b=b.substring(e,b.length)}return(f)};window.cmp_stub=function(){var a=arguments;__cmp.a=__cmp.a||[];if(!a.length){return __cmp.a}else{if(a[0]==="ping"){if(a[1]===2){a[2]({gdprApplies:gdprAppliesGlobally,cmpLoaded:false,cmpStatus:"stub",displayStatus:"hidden",apiVersion:"2.0",cmpId:31},true)}else{a[2](false,true)}}else{if(a[0]==="getUSPData"){a[2]({version:1,uspString:window.cmp_rc("")},true)}else{if(a[0]==="getTCData"){__cmp.a.push([].slice.apply(a))}else{if(a[0]==="addEventListener"||a[0]==="removeEventListener"){__cmp.a.push([].slice.apply(a))}else{if(a.length==4&&a[3]===false){a[2]({},false)}else{__cmp.a.push([].slice.apply(a))}}}}}}};window.cmp_msghandler=function(d){var a=typeof d.data==="string";try{var c=a?JSON.parse(d.data):d.data}catch(f){var c=null}if(typeof(c)==="object"&&c!==null&&"__cmpCall" in c){var b=c.__cmpCall;window.__cmp(b.command,b.parameter,function(h,g){var e={__cmpReturn:{returnValue:h,success:g,callId:b.callId}};d.source.postMessage(a?JSON.stringify(e):e,"*")})}if(typeof(c)==="object"&&c!==null&&"__uspapiCall" in c){var b=c.__uspapiCall;window.__uspapi(b.command,b.version,function(h,g){var e={__uspapiReturn:{returnValue:h,success:g,callId:b.callId}};d.source.postMessage(a?JSON.stringify(e):e,"*")})}if(typeof(c)==="object"&&c!==null&&"__tcfapiCall" in c){var b=c.__tcfapiCall;window.__tcfapi(b.command,b.version,function(h,g){var e={__tcfapiReturn:{returnValue:h,success:g,callId:b.callId}};d.source.postMessage(a?JSON.stringify(e):e,"*")},b.parameter)}};window.cmp_setStub=function(a){if(!(a in window)||(typeof(window[a])!=="function"&&typeof(window[a])!=="object"&&(typeof(window[a])==="undefined"||window[a]!==null))){window[a]=window.cmp_stub;window[a].msgHandler=window.cmp_msghandler;window.addEventListener("message",window.cmp_msghandler,false)}};window.cmp_addFrame("__cmpLocator");if(!("cmp_disableusp" in window)||!window.cmp_disableusp){window.cmp_addFrame("__uspapiLocator")}if(!("cmp_disabletcf" in window)||!window.cmp_disabletcf){window.cmp_addFrame("__tcfapiLocator")}window.cmp_setStub("__cmp");if(!("cmp_disabletcf" in window)||!window.cmp_disabletcf){window.cmp_setStub("__tcfapi")}if(!("cmp_disableusp" in window)||!window.cmp_disableusp){window.cmp_setStub("__uspapi")};</script>
+  <!-- Google Tag Manager -->
+<script type="text/rocketlazyloadscript">
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NGMMJ48');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager -->
+<script type="text/rocketlazyloadscript">
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5BGK2T2');
+</script>
+<!-- End Google Tag Manager -->
+  <meta name="generator" content="WP Rocket 3.24.3" data-wpr-features="wpr_delay_js wpr_defer_js wpr_minify_js wpr_preconnect_external_domains wpr_oci wpr_minify_css wpr_cdn wpr_insights" /></head>
+<body class="wp-singular estate-template-default single single-estate postid-302177 wp-theme-360vier-themeresources bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896 app-data index-data singular-data single-data single-estate-data single-estate-bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896-data">
+<a href="#root" class="visually-hidden-focusable skip-link">Zum Hauptinhalt springen</a>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGMMJ48"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BGK2T2"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header  class="-desktop">
+  <div  class="container-fluid">
+    <div  class="row align-items-center justify-content-between">
+      <div class="col-auto">
+        <a href="https://www.ksk-immobilien.de/" class="logo">
+          <img width="145" height="25" src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/RZ_Logo_30Jahre_QUER_Rot_Rot-scaled.webp" alt="KSK-Immobilien - Zur Startseite" />
+          <img
+            width="145"
+            height="25"
+            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/RZ_Logo_30Jahre_QUER_Rot_Rot-scaled.webp"
+            alt="KSK-Immobilien - Zur Startseite"
+            class="sticky"
+          />
+        </a>
+      </div>
+
+      <nav aria-label="Hauptnavigation">
+        <ul class="top-nav col-auto align-self-stretch">
+                      <li class="menu-item menu-item--has-children">
+                              <div class="menu-item__primary">
+                  <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-verkaufen/" >
+                    Immobilie verkaufen
+                  </a>
+                </div>
+                <ul class="submenu" id="main-nav-sub-0">
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/privat-verkaufen/" >
+                        Privat verkaufen
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-bewerten/" >
+                        Immobilie bewerten
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-verkaufen/wohnflaechenberechnung/" >
+                        Wohnflächenberechnung
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-verkaufen/energieausweis/" >
+                        Energieausweis
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-vermieten/" >
+                        Immobilie vermieten
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-verkaufen/professionelle-immobilienbesichtigung/" >
+                        Immobilienbesichtigung
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-verkaufen/wohnmarktanalyse-mit-ksk-immobilien/" >
+                        Wohnmarktanalyse
+                      </a>
+                    </li>
+                                  </ul>
+                          </li>
+                      <li class="menu-item menu-item--has-children">
+                              <div class="menu-item__primary">
+                  <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-finden/" >
+                    Immobilie finden
+                  </a>
+                </div>
+                <ul class="submenu" id="main-nav-sub-1">
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/neubauprojekte/" >
+                        Neubauprojekte
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/anlageimmobilien-investmentimmobilien/" >
+                        Anlageimmobilien kaufen
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/anlageimmobilien-investmentimmobilien/mikroapartments/" >
+                        Mikroapartments
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-finanzieren/" >
+                        Immobilie finanzieren
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-kaufen/" >
+                        Immobilie kaufen
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/immobilie-mieten/" >
+                        Immobilie mieten
+                      </a>
+                    </li>
+                                  </ul>
+                          </li>
+                      <li class="menu-item menu-item--has-children">
+                              <div class="menu-item__primary">
+                  <a class="menu-link" href="#" >
+                    Experten vor Ort
+                  </a>
+                </div>
+                <ul class="submenu" id="main-nav-sub-2">
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/standort/rhein-erft-kreis/" >
+                        Rhein-Erft-Kreis
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/standort/rhein-sieg-kreis/" >
+                        Rhein-Sieg-Kreis
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/standort/rheinisch-bergischer-kreis/" >
+                        Rheinisch-Bergischer Kreis
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/standort/oberbergischer-kreis/" >
+                        Oberbergischer Kreis
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/standort/koeln/" >
+                        Köln
+                      </a>
+                    </li>
+                                  </ul>
+                          </li>
+                      <li class="menu-item menu-item--has-children">
+                              <div class="menu-item__primary">
+                  <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/" >
+                    Wissen und Ratgeber
+                  </a>
+                </div>
+                <ul class="submenu" id="main-nav-sub-3">
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/ratgeber/" >
+                        Immobilienratgeber
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/marktbericht/" >
+                        Marktbericht
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/lexikon/" >
+                        Immobilienlexikon
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienverkauf-ohne-makler/" >
+                        Immobilienverkauf ohne Makler
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienvermietung/" >
+                        Immobilienvermietung
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/neubau/" >
+                        Neubau
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/nachhaltig-bauen-und-wohnen/" >
+                        Nachhaltig Bauen und Wohnen
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/steuern/" >
+                        Steuern
+                      </a>
+                    </li>
+                                      <li class="menu-item">
+                      <a class="menu-link" href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienpreise/" >
+                        Immobilienpreise
+                      </a>
+                    </li>
+                                  </ul>
+                          </li>
+                      <li class="menu-item">
+                              <a class="menu-link" href="https://www.ksk-immobilien.de/privat-verkaufen/" >
+                  Privat verkaufen
+                </a>
+                          </li>
+                  </ul>
+      </nav>
+
+      <nav aria-label="Sekundäre Navigation">
+      <ul class="side-nav col-auto align-self-stretch">
+                  <li class="menu-item menu-item--cart">
+            <span class="menu-link">
+              <a href="https://www.ksk-immobilien.de/privat-verkaufen/checkout/cart" aria-label="Warenkorb öffnen">
+                <svg class="dhsv-svg" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9487 7.45483L12.6991 7.45518V7.70483V7.70485V7.70485V7.70486V7.70488V7.70489V7.70491V7.70493V7.70496V7.70498V7.70501V7.70504V7.70507V7.70511V7.70515V7.70519V7.70523V7.70527V7.70532V7.70537V7.70542V7.70548V7.70553V7.70559V7.70566V7.70572V7.70579V7.70586V7.70593V7.706V7.70608V7.70615V7.70623V7.70632V7.7064V7.70649V7.70658V7.70667V7.70677V7.70687V7.70696V7.70707V7.70717V7.70728V7.70739V7.7075V7.70761V7.70773V7.70784V7.70796V7.70809V7.70821V7.70834V7.70847V7.7086V7.70874V7.70887V7.70901V7.70915V7.7093V7.70944V7.70959V7.70974V7.70989V7.71005V7.7102V7.71036V7.71052V7.71069V7.71085V7.71102V7.71119V7.71137V7.71154V7.71172V7.7119V7.71208V7.71226V7.71245V7.71264V7.71283V7.71302V7.71322V7.71341V7.71361V7.71382V7.71402V7.71423V7.71443V7.71464V7.71486V7.71507V7.71529V7.71551V7.71573V7.71595V7.71618V7.71641V7.71664V7.71687V7.7171V7.71734V7.71758V7.71782V7.71807V7.71831V7.71856V7.71881V7.71906V7.71931V7.71957V7.71983V7.72009V7.72035V7.72062V7.72088V7.72115V7.72142V7.72169V7.72197V7.72225V7.72253V7.72281V7.72309V7.72338V7.72367V7.72396V7.72425V7.72454V7.72484V7.72514V7.72544V7.72574V7.72604V7.72635V7.72666V7.72697V7.72728V7.7276V7.72791V7.72823V7.72855V7.72888V7.7292V7.72953V7.72986V7.73019V7.73052V7.73086V7.7312V7.73154V7.73188V7.73222V7.73257V7.73291V7.73326V7.73361V7.73397V7.73432V7.73468V7.73504V7.7354V7.73577V7.73613V7.7365V7.73687V7.73724V7.73761V7.73799V7.73837V7.73874V7.73913V7.73951V7.73989V7.74028V7.74067V7.74106V7.74145V7.74185V7.74225V7.74265V7.74305V7.74345V7.74385V7.74426V7.74467V7.74508V7.74549V7.74591V7.74632V7.74674V7.74716V7.74758V7.74801V7.74843V7.74886V7.74929V7.74972V7.75015V7.75059V7.75102V7.75146V7.7519V7.75235V7.75279V7.75324V7.75369V7.75414V7.75459V7.75504V7.7555V7.75596V7.75642V7.75688V7.75734V7.7578V7.75827V7.75874V7.75921V7.75968V7.76016V7.76063V7.76111V7.76159V7.76207V7.76256V7.76304V7.76353V7.76402V7.76451V7.765V7.76549V7.76599V7.76649V7.76699V7.76749V7.76799V7.76849V7.769V7.76951V7.77002V7.77053V7.77104V7.77156V7.77208V7.7726V7.77312V7.77364V7.77416V7.77469V7.77522V7.77575V7.77628V7.77681V7.77734V7.77788V7.77842V7.77896V7.7795V7.78004V7.78059V7.78113V7.78168V7.78223V7.78278V7.78334V7.78389V7.78445V7.78501V7.78557V7.78613V7.78669V7.78726V7.78783V7.78839V7.78896V7.78954V7.79011V7.79068V7.79126V7.79184V7.79242V7.793V7.79359V7.79417V7.79476V7.79535V7.79594V7.79653V7.79712V7.79772V7.79831V7.79891V7.79951V7.80011V7.80072V7.80132V7.80193V7.80253V7.80314V7.80375V7.80437V7.80498V7.8056V7.80621V7.80683V7.80745V7.80808V7.8087V7.80933V7.80995V7.81058V7.81121V7.81184V7.81248V7.81311V7.81375V7.81438V7.81502V7.81566V7.81631V7.81695V7.8176V7.81824V7.81889V7.81954V7.82019V7.82085V7.8215V7.82216V7.82282V7.82348V7.82414V7.8248V7.82546V7.82613V7.82679V7.82746V7.82813V7.8288V7.82948V7.83015V7.83083V7.8315V7.83218V7.83286V7.83354V7.83423V7.83491V7.8356V7.83628V7.83697V7.83766V7.83835V7.83905V7.83974V7.84044V7.84114V7.84184V7.84254V7.84324V7.84394V7.84465V7.84535V7.84606V7.84677V7.84748V7.84819V7.8489V7.84962V7.85033V7.85105V7.85177V7.85249V7.85321V7.85393V7.85466V7.85538V7.85611V7.85684V7.85757V7.8583V7.85903V7.85977V7.8605V7.86124V7.86198V7.86272V7.86346V7.8642V7.86494V7.86569V7.86643V7.86718V7.86793V7.86868V7.86943V7.87018V7.87094V7.87169V7.87245V7.87321V7.87397V7.87473V7.87549V7.87625V7.87702V7.87778V7.87855V7.87932V7.88009V7.88086V7.88163V7.8824V7.88318V7.88395V7.88473V7.88551V7.88629V7.88707V7.88785V7.88864V7.88942V7.89021V7.89099V7.89178V7.89257V7.89336V7.89416V7.89495V7.89574V7.89654V7.89734V7.89814V7.89894V7.89974V7.90054V7.90134V7.90215V7.90295V7.90376V7.90457V7.90538V7.90619V7.907V7.90781V7.90863V7.90944V7.91026V7.91107V7.91189V7.91271V7.91353V7.91436V7.91518V7.916V7.91683V7.91766V7.91849V7.91931V7.92015V7.92098V7.92181V7.92264V7.92348V7.92431V7.92515V7.92599V7.92683V7.92767V7.92851V7.92935V7.9302V7.93104V7.93189V7.93273V7.93358V7.93443V7.93528V7.93613V7.93699V7.93784V7.9387V7.93955V7.94041V7.94127V7.94213V7.94299V7.94385V7.94471V7.94557V7.94644V7.9473V7.94817V7.94904V7.9499V7.95077V7.95164V7.95252V7.95339V7.95426V7.95514V7.95601V7.95689V7.95777V7.95865V7.95953V7.96041V7.96129V7.96217L12.6991 7.96306L12.6991 7.96399C12.6994 8.03919 12.6995 8.11112 12.6995 8.16428V8.22791L12.6995 8.24548L12.6995 8.25006L12.6995 8.25123L12.6995 8.25151V8.25158V8.2516L12.6991 8.50228L12.9498 8.50193L24.8451 8.48498L21.5384 16.5626L10.6326 16.5629L5.52196 3.82689L5.459 3.67H5.28994H1.38782H1.13781L1.13782 3.92L1.13782 4.17883V4.17883L1.13782 4.37962L1.13782 4.44329L1.13782 4.46089L1.13782 4.4655L1.13782 4.46668V4.46698L1.13782 4.46706V4.46708V4.46708L1.38782 4.46709L1.13782 4.46708L1.13781 4.71709H1.38782H4.7832L9.89388 17.4531L9.95684 17.61L10.1259 17.61L22.068 17.6097L22.2358 17.6097L22.2993 17.4544L26.2592 7.78159L26.4005 7.43636L26.0275 7.43687L12.9487 7.45483Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+<path d="M12.9494 19.7426C11.6554 19.7426 10.6074 20.806 10.6074 22.1076C10.6074 23.4091 11.6553 24.4726 12.9494 24.4726C14.2441 24.4726 15.2918 23.4096 15.2918 22.1076C15.2918 20.8063 14.2442 19.7426 12.9494 19.7426ZM12.9494 23.43C12.2356 23.43 11.6486 22.8398 11.6486 22.1072C11.6486 21.3747 12.2356 20.7845 12.9494 20.7845C13.6635 20.7845 14.2507 21.3748 14.2507 22.1072C14.2507 22.8398 13.6633 23.43 12.9494 23.43Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+<path d="M19.742 19.7426C18.4477 19.7426 17.3998 20.806 17.3998 22.1076C17.3998 23.4092 18.4477 24.4726 19.742 24.4726C21.0365 24.4726 22.0842 23.4095 22.0842 22.1076C22.0842 20.8063 21.0365 19.7426 19.742 19.7426ZM19.742 23.43C19.0279 23.43 18.4409 22.8398 18.4409 22.1072C18.4409 21.3747 19.0279 20.7845 19.742 20.7845C20.4558 20.7845 21.043 21.3747 21.043 22.1072C21.043 22.8398 20.4558 23.43 19.742 23.43Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+</svg>              </a>
+            </span>
+          </li>
+        
+          <li class="menu-item menu-item--profile">
+            <button
+              class="menu-link menu-item--profile-toggle"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="profile-menu"
+              aria-label="Profil öffnen"
+            >
+              
+              <svg class="dhsv-svg inactive" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16 3C8.832 3 3 8.832 3 16s5.832 13 13 13 13-5.832 13-13S23.168 3 16 3zm0 2c6.086 0 11 4.914 11 11s-4.914 11-11 11S5 22.086 5 16 9.914 5 16 5zm0 3c-2.75 0-5 2.25-5 5 0 1.516.707 2.863 1.781 3.781A7.005 7.005 0 009 23h2c0-2.773 2.227-5 5-5s5 2.227 5 5h2c0-2.7-1.531-5.05-3.781-6.219C20.293 15.863 21 14.516 21 13c0-2.75-2.25-5-5-5zm0 2c1.668 0 3 1.332 3 3s-1.332 3-3 3-3-1.332-3-3 1.332-3 3-3z"/></svg>              
+              <svg class="dhsv-svg active" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M7.219 5.781L5.78 7.22 14.563 16 5.78 24.781l1.44 1.439L16 17.437l8.781 8.782 1.438-1.438L17.437 16l8.782-8.781L24.78 5.78 16 14.563z"/></svg>            </button>
+
+            <div
+              id="profile-menu"
+              class="side-nav__dropdown"
+              hidden
+              role="list"
+            >
+              <div  class="profile-dropdown">
+      <div  class="profile-dropdown__content-wrapper">
+      <div class="dhsv_button align-left">
+        <a href="/login/" class="btn btn--primary btn--fullwidth">Anmelden</a>
+      </div>
+      <div class="dhsv_button align-left">
+        <a href="/signup/" class="btn btn--light btn--fullwidth">Registrieren</a>
+      </div>
+    </div>
+  </div>
+            </div>
+          </li>
+
+                  <li class="menu-item menu-item--phone">
+            <span class="menu-link">
+              <a href="tel:02211794940" aria-label="Anrufen: 02211794940">
+                <svg class="dhsv-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M8.656 3c-.523 0-1.039.188-1.469.531l-.062.031-.031.032-3.125 3.219.031.03a3.134 3.134 0 00-.844 3.376c.004.008-.004.023 0 .031.848 2.426 3.016 7.11 7.25 11.344 4.25 4.25 8.996 6.332 11.344 7.25h.031a3.59 3.59 0 003.469-.688L28.406 25c.828-.828.828-2.266 0-3.094l-4.062-4.062-.032-.063c-.828-.828-2.296-.828-3.125 0l-2 2a16.176 16.176 0 01-4.093-2.812c-1.637-1.563-2.473-3.36-2.781-4.063l2-2c.84-.84.855-2.238-.032-3.062l.031-.032-.093-.093-4-4.125-.031-.031-.063-.032A2.356 2.356 0 008.656 3zm0 2a.35.35 0 01.219.094l4 4.093.094.094c-.008-.008.058.098-.063.219l-2.5 2.5-.469.438.22.624s1.148 3.075 3.562 5.376l.219.187C16.261 20.746 19 21.906 19 21.906l.625.282 2.969-2.97c.172-.171.14-.171.312 0L27 23.314c.172.171.172.109 0 .28l-3.063 3.063c-.46.395-.949.477-1.53.282-2.266-.891-6.669-2.825-10.595-6.75-3.957-3.958-6.023-8.446-6.78-10.625-.153-.407-.044-1.008.312-1.313l.062-.063 3.032-3.093A.35.35 0 018.655 5z"/></svg>              </a>
+            </span>
+            <div class="phone-popup">0221 179494-0</div>
+          </li>
+        
+                  <li class="menu-item menu-item--contact">
+            <span class="menu-link">
+              <a href="https://www.ksk-immobilien.de/kontakt/" aria-label="Kontaktseite aufrufen">
+                <svg class="dhsv-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M3 8v18h26V8zm4.313 2h17.375L16 15.781zM5 10.875l10.438 6.969.562.343.563-.343L27 10.875V24H5z"/></svg>              </a>
+            </span>
+          </li>
+        
+          <li class="menu-item menu-item--burger">
+            <button
+              class="menu-link menu-item--burger-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              aria-label="Hauptmenü öffnen"
+            >
+              
+              <svg class="dhsv-svg inactive" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M4 7v2h24V7zm0 8v2h24v-2zm0 8v2h24v-2z"/></svg>              
+              <svg class="dhsv-svg active" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M7.219 5.781L5.78 7.22 14.563 16 5.78 24.781l1.44 1.439L16 17.437l8.781 8.782 1.438-1.438L17.437 16l8.782-8.781L24.78 5.78 16 14.563z"/></svg>            </button>
+
+            <div
+              id="mobile-menu"
+              class="side-nav__dropdown"
+              hidden
+            >
+              <ul class="submenu" aria-label="Untermenü">
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/ueber-uns/">
+                      Über uns
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/karriere/">
+                      Karriere
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/presse/">
+                      Presse
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/aktuelles/">
+                      Aktuelles
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/newsletter/">
+                      Newsletter
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/kontakt/">
+                      Kontakt
+                    </a>
+                  </li>
+                                  <li class="menu-item">
+                    <a class="menu-link" href="https://www.ksk-immobilien.de/feedback/">
+                      Feedback und Hilfe
+                    </a>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+      </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<header  class="-mobile">
+  <div  class="container-fluid">
+    <div  class="row align-items-center justify-content-between">
+      <div class="col-auto">
+        <a href="https://www.ksk-immobilien.de/" class="logo">
+          <img width="115" height="20" src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/RZ_Logo_30Jahre_QUER_Rot_Rot-scaled.webp" alt="KSK Immobilien - Zur Startseite"/>
+        </a>
+      </div>
+      <div class="col-auto align-self-end side-nav">
+        <ul class="side-nav">
+                  <li class="menu-item menu-item--cart">
+            <span class="menu-link">
+              <a href="https://www.ksk-immobilien.de/privat-verkaufen/checkout/cart" aria-label="Warenkorb öffnen">
+                <svg class="dhsv-svg" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9487 7.45483L12.6991 7.45518V7.70483V7.70485V7.70485V7.70486V7.70488V7.70489V7.70491V7.70493V7.70496V7.70498V7.70501V7.70504V7.70507V7.70511V7.70515V7.70519V7.70523V7.70527V7.70532V7.70537V7.70542V7.70548V7.70553V7.70559V7.70566V7.70572V7.70579V7.70586V7.70593V7.706V7.70608V7.70615V7.70623V7.70632V7.7064V7.70649V7.70658V7.70667V7.70677V7.70687V7.70696V7.70707V7.70717V7.70728V7.70739V7.7075V7.70761V7.70773V7.70784V7.70796V7.70809V7.70821V7.70834V7.70847V7.7086V7.70874V7.70887V7.70901V7.70915V7.7093V7.70944V7.70959V7.70974V7.70989V7.71005V7.7102V7.71036V7.71052V7.71069V7.71085V7.71102V7.71119V7.71137V7.71154V7.71172V7.7119V7.71208V7.71226V7.71245V7.71264V7.71283V7.71302V7.71322V7.71341V7.71361V7.71382V7.71402V7.71423V7.71443V7.71464V7.71486V7.71507V7.71529V7.71551V7.71573V7.71595V7.71618V7.71641V7.71664V7.71687V7.7171V7.71734V7.71758V7.71782V7.71807V7.71831V7.71856V7.71881V7.71906V7.71931V7.71957V7.71983V7.72009V7.72035V7.72062V7.72088V7.72115V7.72142V7.72169V7.72197V7.72225V7.72253V7.72281V7.72309V7.72338V7.72367V7.72396V7.72425V7.72454V7.72484V7.72514V7.72544V7.72574V7.72604V7.72635V7.72666V7.72697V7.72728V7.7276V7.72791V7.72823V7.72855V7.72888V7.7292V7.72953V7.72986V7.73019V7.73052V7.73086V7.7312V7.73154V7.73188V7.73222V7.73257V7.73291V7.73326V7.73361V7.73397V7.73432V7.73468V7.73504V7.7354V7.73577V7.73613V7.7365V7.73687V7.73724V7.73761V7.73799V7.73837V7.73874V7.73913V7.73951V7.73989V7.74028V7.74067V7.74106V7.74145V7.74185V7.74225V7.74265V7.74305V7.74345V7.74385V7.74426V7.74467V7.74508V7.74549V7.74591V7.74632V7.74674V7.74716V7.74758V7.74801V7.74843V7.74886V7.74929V7.74972V7.75015V7.75059V7.75102V7.75146V7.7519V7.75235V7.75279V7.75324V7.75369V7.75414V7.75459V7.75504V7.7555V7.75596V7.75642V7.75688V7.75734V7.7578V7.75827V7.75874V7.75921V7.75968V7.76016V7.76063V7.76111V7.76159V7.76207V7.76256V7.76304V7.76353V7.76402V7.76451V7.765V7.76549V7.76599V7.76649V7.76699V7.76749V7.76799V7.76849V7.769V7.76951V7.77002V7.77053V7.77104V7.77156V7.77208V7.7726V7.77312V7.77364V7.77416V7.77469V7.77522V7.77575V7.77628V7.77681V7.77734V7.77788V7.77842V7.77896V7.7795V7.78004V7.78059V7.78113V7.78168V7.78223V7.78278V7.78334V7.78389V7.78445V7.78501V7.78557V7.78613V7.78669V7.78726V7.78783V7.78839V7.78896V7.78954V7.79011V7.79068V7.79126V7.79184V7.79242V7.793V7.79359V7.79417V7.79476V7.79535V7.79594V7.79653V7.79712V7.79772V7.79831V7.79891V7.79951V7.80011V7.80072V7.80132V7.80193V7.80253V7.80314V7.80375V7.80437V7.80498V7.8056V7.80621V7.80683V7.80745V7.80808V7.8087V7.80933V7.80995V7.81058V7.81121V7.81184V7.81248V7.81311V7.81375V7.81438V7.81502V7.81566V7.81631V7.81695V7.8176V7.81824V7.81889V7.81954V7.82019V7.82085V7.8215V7.82216V7.82282V7.82348V7.82414V7.8248V7.82546V7.82613V7.82679V7.82746V7.82813V7.8288V7.82948V7.83015V7.83083V7.8315V7.83218V7.83286V7.83354V7.83423V7.83491V7.8356V7.83628V7.83697V7.83766V7.83835V7.83905V7.83974V7.84044V7.84114V7.84184V7.84254V7.84324V7.84394V7.84465V7.84535V7.84606V7.84677V7.84748V7.84819V7.8489V7.84962V7.85033V7.85105V7.85177V7.85249V7.85321V7.85393V7.85466V7.85538V7.85611V7.85684V7.85757V7.8583V7.85903V7.85977V7.8605V7.86124V7.86198V7.86272V7.86346V7.8642V7.86494V7.86569V7.86643V7.86718V7.86793V7.86868V7.86943V7.87018V7.87094V7.87169V7.87245V7.87321V7.87397V7.87473V7.87549V7.87625V7.87702V7.87778V7.87855V7.87932V7.88009V7.88086V7.88163V7.8824V7.88318V7.88395V7.88473V7.88551V7.88629V7.88707V7.88785V7.88864V7.88942V7.89021V7.89099V7.89178V7.89257V7.89336V7.89416V7.89495V7.89574V7.89654V7.89734V7.89814V7.89894V7.89974V7.90054V7.90134V7.90215V7.90295V7.90376V7.90457V7.90538V7.90619V7.907V7.90781V7.90863V7.90944V7.91026V7.91107V7.91189V7.91271V7.91353V7.91436V7.91518V7.916V7.91683V7.91766V7.91849V7.91931V7.92015V7.92098V7.92181V7.92264V7.92348V7.92431V7.92515V7.92599V7.92683V7.92767V7.92851V7.92935V7.9302V7.93104V7.93189V7.93273V7.93358V7.93443V7.93528V7.93613V7.93699V7.93784V7.9387V7.93955V7.94041V7.94127V7.94213V7.94299V7.94385V7.94471V7.94557V7.94644V7.9473V7.94817V7.94904V7.9499V7.95077V7.95164V7.95252V7.95339V7.95426V7.95514V7.95601V7.95689V7.95777V7.95865V7.95953V7.96041V7.96129V7.96217L12.6991 7.96306L12.6991 7.96399C12.6994 8.03919 12.6995 8.11112 12.6995 8.16428V8.22791L12.6995 8.24548L12.6995 8.25006L12.6995 8.25123L12.6995 8.25151V8.25158V8.2516L12.6991 8.50228L12.9498 8.50193L24.8451 8.48498L21.5384 16.5626L10.6326 16.5629L5.52196 3.82689L5.459 3.67H5.28994H1.38782H1.13781L1.13782 3.92L1.13782 4.17883V4.17883L1.13782 4.37962L1.13782 4.44329L1.13782 4.46089L1.13782 4.4655L1.13782 4.46668V4.46698L1.13782 4.46706V4.46708V4.46708L1.38782 4.46709L1.13782 4.46708L1.13781 4.71709H1.38782H4.7832L9.89388 17.4531L9.95684 17.61L10.1259 17.61L22.068 17.6097L22.2358 17.6097L22.2993 17.4544L26.2592 7.78159L26.4005 7.43636L26.0275 7.43687L12.9487 7.45483Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+<path d="M12.9494 19.7426C11.6554 19.7426 10.6074 20.806 10.6074 22.1076C10.6074 23.4091 11.6553 24.4726 12.9494 24.4726C14.2441 24.4726 15.2918 23.4096 15.2918 22.1076C15.2918 20.8063 14.2442 19.7426 12.9494 19.7426ZM12.9494 23.43C12.2356 23.43 11.6486 22.8398 11.6486 22.1072C11.6486 21.3747 12.2356 20.7845 12.9494 20.7845C13.6635 20.7845 14.2507 21.3748 14.2507 22.1072C14.2507 22.8398 13.6633 23.43 12.9494 23.43Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+<path d="M19.742 19.7426C18.4477 19.7426 17.3998 20.806 17.3998 22.1076C17.3998 23.4092 18.4477 24.4726 19.742 24.4726C21.0365 24.4726 22.0842 23.4095 22.0842 22.1076C22.0842 20.8063 21.0365 19.7426 19.742 19.7426ZM19.742 23.43C19.0279 23.43 18.4409 22.8398 18.4409 22.1072C18.4409 21.3747 19.0279 20.7845 19.742 20.7845C20.4558 20.7845 21.043 21.3747 21.043 22.1072C21.043 22.8398 20.4558 23.43 19.742 23.43Z" fill="#444444" stroke="#444444" stroke-width="0.5"/>
+</svg>              </a>
+            </span>
+          </li>
+        
+          <li class="menu-item menu-item--profile">
+            <button
+              class="menu-link menu-item--profile-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-user-menu"
+              aria-label="Profil öffnen"
+            >
+              <svg class="dhsv-svg inactive" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16 3C8.832 3 3 8.832 3 16s5.832 13 13 13 13-5.832 13-13S23.168 3 16 3zm0 2c6.086 0 11 4.914 11 11s-4.914 11-11 11S5 22.086 5 16 9.914 5 16 5zm0 3c-2.75 0-5 2.25-5 5 0 1.516.707 2.863 1.781 3.781A7.005 7.005 0 009 23h2c0-2.773 2.227-5 5-5s5 2.227 5 5h2c0-2.7-1.531-5.05-3.781-6.219C20.293 15.863 21 14.516 21 13c0-2.75-2.25-5-5-5zm0 2c1.668 0 3 1.332 3 3s-1.332 3-3 3-3-1.332-3-3 1.332-3 3-3z"/></svg>              <svg class="dhsv-svg active" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M7.219 5.781L5.78 7.22 14.563 16 5.78 24.781l1.44 1.439L16 17.437l8.781 8.782 1.438-1.438L17.437 16l8.782-8.781L24.78 5.78 16 14.563z"/></svg>            </button>
+          </li>
+
+                  <li class="menu-item menu-item--phone">
+            <span class="menu-link">
+              <a href="tel:02211794940" aria-label="Anrufen: 02211794940">
+                <svg class="dhsv-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M8.656 3c-.523 0-1.039.188-1.469.531l-.062.031-.031.032-3.125 3.219.031.03a3.134 3.134 0 00-.844 3.376c.004.008-.004.023 0 .031.848 2.426 3.016 7.11 7.25 11.344 4.25 4.25 8.996 6.332 11.344 7.25h.031a3.59 3.59 0 003.469-.688L28.406 25c.828-.828.828-2.266 0-3.094l-4.062-4.062-.032-.063c-.828-.828-2.296-.828-3.125 0l-2 2a16.176 16.176 0 01-4.093-2.812c-1.637-1.563-2.473-3.36-2.781-4.063l2-2c.84-.84.855-2.238-.032-3.062l.031-.032-.093-.093-4-4.125-.031-.031-.063-.032A2.356 2.356 0 008.656 3zm0 2a.35.35 0 01.219.094l4 4.093.094.094c-.008-.008.058.098-.063.219l-2.5 2.5-.469.438.22.624s1.148 3.075 3.562 5.376l.219.187C16.261 20.746 19 21.906 19 21.906l.625.282 2.969-2.97c.172-.171.14-.171.312 0L27 23.314c.172.171.172.109 0 .28l-3.063 3.063c-.46.395-.949.477-1.53.282-2.266-.891-6.669-2.825-10.595-6.75-3.957-3.958-6.023-8.446-6.78-10.625-.153-.407-.044-1.008.312-1.313l.062-.063 3.032-3.093A.35.35 0 018.655 5z"/></svg>              </a>
+            </span>
+          </li>
+        
+                  <li class="menu-item menu-item--contact">
+            <span class="menu-link">
+              <a href="https://www.ksk-immobilien.de/kontakt/" aria-label="Kontaktseite aufrufen">
+                <svg class="dhsv-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M3 8v18h26V8zm4.313 2h17.375L16 15.781zM5 10.875l10.438 6.969.562.343.563-.343L27 10.875V24H5z"/></svg>              </a>
+            </span>
+          </li>
+        
+          <li class="menu-item menu-item--burger">
+            <button
+              class="menu-link menu-item--burger-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="dhsv-mobile-menu-panel"
+              aria-label="Hauptmenü öffnen"
+            >
+              <svg class="dhsv-svg inactive" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M4 7v2h24V7zm0 8v2h24v-2zm0 8v2h24v-2z"/></svg>              <svg class="dhsv-svg active" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M7.219 5.781L5.78 7.22 14.563 16 5.78 24.781l1.44 1.439L16 17.437l8.781 8.782 1.438-1.438L17.437 16l8.782-8.781L24.78 5.78 16 14.563z"/></svg>            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+<div  id="mobile-user-menu" class="user-menu" aria-hidden="true" inert>
+  <div class="profile-dropdown">
+      <div class="profile-dropdown__content-wrapper">
+      <div class="dhsv_button align-left">
+        <a href="/login/" class="btn btn--primary btn--fullwidth">Anmelden</a>
+      </div>
+      <div class="dhsv_button align-left">
+        <a href="/signup/" class="btn btn--light btn--fullwidth">Registrieren</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div  id="dhsv-mobile-menu-panel" class="dhsv-mobile-menu" aria-hidden="true" inert>
+  <button type="button" class="title" aria-label="Zurück zur Hauptansicht">
+    <span>Zurück</span>
+  </button>
+  <nav aria-label="Mobil-Hauptmenü" role="navigation">
+  <ul class="menu">
+          <li class="has-children">
+        <a href="https://www.ksk-immobilien.de/immobilie-verkaufen/">
+          Immobilie verkaufen
+        </a>
+                  <ul>
+                          <li style="animation-delay: 0.05s;">
+                <a href="https://www.ksk-immobilien.de/privat-verkaufen/">
+                  Privat verkaufen
+                </a>
+              </li>
+                          <li style="animation-delay: 0.1s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-bewerten/">
+                  Immobilie bewerten
+                </a>
+              </li>
+                          <li style="animation-delay: 0.15s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-verkaufen/wohnflaechenberechnung/">
+                  Wohnflächenberechnung
+                </a>
+              </li>
+                          <li style="animation-delay: 0.2s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-verkaufen/energieausweis/">
+                  Energieausweis
+                </a>
+              </li>
+                          <li style="animation-delay: 0.25s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-vermieten/">
+                  Immobilie vermieten
+                </a>
+              </li>
+                          <li style="animation-delay: 0.3s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-verkaufen/professionelle-immobilienbesichtigung/">
+                  Immobilienbesichtigung
+                </a>
+              </li>
+                          <li style="animation-delay: 0.35s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-verkaufen/wohnmarktanalyse-mit-ksk-immobilien/">
+                  Wohnmarktanalyse
+                </a>
+              </li>
+                      </ul>
+              </li>
+          <li class="has-children">
+        <a href="https://www.ksk-immobilien.de/immobilie-finden/">
+          Immobilie finden
+        </a>
+                  <ul>
+                          <li style="animation-delay: 0.05s;">
+                <a href="https://www.ksk-immobilien.de/neubauprojekte/">
+                  Neubauprojekte
+                </a>
+              </li>
+                          <li style="animation-delay: 0.1s;">
+                <a href="https://www.ksk-immobilien.de/anlageimmobilien-investmentimmobilien/">
+                  Anlageimmobilien kaufen
+                </a>
+              </li>
+                          <li style="animation-delay: 0.15s;">
+                <a href="https://www.ksk-immobilien.de/anlageimmobilien-investmentimmobilien/mikroapartments/">
+                  Mikroapartments
+                </a>
+              </li>
+                          <li style="animation-delay: 0.2s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-finanzieren/">
+                  Immobilie finanzieren
+                </a>
+              </li>
+                          <li style="animation-delay: 0.25s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-kaufen/">
+                  Immobilie kaufen
+                </a>
+              </li>
+                          <li style="animation-delay: 0.3s;">
+                <a href="https://www.ksk-immobilien.de/immobilie-mieten/">
+                  Immobilie mieten
+                </a>
+              </li>
+                      </ul>
+              </li>
+          <li class="has-children">
+        <a href="#">
+          Experten vor Ort
+        </a>
+                  <ul>
+                          <li style="animation-delay: 0.05s;">
+                <a href="https://www.ksk-immobilien.de/standort/rhein-erft-kreis/">
+                  Rhein-Erft-Kreis
+                </a>
+              </li>
+                          <li style="animation-delay: 0.1s;">
+                <a href="https://www.ksk-immobilien.de/standort/rhein-sieg-kreis/">
+                  Rhein-Sieg-Kreis
+                </a>
+              </li>
+                          <li style="animation-delay: 0.15s;">
+                <a href="https://www.ksk-immobilien.de/standort/rheinisch-bergischer-kreis/">
+                  Rheinisch-Bergischer Kreis
+                </a>
+              </li>
+                          <li style="animation-delay: 0.2s;">
+                <a href="https://www.ksk-immobilien.de/standort/oberbergischer-kreis/">
+                  Oberbergischer Kreis
+                </a>
+              </li>
+                          <li style="animation-delay: 0.25s;">
+                <a href="https://www.ksk-immobilien.de/standort/koeln/">
+                  Köln
+                </a>
+              </li>
+                      </ul>
+              </li>
+          <li class="has-children">
+        <a href="https://www.ksk-immobilien.de/wissen-ratgeber/">
+          Wissen und Ratgeber
+        </a>
+                  <ul>
+                          <li style="animation-delay: 0.05s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/ratgeber/">
+                  Immobilienratgeber
+                </a>
+              </li>
+                          <li style="animation-delay: 0.1s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/marktbericht/">
+                  Marktbericht
+                </a>
+              </li>
+                          <li style="animation-delay: 0.15s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/lexikon/">
+                  Immobilienlexikon
+                </a>
+              </li>
+                          <li style="animation-delay: 0.2s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienverkauf-ohne-makler/">
+                  Immobilienverkauf ohne Makler
+                </a>
+              </li>
+                          <li style="animation-delay: 0.25s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienvermietung/">
+                  Immobilienvermietung
+                </a>
+              </li>
+                          <li style="animation-delay: 0.3s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/neubau/">
+                  Neubau
+                </a>
+              </li>
+                          <li style="animation-delay: 0.35s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/nachhaltig-bauen-und-wohnen/">
+                  Nachhaltig Bauen und Wohnen
+                </a>
+              </li>
+                          <li style="animation-delay: 0.4s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/steuern/">
+                  Steuern
+                </a>
+              </li>
+                          <li style="animation-delay: 0.45s;">
+                <a href="https://www.ksk-immobilien.de/wissen-ratgeber/immobilienpreise/">
+                  Immobilienpreise
+                </a>
+              </li>
+                      </ul>
+              </li>
+          <li class="">
+        <a href="https://www.ksk-immobilien.de/privat-verkaufen/">
+          Privat verkaufen
+        </a>
+              </li>
+      </ul>
+  </nav>
+      <nav aria-label="Mobil-Untermenü" role="navigation">
+      <ul class="submenu" role="menu">
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/ueber-uns/" role="menuitem">
+              Über uns
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/karriere/" role="menuitem">
+              Karriere
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/unternehmen/presse/" role="menuitem">
+              Presse
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/aktuelles/" role="menuitem">
+              Aktuelles
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/newsletter/" role="menuitem">
+              Newsletter
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/kontakt/" role="menuitem">
+              Kontakt
+            </a>
+          </li>
+                  <li class="menu-item" role="none">
+            <a class="menu-link" href="https://www.ksk-immobilien.de/feedback/" role="menuitem">
+              Feedback und Hilfe
+            </a>
+          </li>
+              </ul>
+    </nav>
+  </div>
+
+<div data-component="GlobalBanner" data-props="{&quot;show_banner&quot;:false,&quot;headline&quot;:&quot;Eingeschr\u00e4nkte Erreichbarkeit.&quot;,&quot;content&quot;:&quot;&lt;p&gt;Liebe Kundinnen und Kunden,&lt;br \/&gt;\naktuell haben wir technische Schwierigkeiten mit unserer Telefonanlage und sind bis auf Weiteres nur eingeschr\u00e4nkt erreichbar. Wir arbeiten mit Hochdruck an einer L\u00f6sung und bedanken uns f\u00fcr Ihr Verst\u00e4ndnis.&lt;br \/&gt;\nIhre KSK-Immobilien&lt;\/p&gt;\n&quot;}"></div>
+<div data-component="FloatingMenu" data-props="{&quot;phone_label&quot;:&quot;0221 179494-0&quot;,&quot;phone_num&quot;:&quot;02211794940&quot;,&quot;formId&quot;:18}"></div>
+
+<div  data-component="LoginModal"></div>
+<div  data-component="WertErmittlerModal"></div>
+  <div  class="hero"></div>
+<main  id="root" tabindex="-1">
+         <div data-component="EstatePage" class="dhsv_estate_page" data-habitat-class="dhsv_estate_page" data-prop-data="{&quot;id&quot;:302177,&quot;title&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;permalink&quot;:&quot;https:\/\/www.ksk-immobilien.de\/immobilien\/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896\/&quot;,&quot;vermarktungsart&quot;:&quot;Kauf&quot;,&quot;image&quot;:{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg&quot;},&quot;image_sizes&quot;:[&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg&quot;,1,1,false],&quot;images&quot;:[{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170391_382a0b29834914ad6ef1e5e9e6844016.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170397_1960b78f0ec8963c3f606c6b09c671ca.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170405_8ef022afeb0c30b19401985ea4299ebc.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170409_e92337c800d60290428954ac67a2b993.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170399_15deb5cec2425354c4190cc8b9415fb7.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170411_c6714072840c594bf0e5473e61b5e234.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170403_28296a397cbb9f42ba16dff7401d7648.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170401_59655829a8020d6cd905907b7f3d1efa.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170393_f3dca5423246b757b6054911d33483bc.jpeg&quot;},{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22170395_ddec1d1ca53fdb63796f3c0745092743.jpeg&quot;}],&quot;floorImages&quot;:[{&quot;alt&quot;:&quot;Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon&quot;,&quot;url&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/22171321_da222ee793c47bd1ed0885560e01473b.jpeg&quot;}],&quot;video&quot;:&quot;https:\/\/www.ksk-immobilien.de\/tour\/9kOK&quot;,&quot;hasOguloTour&quot;:true,&quot;oguloTourLink&quot;:null,&quot;tourPreview&quot;:&quot;https:\/\/live-alpha-ogulo.s3.eu-central-1.amazonaws.com\/tours\/048bcd2f-72a1-4b41-a940-81e3df7a2b74\/c1890e34bd0dba8a2961600e48781cdf.jpeg&quot;,&quot;dontShowOguloTour&quot;:null,&quot;description&quot;:&quot;Die helle Wohnung liegt in einer ruhigen Sackgasse mit wunderbarem Baumbestand in der 4. Etage eines gepflegten Mehrfamilienhauses.\r\nVon der S\u00fcdwest-Loggia (Zugang \u00fcber K\u00fcche und Wohnzimmer) hat man einen sch\u00f6nen Blick ins Gr\u00fcne und kann dort auch noch sp\u00e4t am Tag die Sonne genie\u00dfen. Eine Markise sorgt in hei\u00dfen Sommern dabei f\u00fcr wunderbaren Schatten.\r\nDie Wohnung zeichnet sich durch eine durchdachte Raumaufteilung aus, ideal f\u00fcr Singles, Paare, kleine Familien, ist aber auch sehr gut WG-geeignet.\r\nEin Plus der Wohnung sind u. a. die 3 Abstellr\u00e4ume (Flur, K\u00fcche, Loggia) sowie die stylische und praktische Durchreiche von der K\u00fcche zum Wohnzimmer.\r\n\r\nWeitere Pluspunkte die f\u00fcr diese Wohnung sprechen sind:\r\n\r\n- Personenaufzug\r\n- Wasser- und Heizungsleitungen erneuert\r\n- Hauseingangst\u00fcr und Briefk\u00e4sten ausgetauscht\r\n- doppelt verglaste Kunststofffenster\r\n- neutrales Bad\r\n- gute Energieklasse f\u00fcr das Baujahr (Energiebdarf C, Energieverbrauch D)\r\n- praktischer Abstellraum im Keller\r\n- Fahrradkeller\r\n- hoher R\u00fccklagenbestand\r\n- Gegensprechanlage&quot;,&quot;descriptionAmenities&quot;:&quot;&quot;,&quot;descriptionLocation&quot;:&quot;Sie wohnen im rechtsrheinischen K\u00f6ln, in einem gr\u00fcnen und ruhigen Umfeld ohne Durchgangsverkehr mit verkehrsberuhigten Fl\u00e4chen, N\u00e4he Campus Deutz der TH K\u00f6ln, Fachhochschule Deutz und Lanxessarena, ca.10 min Fu\u00dfweg im gewachsenen Stadtgef\u00fcge von Deutz bzw. Humboldt,  mit kurzen Wegen Richtung Innenstadt und Rhein. Die Wohnung befindet sich in einem gr\u00fcnen und ruhigen Umfeld ohne Durchgangsverkehr mit verkehrsberuhigten Fl\u00e4che\r\n\r\nSie starten entspannt in den Alltag, weil Sie vieles ohne Umwege erreichen. Zur n\u00e4chsten Autobahnauffahrt fahren Sie in ca. 5 Minuten. So kommen Sie z\u00fcgig in die K\u00f6lner Zentren und ins Umland. F\u00fcr Wege ohne Auto nutzen Sie den \u00f6ffentlichen Nahverkehr in der Umgebung und bleiben flexibel f\u00fcr Arbeit, Termine und Abendprogramm.\r\n\r\nIm direkten Umfeld erledigen Sie Eink\u00e4ufe fu\u00dfl\u00e4ufig, ebenso Besorgungen f\u00fcr den Alltag. Wenn Sie nach Feierabend aktiv bleiben m\u00f6chten, erreichen Sie Fitnessangebote und Sportm\u00f6glichkeiten in wenigen Minuten. F\u00fcr Abwechslung am Abend finden Sie Restaurants in der N\u00e4he, und auch kulturelle Angebote wie Theater liegen gut erreichbar. \u00c4rztliche Versorgung erreichen Sie in wenigen Minuten, sodass Sie Termine unkompliziert in Ihren Tagesablauf integrieren.\r\n\r\nDas Viertel wirkt urban und lebendig, ohne hektisch zu sein. Sie bewegen sich hier schnell zwischen Alltag, Sport und Ausgehen und kommen am Ende des Tages genauso leicht wieder zur Ruhe.&quot;,&quot;marker&quot;:{&quot;position&quot;:{&quot;lat&quot;:50.93517,&quot;lng&quot;:6.9531}},&quot;shortInfo&quot;:{&quot;objektnr_extern&quot;:{&quot;label&quot;:&quot;Objektnr.&quot;,&quot;value&quot;:&quot;185896&quot;,&quot;key&quot;:&quot;objektnr_extern&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;wohnflaeche&quot;:{&quot;label&quot;:&quot;Wohnfl\u00e4che&quot;,&quot;value&quot;:75.43,&quot;key&quot;:&quot;wohnflaeche&quot;,&quot;prefix&quot;:&quot;ca.&quot;,&quot;suffix&quot;:&quot;m\u00b2&quot;},&quot;baujahr&quot;:{&quot;label&quot;:&quot;Baujahr&quot;,&quot;value&quot;:&quot;1969&quot;,&quot;key&quot;:&quot;baujahr&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;location&quot;:{&quot;label&quot;:&quot;Lage&quot;,&quot;value&quot;:&quot;51105 K\u00f6ln&quot;,&quot;key&quot;:&quot;location&quot;},&quot;address&quot;:{&quot;label&quot;:&quot;Objektadresse&quot;,&quot;value&quot;:false,&quot;key&quot;:&quot;address&quot;},&quot;price&quot;:{&quot;label&quot;:&quot;Kaufpreis&quot;,&quot;value&quot;:289000,&quot;key&quot;:&quot;price&quot;,&quot;suffix&quot;:&quot;\u20ac&quot;},&quot;broker&quot;:{&quot;name&quot;:&quot;Sascha Kersting&quot;,&quot;email&quot;:&quot;sarah.eckstein@ksk-immobilien.de&quot;,&quot;ma_email&quot;:&quot;sascha.kersting@ksk-immobilien.de&quot;,&quot;phone&quot;:&quot;02202 9373488&quot;,&quot;ma_phone&quot;:&quot;02202 9373438&quot;,&quot;focus&quot;:&quot;&quot;,&quot;image&quot;:&quot;https:\/\/images.ksk-immobilien.de\/www.ksk-immobilien.de\/uploads\/onoffice\/957156_82dc77088855d0eb03aa91853a69b012.jpeg&quot;}},&quot;object&quot;:{&quot;objektart&quot;:{&quot;label&quot;:&quot;Objektart&quot;,&quot;value&quot;:&quot;Wohnung&quot;,&quot;key&quot;:&quot;objektart&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;ort&quot;:{&quot;label&quot;:&quot;Ort&quot;,&quot;value&quot;:&quot;K\u00f6ln&quot;,&quot;key&quot;:&quot;ort&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;baujahr&quot;:{&quot;label&quot;:&quot;Baujahr&quot;,&quot;value&quot;:&quot;1969&quot;,&quot;key&quot;:&quot;baujahr&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;zustand&quot;:{&quot;label&quot;:&quot;Zustand&quot;,&quot;value&quot;:&quot;Gepflegt&quot;,&quot;key&quot;:&quot;zustand&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;etage&quot;:{&quot;label&quot;:&quot;Etage&quot;,&quot;value&quot;:&quot;4&quot;,&quot;key&quot;:&quot;etage&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;erschliessung&quot;:{&quot;label&quot;:&quot;Erschlie\u00dfung&quot;,&quot;value&quot;:&quot;Voll erschlossen&quot;,&quot;key&quot;:&quot;erschliessung&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;anzahl_zimmer&quot;:{&quot;label&quot;:&quot;Anzahl Zimmer&quot;,&quot;value&quot;:3,&quot;key&quot;:&quot;anzahl_zimmer&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;anzahl_balkone&quot;:{&quot;label&quot;:&quot;Anzahl Balkone&quot;,&quot;value&quot;:1,&quot;key&quot;:&quot;anzahl_balkone&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;unterkellert&quot;:{&quot;label&quot;:&quot;Unterkellert&quot;,&quot;value&quot;:&quot;Ja&quot;,&quot;key&quot;:&quot;unterkellert&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;anzahl_badezimmer&quot;:{&quot;label&quot;:&quot;Anzahl Badezimmer&quot;,&quot;value&quot;:1,&quot;key&quot;:&quot;anzahl_badezimmer&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;}},&quot;areas&quot;:{&quot;wohnflaeche&quot;:{&quot;label&quot;:&quot;Wohnfl\u00e4che&quot;,&quot;value&quot;:75.43,&quot;key&quot;:&quot;wohnflaeche&quot;,&quot;prefix&quot;:&quot;ca.&quot;,&quot;suffix&quot;:&quot;m\u00b2&quot;}},&quot;prices&quot;:{&quot;hausgeld&quot;:{&quot;label&quot;:&quot;Hausgeld mtl.&quot;,&quot;value&quot;:348,&quot;key&quot;:&quot;hausgeld&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;\u20ac&quot;},&quot;aussen_courtage&quot;:{&quot;label&quot;:&quot;Courtage (inkl. MwSt)&quot;,&quot;value&quot;:&quot;3,57 %&quot;,&quot;key&quot;:&quot;aussen_courtage&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;multiParkingLot&quot;:{&quot;label&quot;:&quot;Stellpl\u00e4tze&quot;,&quot;value&quot;:{&quot;carport&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;duplex&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;parkingSpace&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;garage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;multiStoryGarage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;undergroundGarage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;otherParkingLot&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null}},&quot;key&quot;:&quot;multiParkingLot&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;price&quot;:{&quot;label&quot;:&quot;Kaufpreis&quot;,&quot;value&quot;:289000,&quot;key&quot;:&quot;price&quot;,&quot;suffix&quot;:&quot;\u20ac&quot;}},&quot;equipment&quot;:{&quot;heizungsart&quot;:{&quot;label&quot;:&quot;Heizungsart&quot;,&quot;value&quot;:[&quot;Gasheizung&quot;],&quot;key&quot;:&quot;heizungsart&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;fahrstuhl&quot;:{&quot;label&quot;:&quot;Fahrstuhl&quot;,&quot;value&quot;:[&quot;Personenaufzug&quot;],&quot;key&quot;:&quot;fahrstuhl&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;}},&quot;energyCertificate&quot;:{&quot;energieausweistyp&quot;:{&quot;label&quot;:&quot;Energieausweis&quot;,&quot;value&quot;:&quot;Verbrauchsausweis&quot;,&quot;key&quot;:&quot;energieausweistyp&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;energietraeger&quot;:{&quot;label&quot;:&quot;wesentlicher Energietr\u00e4ger&quot;,&quot;value&quot;:&quot;Gas&quot;,&quot;key&quot;:&quot;energietraeger&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;energyClass&quot;:{&quot;label&quot;:&quot;Energieeffizienzklasse&quot;,&quot;value&quot;:&quot;D&quot;,&quot;key&quot;:&quot;energyClass&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;&quot;},&quot;energieverbrauchskennwert&quot;:{&quot;label&quot;:&quot;Endenergieverbrauch&quot;,&quot;value&quot;:101,&quot;key&quot;:&quot;energieverbrauchskennwert&quot;,&quot;prefix&quot;:&quot;&quot;,&quot;suffix&quot;:&quot;kWh\/(m\u00b2*a)&quot;}},&quot;other&quot;:[],&quot;parking&quot;:{&quot;carport&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;duplex&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;parkingSpace&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;garage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;multiStoryGarage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;undergroundGarage&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null},&quot;otherParkingLot&quot;:{&quot;Count&quot;:null,&quot;Price&quot;:null,&quot;MarketingType&quot;:null}},&quot;additionals&quot;:{&quot;plz&quot;:&quot;51105&quot;,&quot;bundesland&quot;:&quot;Nordrhein-Westfalen&quot;,&quot;courtagepflichtig&quot;:true,&quot;objektart&quot;:&quot;Wohnung&quot;,&quot;objekttyp&quot;:&quot;Etagenwohnung&quot;}}">
+  <div  class="container-fluid">
+    <div class="row">
+      <div class="col-12 col-md-8">
+        <div class="dhsv_estate_page_hero">
+          <div class="dhsv_estate_page_media">
+            <div>
+              <div class="dhsv_estate_page_media_holder">
+                <div class="dhsv_estate_page_media_img">
+                  <img fetchpriority="high"
+                    src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/onoffice/22170407_c43209a8a517a3ba2ab26ac781ba6777.jpeg"
+                    width="1"
+                    height="1"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dhsv_estate_page_titlesection">
+            <div>
+              <div><nav class="breadcrumb"><a class="home" href="https://www.ksk-immobilien.de/">Home</a><span class="delimiter">
+<svg viewBox="0 0 32 32"
+><path d="M12.969 4.281L11.53 5.72 21.812 16l-10.28 10.281 1.437 1.438 11-11 .687-.719-.687-.719z"></path></svg>
+</span><a href="https://www.ksk-immobilien.de/immobilie-kaufen/">Immobilie kaufen</a><span class="delimiter">
+<svg viewBox="0 0 32 32"
+><path d="M12.969 4.281L11.53 5.72 21.812 16l-10.28 10.281 1.437 1.438 11-11 .687-.719-.687-.719z"></path></svg>
+</span><span class="current">Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon | Objektnr.: 185896</span></nav></nav></div>
+              <h1 class="h2">Bezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und Südwestbalkon</h1>
+            </div>
+          </div>
+        </div>
+        <div class="d-md-none">
+          <div class="dhsv_estate_page_infocontainer bg--grey">
+  <div>
+    <p class="h4">Kurzinfo</p>
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Objektnr.</span>
+  <span class="">185896</span>
+</div>
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Wohnfläche</span>
+  <span class="">ca.&thinsp;75.43&thinsp;m²</span>
+</div>
+    
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Lage</span>
+  <span class="">51105 Köln</span>
+</div>
+    
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Kaufpreis</span>
+  <span class="">289000&thinsp;€</span>
+</div>
+    <p class="h4">Ihr Kontakt zu uns</p>
+    <div class="dhsv_estate_page_infocontainer_broker">
+      <div class="img">
+        <div>
+          <img src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/onoffice/957156_82dc77088855d0eb03aa91853a69b012.jpeg" width="144" height="144"/>
+        </div>
+      </div>
+      <div class="meta">
+        <p class="index">Immobilienberater:in</p>
+        <p class="name">Sascha Kersting</p>
+        <div>
+          <a href="tel:02202 9373488">P</a>
+          <a href="mailto:02202 9373488">E</a>
+        </div>
+      </div>
+    </div>
+    <div class="row buttons">
+      <div class="col-12">
+        <button class="btn btn--fullwidth btn--primary">Exposé anfordern</button>
+      </div>
+      <div class="col-12 col-sm-6">
+        <button class="btn btn--fullwidth btn--light-gray">Merken</button>
+      </div>
+      <div class="col-12 col-sm-6">
+        <button class="btn btn--fullwidth btn--light-gray">Teilen</button>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+        <div class="data">
+          <div>
+            <p class="h2">Objektdaten</p>
+            <div class="row">
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Objektart</span>
+  <span class="">Wohnung</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Ort</span>
+  <span class="">Köln</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Baujahr</span>
+  <span class="">1969</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Zustand</span>
+  <span class="">Gepflegt</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Etage</span>
+  <span class="">4</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Erschließung</span>
+  <span class="">Voll erschlossen</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Anzahl Zimmer</span>
+  <span class="">3</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Anzahl Balkone</span>
+  <span class="">1</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Unterkellert</span>
+  <span class="">Ja</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Anzahl Badezimmer</span>
+  <span class="">1</span>
+</div>
+                </div>
+                          </div>
+          </div>
+          <div class="data_section">
+            <p class="h4">Flächen</p>
+            <div class="row">
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Wohnfläche</span>
+  <span class="">ca.&thinsp;75.43&thinsp;m²</span>
+</div>
+                </div>
+                          </div>
+          </div>
+          <div class="data_section">
+            <p class="h4">Ausstattung</p>
+            <div class="row">
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Heizungsart</span>
+  <span class="">Gasheizung</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Fahrstuhl</span>
+  <span class="">Personenaufzug</span>
+</div>
+                </div>
+                          </div>
+          </div>
+          <div class="data_section">
+            <p class="h4">Energieausweis</p>
+            <div class="row">
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Energieausweis</span>
+  <span class="">Verbrauchsausweis</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>wesentlicher Energieträger</span>
+  <span class="">Gas</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Energieeffizienzklasse</span>
+  <span class="">D</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Endenergieverbrauch</span>
+  <span class="">101&thinsp;kWh/(m²*a)</span>
+</div>
+                </div>
+                          </div>
+          </div>
+          <div class="data_section">
+            <p class="h4">Kosten</p>
+            <div class="row">
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Hausgeld mtl.</span>
+  <span class="">348&thinsp;€</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Courtage (inkl. MwSt)</span>
+  <span class="">3,57 %</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Stellplätze</span>
+  <span class="">Array, Array, Array, Array, Array, Array, Array</span>
+</div>
+                </div>
+                              <div class="col-12 col-md-6">
+                  <div class="dhsv_estate_page_fieldpair">
+  <span>Kaufpreis</span>
+  <span class="">289000&thinsp;€</span>
+</div>
+                </div>
+                          </div>
+          </div>
+                    <hr />
+          <div class="description">
+            <p class="h4">Beschreibung</p>
+            <div class="holder">Die helle Wohnung liegt in einer ruhigen Sackgasse mit wunderbarem Baumbestand in der 4. Etage eines gepflegten Mehrfamilienhauses.
+Von der Südwest-Loggia (Zugang über Küche und Wohnzimmer) hat man einen schönen Blick ins Grüne und kann dort auch noch spät am Tag die Sonne genießen. Eine Markise sorgt in heißen Sommern dabei für wunderbaren Schatten.
+Die Wohnung zeichnet sich durch eine durchdachte Raumaufteilung aus, ideal für Singles, Paare, kleine Familien, ist aber auch sehr gut WG-geeignet.
+Ein Plus der Wohnung sind u. a. die 3 Abstellräume (Flur, Küche, Loggia) sowie die stylische und praktische Durchreiche von der Küche zum Wohnzimmer.
+
+Weitere Pluspunkte die für diese Wohnung sprechen sind:
+
+- Personenaufzug
+- Wasser- und Heizungsleitungen erneuert
+- Hauseingangstür und Briefkästen ausgetauscht
+- doppelt verglaste Kunststofffenster
+- neutrales Bad
+- gute Energieklasse für das Baujahr (Energiebdarf C, Energieverbrauch D)
+- praktischer Abstellraum im Keller
+- Fahrradkeller
+- hoher Rücklagenbestand
+- Gegensprechanlage</div>
+          </div>
+          <div class="description">
+            <p class="h4">Ausstattung</p>
+            <div class="holder"></div>
+          </div>
+          <div class="description">
+            <p class="h4">Lage</p>
+            <div class="holder">Sie wohnen im rechtsrheinischen Köln, in einem grünen und ruhigen Umfeld ohne Durchgangsverkehr mit verkehrsberuhigten Flächen, Nähe Campus Deutz der TH Köln, Fachhochschule Deutz und Lanxessarena, ca.10 min Fußweg im gewachsenen Stadtgefüge von Deutz bzw. Humboldt,  mit kurzen Wegen Richtung Innenstadt und Rhein. Die Wohnung befindet sich in einem grünen und ruhigen Umfeld ohne Durchgangsverkehr mit verkehrsberuhigten Fläche
+
+Sie starten entspannt in den Alltag, weil Sie vieles ohne Umwege erreichen. Zur nächsten Autobahnauffahrt fahren Sie in ca. 5 Minuten. So kommen Sie zügig in die Kölner Zentren und ins Umland. Für Wege ohne Auto nutzen Sie den öffentlichen Nahverkehr in der Umgebung und bleiben flexibel für Arbeit, Termine und Abendprogramm.
+
+Im direkten Umfeld erledigen Sie Einkäufe fußläufig, ebenso Besorgungen für den Alltag. Wenn Sie nach Feierabend aktiv bleiben möchten, erreichen Sie Fitnessangebote und Sportmöglichkeiten in wenigen Minuten. Für Abwechslung am Abend finden Sie Restaurants in der Nähe, und auch kulturelle Angebote wie Theater liegen gut erreichbar. Ärztliche Versorgung erreichen Sie in wenigen Minuten, sodass Sie Termine unkompliziert in Ihren Tagesablauf integrieren.
+
+Das Viertel wirkt urban und lebendig, ohne hektisch zu sein. Sie bewegen sich hier schnell zwischen Alltag, Sport und Ausgehen und kommen am Ende des Tages genauso leicht wieder zur Ruhe.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 d-none d-md-block">
+        <div class="dhsv_estate_page_infocontainer bg--grey">
+  <div>
+    <p class="h4">Kurzinfo</p>
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Objektnr.</span>
+  <span class="">185896</span>
+</div>
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Wohnfläche</span>
+  <span class="">ca.&thinsp;75.43&thinsp;m²</span>
+</div>
+    
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Lage</span>
+  <span class="">51105 Köln</span>
+</div>
+    
+    <div class="dhsv_estate_page_fieldpair">
+  <span>Kaufpreis</span>
+  <span class="">289000&thinsp;€</span>
+</div>
+    <p class="h4">Ihr Kontakt zu uns</p>
+    <div class="dhsv_estate_page_infocontainer_broker">
+      <div class="img">
+        <div>
+          <img src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/onoffice/957156_82dc77088855d0eb03aa91853a69b012.jpeg" width="144" height="144"/>
+        </div>
+      </div>
+      <div class="meta">
+        <p class="index">Immobilienberater:in</p>
+        <p class="name">Sascha Kersting</p>
+        <div>
+          <a href="tel:02202 9373488">P</a>
+          <a href="mailto:02202 9373488">E</a>
+        </div>
+      </div>
+    </div>
+    <div class="row buttons">
+      <div class="col-12">
+        <button class="btn btn--fullwidth btn--primary">Exposé anfordern</button>
+      </div>
+      <div class="col-12 col-sm-6">
+        <button class="btn btn--fullwidth btn--light-gray">Merken</button>
+      </div>
+      <div class="col-12 col-sm-6">
+        <button class="btn btn--fullwidth btn--light-gray">Teilen</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+  </main>
+<footer  class="content-info">
+  <div  class="bg--dark">
+    <div  class="container">
+      <div class="content-info__inner">
+        <div class="content-info__navigation">
+          <div class="row footer_navigation">
+            <div class="col-md-3 col-sm-6 col-xs-6 mb-4 mb-md-0">
+                              <nav aria-label="footer-nav-service">
+                  <div class="content-info__icon">
+                    <img src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/images/handshake_7154c721ea764722f9a477662e06fe9b.png" alt="Service icon" width="47" height="29" loading="lazy">
+                  </div>
+                  <p class="content-info__title">Service</p>
+                  <ul class="menu">
+                    <li id="menu-item-9797" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9797"><a href="https://www.ksk-immobilien.de/immobilie-verkaufen/">Immobilie verkaufen</a></li>
+<li id="menu-item-9794" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9794"><a href="https://www.ksk-immobilien.de/immobilie-finden/">Immobilie finden</a></li>
+<li id="menu-item-9803" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9803"><a href="https://www.ksk-immobilien.de/neubauprojekte/">Neubauprojekte</a></li>
+<li id="menu-item-9804" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9804"><a href="https://www.ksk-immobilien.de/immobilie-verkaufen/energieausweis/">Energieausweis für Haus erstellen lassen</a></li>
+<li id="menu-item-121679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-121679"><a href="https://www.ksk-immobilien.de/wissen-ratgeber/ratgeber/">Immobilienratgeber</a></li>
+<li id="menu-item-140908" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-140908"><a href="https://www.ksk-immobilien.de/wissen-ratgeber/marktbericht/">Marktbericht</a></li>
+<li id="menu-item-52185" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52185"><a href="https://www.ksk-immobilien.de/newsletter/">Newsletter</a></li>
+
+                  </ul>
+                </nav>
+                          </div>
+
+            <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                              <nav aria-label="footer-nav-company">
+                  <div class="content-info__icon">
+                    <img src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/images/office_087ef3dd70ded3dec8e9300641738852.png" alt="Unternehmen icon" width="39" height="40" loading="lazy">
+                  </div>
+                  <p class="content-info__title">Unternehmen</p>
+                  <ul class="menu">
+                    <li id="menu-item-9800" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9800"><a href="https://www.ksk-immobilien.de/unternehmen/karriere/">Karriere</a></li>
+<li id="menu-item-140907" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-140907"><a href="https://www.ksk-immobilien.de/unternehmen/presse/">Presse</a></li>
+<li id="menu-item-9802" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9802"><a href="https://www.ksk-immobilien.de/aktuelles/">Aktuelles</a></li>
+<li id="menu-item-111053" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-111053"><a href="https://www.ksk-immobilien.de/region/koeln/">Unsere Immobilienmakler in Köln</a></li>
+<li id="menu-item-111054" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-111054"><a href="https://www.ksk-immobilien.de/standort/immobilienmakler-huerth/">Unsere Immobilienmakler in Hürth</a></li>
+<li id="menu-item-111055" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-111055"><a href="https://www.ksk-immobilien.de/standort/immobilienmakler-erftstadt/">Unsere Immobilienmakler in Erftstadt</a></li>
+
+                  </ul>
+                </nav>
+                          </div>
+
+            <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                              <nav aria-label="footer-nav-social">
+                  <div class="content-info__icon">
+                    <img src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/images/thumb_31f5a347185b9b905ea73cf922f9e5c4.png" alt="Social icon" width="34" height="33" loading="lazy">
+                  </div>
+                  <p class="content-info__title">Social</p>
+                  <ul class="menu">
+                                          <li class="menu-item">
+                        <a href="https://www.facebook.com/KSKImmobilien">
+                          <div data-component="LineAwesomeIcon" data-prop-slug="FacebookF"></div>
+                          Facebook
+                        </a>
+                      </li>
+                                          <li class="menu-item">
+                        <a href="https://www.instagram.com/kskimmobilien">
+                          <div data-component="LineAwesomeIcon" data-prop-slug="Instagram"></div>
+                          Instagram
+                        </a>
+                      </li>
+                                          <li class="menu-item">
+                        <a href="https://www.xing.com/pages/ksk-immobiliengmbh">
+                          <div data-component="LineAwesomeIcon" data-prop-slug="Xing"></div>
+                          XING
+                        </a>
+                      </li>
+                                          <li class="menu-item">
+                        <a href="https://www.linkedin.com/company/ksk-immobilien-gmbh">
+                          <div data-component="LineAwesomeIcon" data-prop-slug="LinkedinIn"></div>
+                          LinkedIn
+                        </a>
+                      </li>
+                                      </ul>
+                </nav>
+                          </div>
+
+            <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                                              <section aria-label="footer-contact">
+                  <div class="content-info__icon">
+                    <img src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/images/envelope_1c709ba44b3fec02ded56cfd410c358f.png" alt="Kontakt icon" width="40" height="30" loading="lazy">
+                  </div>
+                  <p class="content-info__title">Kontakt</p>
+                  <address class="content-info__contacts">
+                    <ul class="menu content-info__contacts">
+                                              <li class="menu-item"><a href="tel:02211794940">
+                            <div data-component="LineAwesomeIcon" data-prop-slug="PhoneSolid"></div>
+                            0221 179494-0
+                          </a></li>
+                                                                    <li class="menu-item"><a href="mailto:info@ksk-immobilien.de">
+                            <div data-component="LineAwesomeIcon" data-prop-slug="AtSolid"></div>
+                            info@ksk-immobilien.de
+                          </a></li>
+                                                                                              <li class="menu-item"><a href="https://www.ksk-immobilien.de/kontakt/" target="_self">
+                            <div data-component="LineAwesomeIcon" data-prop-slug="EnvelopeSolid"></div>
+                            Kontaktformular
+                          </a></li>
+                                          </ul>
+                  </address>
+                  <div class="mt-4 d-none d-sm-block">
+                                        <div data-component="Button" data-props="{&quot;url&quot;:&quot;https:\/\/www.ksk-immobilien.de\/profil\/&quot;,&quot;style&quot;:&quot;light&quot;,&quot;title&quot;:&quot;Mein Konto&quot;,&quot;icon&quot;:true}"></div>
+                  </div>
+                  <div class="d-none d-sm-block" data-slot="dhsv-revocation-btn">
+                                        <div data-component="Button" data-props="{&quot;url&quot;:&quot;\/privat-verkaufen\/vertrag-widerrufen\/&quot;,&quot;style&quot;:&quot;light&quot;,&quot;title&quot;:&quot;Vertrag widerrufen&quot;,&quot;icon&quot;:true,&quot;target&quot;:&quot;_blank&quot;}"></div>
+                  </div>
+                </section>
+                          </div>
+
+          </div>
+          <div class="row d-sm-none">
+            <div class="col-12">
+                            <div data-component="Button" data-props="{&quot;url&quot;:&quot;https:\/\/www.ksk-immobilien.de\/profil\/&quot;,&quot;style&quot;:&quot;light&quot;,&quot;title&quot;:&quot;Mein Konto&quot;,&quot;icon&quot;:true,&quot;alignment&quot;:&quot;center&quot;,&quot;fullWidth&quot;:true}"></div>
+            </div>
+          </div>
+        </div>
+
+                          <div class="content-info__labels">
+            <div class="row">
+
+              <div class="col-lg-5 col-sm-6">
+
+                <div class="labels">
+                                      <p class="content-info__title">Auszeichnungen</p>
+                    <div class="labels__group">
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/CAP_1022_Makler_Kompass_KSK_Immobilien4-1.jpg?fit=150%2C180"
+                            width="150"
+                            height="180"
+                            alt="Award logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/is24-vp.png?fit=150%2C1628"
+                            width="150"
+                            height="163"
+                            alt="Award logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/siegel-sparkasse-makler-nr-1.png?fit=150%2C191"
+                            width="150"
+                            height="191"
+                            alt="Award logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                          </div>
+                                  </div>
+
+              </div>
+
+              <div class="col-6 col-sm-3 offset-lg-1">
+
+                <div class="labels">
+                                      <p class="content-info__title">Partnernetzwerk</p>
+                    <div class="labels__group">
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/dave.jpg?fit=150%2C1180"
+                            width="150"
+                            height="80"
+                            alt="Partner logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/is24-partner.png?fit=150%2C2353"
+                            width="150"
+                            height="235"
+                            alt="Partner logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                              <div class="labels__item">
+                          <img
+                            src="https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/ivd-1.png?fit=150%2C1024"
+                            width="150"
+                            height="150"
+                            alt="Partner logo"
+                            loading="lazy"
+                          >
+                        </div>
+                                          </div>
+                                  </div>
+
+              </div>
+
+              <div class="col-6 col-sm-3">
+
+                <div class="labels">
+                                  </div>
+
+              </div>
+
+
+            </div>
+          </div>
+        
+        <div class="content-info__footer">
+          <div class="row">
+
+            <div class="col-sm-6 text-center text-md-left">
+                              <nav aria-label="Service-Links">
+                  <ul class="service-menu">
+                    <li id="menu-item-2724" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2724"><a href="https://www.ksk-immobilien.de/impressum/">Impressum</a></li>
+<li id="menu-item-2723" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-2723"><a rel="privacy-policy" href="https://www.ksk-immobilien.de/datenschutz/">Datenschutzerklärung</a></li>
+<li id="menu-item-27140" class="cookie-settings menu-item menu-item-type-custom menu-item-object-custom menu-item-27140"><a href="#">Cookie Einstellungen</a></li>
+<li id="menu-item-233324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-233324"><a href="https://www.ksk-immobilien.de/barrierefreiheitserklaerung/">Barrierefreiheit</a></li>
+
+                  </ul>
+                </nav>
+                          </div>
+
+            <div class="col-sm-6 text-center text-md-right">
+                            <div class="copyright">
+                &copy; Copyright <time datetime="2026">2026</time>
+                KSK-Immobilien GmbH
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/www.ksk-immobilien.de/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/360vier-theme/resources/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<link rel='stylesheet' id='gforms_reset_css-css' href='https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_formsmain_css-css' href='https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_ready_class_css-css' href='https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_browsers_css-css' href='https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=3.2.3.1' media='all' />
+<link data-minify="1" rel='stylesheet' id='stla_grid_frontend_bootstrap-css' href='https://www.ksk-immobilien.de/wp-content/cache/min/1/wp-content/plugins/styles-layouts-gf-grid-layouts/css/bootstrap-grid.css?ver=1796658228' media='all' />
+<link data-minify="1" rel='stylesheet' id='stla_grid_frontend_custom-css' href='https://www.ksk-immobilien.de/wp-content/cache/min/1/wp-content/plugins/styles-layouts-gf-grid-layouts/css/style.css?ver=1796658228' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<script id="sage/vendor.js-js" src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/scripts/vendor_e190aa80b0cc452a9045.js" data-rocket-defer defer></script>
+<script id="react-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1"></script>
+<script id="react-dom-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1" data-rocket-defer defer></script>
+<script id="wp-hooks-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-private-apis-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/private-apis.min.js?ver=eb85f28c4c729bb4f002"></script>
+<script id="wp-url-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/url.min.js?ver=7b0de086d4ae11d55704"></script>
+<script id="wp-api-fetch-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2026-12-08 01:06:14+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"de"},"The response is not a valid JSON response.":["Die Antwort ist keine g\u00fcltige JSON-Antwort."],"Media upload failed. If this is a photo or a large image, please scale it down and try again.":["Das Hochladen der Mediendatei ist fehlgeschlagen. Wenn es sich um ein Foto oder ein gro\u00dfes Bild handelt, verkleinere es bitte und versuche es erneut."],"Unable to connect. Please check your Internet connection.":["Die Verbindung konnte nicht hergestellt werden. Bitte \u00fcberpr\u00fcfe deine Internetverbindung."],"Could not get a valid response from the server.":["Es konnte keine g\u00fcltige Antwort vom Server abgerufen werden."]}},"comment":{"reference":"wp-includes\/js\/dist\/api-fetch.js"}} );
+//# sourceURL=wp-api-fetch-js-translations
+</script>
+<script id="wp-api-fetch-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/api-fetch.min.js?ver=6f2a4faeee3c722b1e57"></script>
+<script id="wp-api-fetch-js-after">
+wp.apiFetch.use( wp.apiFetch.createRootURLMiddleware( "https://www.ksk-immobilien.de/wp-json/" ) );
+wp.apiFetch.nonceMiddleware = wp.apiFetch.createNonceMiddleware( "287a0d7861" );
+wp.apiFetch.use( wp.apiFetch.nonceMiddleware );
+wp.apiFetch.use( wp.apiFetch.mediaUploadMiddleware );
+wp.apiFetch.nonceEndpoint = "https://www.ksk-immobilien.de/wp-admin/admin-ajax.php?action=rest-nonce";
+//# sourceURL=wp-api-fetch-js-after
+</script>
+<script id="sage/main.js-js-extra">
+var ksk001_global_data = {"logo":{"link":"https://www.ksk-immobilien.de/","src":"https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/RZ_Logo_30Jahre_QUER_Rot_Rot-scaled.webp"},"logo_sticky":{"link":"https://www.ksk-immobilien.de/","src":"https://images.ksk-immobilien.de/www.ksk-immobilien.de/uploads/RZ_Logo_30Jahre_QUER_Rot_Rot-scaled.webp"},"l10n":{"lang":"de","estateFilterLabels":{"perimeter":{"label":"Umkreis","suffix":"km"},"objektart":{"label":"Objektart"},"kaufpreis":{"label":"Kaufpreis bis","prefix":"bis","suffix":"\u20ac"},"mietpreis":{"label":"Mietpreis bis","prefix":"bis","suffix":"\u20ac"},"rate":{"label":"mntl. Rate bis","prefix":"mntl. bis","suffix":"\u20ac"},"wohnflaeche":{"label":"Wohnfl\u00e4che ab","prefix":"ab","suffix":"m\u00b2"},"zimmer":{"label":"Zimmer","prefixFrom":"ab","prefixTo":"bis"}},"estateFields":{"objektnr_extern":"Objektnr.","aussen_courtage":"Courtage"},"ratgeberTeaser":{"pdf_preview":"PDF preview","show_more":"Jetzt ansehen","download_button":"Download PDF"}},"ajax_url":"https://www.ksk-immobilien.de/wp-admin/admin-ajax.php","nonce":"287a0d7861","loggedIn":"","user":null,"loginUrl":"https://www.ksk-immobilien.de/login/","logoutUrl":"https://www.ksk-immobilien.de/logout/","signupUrl":"https://www.ksk-immobilien.de/signup/","google_maps_api_key":"AIzaSyC5E8Ju07rtdQYgd74WlkMQINkCLGfojXM","google_places_clientside_api_key":"AIzaSyAIvmXzKPNBBl4MQCt-Xtcv7rMpICUUarE","google_maps_styles":[{"featureType":"water","elementType":"geometry","stylers":[{"color":"#e9e9e9"},{"lightness":17}]},{"featureType":"landscape","elementType":"geometry","stylers":[{"color":"#f5f5f5"},{"lightness":20}]},{"featureType":"road.highway","elementType":"geometry.fill","stylers":[{"color":"#ffffff"},{"lightness":17}]},{"featureType":"road.highway","elementType":"geometry.stroke","stylers":[{"color":"#ffffff"},{"lightness":29},{"weight":0.2}]},{"featureType":"road.arterial","elementType":"geometry","stylers":[{"color":"#ffffff"},{"lightness":18}]},{"featureType":"road.local","elementType":"geometry","stylers":[{"color":"#ffffff"},{"lightness":16}]},{"featureType":"poi","elementType":"geometry","stylers":[{"color":"#f5f5f5"},{"lightness":21}]},{"featureType":"poi.park","elementType":"geometry","stylers":[{"color":"#dedede"},{"lightness":21}]},{"elementType":"labels.text.stroke","stylers":[{"visibility":"on"},{"color":"#ffffff"},{"lightness":16}]},{"elementType":"labels.text.fill","stylers":[{"saturation":36},{"color":"#333333"},{"lightness":40}]},{"elementType":"labels.icon","stylers":[{"visibility":"off"}]},{"featureType":"transit","elementType":"geometry","stylers":[{"color":"#f2f2f2"},{"lightness":19}]},{"featureType":"administrative","elementType":"geometry.fill","stylers":[{"color":"#fefefe"},{"lightness":20}]},{"featureType":"administrative","elementType":"geometry.stroke","stylers":[{"color":"#fefefe"},{"lightness":17},{"weight":1.2}]}],"breadcrumb":"\u003Cnav class=\"breadcrumb\"\u003E\u003Ca class=\"home\" href=\"https://www.ksk-immobilien.de/\"\u003EHome\u003C/a\u003E\u003Cspan class=\"delimiter\"\u003E\n\u003Csvg viewBox=\"0 0 32 32\"\n\u003E\u003Cpath d=\"M12.969 4.281L11.53 5.72 21.812 16l-10.28 10.281 1.437 1.438 11-11 .687-.719-.687-.719z\"\u003E\u003C/path\u003E\u003C/svg\u003E\n\u003C/span\u003E\u003Ca href=\"https://www.ksk-immobilien.de/immobilie-kaufen/\"\u003EImmobilie kaufen\u003C/a\u003E\u003Cspan class=\"delimiter\"\u003E\n\u003Csvg viewBox=\"0 0 32 32\"\n\u003E\u003Cpath d=\"M12.969 4.281L11.53 5.72 21.812 16l-10.28 10.281 1.437 1.438 11-11 .687-.719-.687-.719z\"\u003E\u003C/path\u003E\u003C/svg\u003E\n\u003C/span\u003E\u003Cspan class=\"current\"\u003EBezugsfrei im 4. OG: Gepflegte 3-Zimmer-Wohnung mit optimalem Schnitt und S\u00fcdwestbalkon | Objektnr.: 185896\u003C/span\u003E\u003C/nav\u003E\u003C/nav\u003E","sidebar_link":"https://www.ksk-immobilien.de/immobilie-finden/","pages":{"buy_estate":{"link":"https://www.ksk-immobilien.de/immobilie-kaufen/","slug":"immobilie-kaufen","isActive":false},"rent_estate":{"link":"https://www.ksk-immobilien.de/immobilie-mieten/","slug":"immobilie-mieten","isActive":false},"finden_estate":{"link":"https://www.ksk-immobilien.de/immobilie-finden/","slug":"immobilie-finden","isActive":false},"user_profile":{"link":"https://www.ksk-immobilien.de/profil/","slug":"profil","isActive":false},"privacy_policy":{"link":"https://www.ksk-immobilien.de/datenschutz/","slug":"datenschutz","isActive":false},"magazine":{"link":"https://www.ksk-immobilien.de/immobilien/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896/","slug":"bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896","isActive":false},"construction_projects":{"link":"https://www.ksk-immobilien.de/immobilien/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896/","slug":"bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896","isActive":false},"press":{"link":"https://www.ksk-immobilien.de/immobilien/bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896/","slug":"bezugsfrei-im-4-og-gepflegte-3-zimmer-wohnung-mit-optimalem-schnitt-und-suedwestbalkon-185896","isActive":false},"ratgeber":{"link":"https://www.ksk-immobilien.de/wissen-ratgeber/ratgeber/","slug":"ratgeber","isActive":false},"lexicon":{"link":"https://www.ksk-immobilien.de/immobilienratgeber/immobilienlexikon/","slug":"immobilienlexikon","isActive":false}},"developers_team":[{"user":3},{"user":7},{"user":4},{"user":524}],"blacklist_emails":[{"email":"test@test.com"},{"email":"jakubmichalporuba@gmail.com"},{"email":"jakubmichalporuba@googlemail.com"},{"email":"magufis@netcologne.de"},{"email":"rafo1982@hotmail.de"},{"email":"turkes-kasap@hotmail.de"},{"email":"derichsweiler@gmx.de"},{"email":"rderichsweiler@aol.com"},{"email":"nolte_@t-online.de"},{"email":"brbremkmk@gmail.com"},{"email":"erol.2372@gmail.com"},{"email":"mertburak2323@gmail.com"},{"email":"mertburak2323@googlemail.com"},{"email":"brbremkmk@googlemail.com"},{"email":"info@saad-immobilien.com"},{"email":"drahmetsalim322@gmail.com"},{"email":"drahmetsalim322@googlemail.com"},{"email":"drahmetsalim122@gmail.com"},{"email":"drahtslm123@gmail.com"},{"email":"georgiaschmitz@gmail.com"},{"email":"georgiaschmitz@googlemail.com"},{"email":"a.saad@saad-immobilien.com"},{"email":"borxx@web.de"},{"email":"m.kurt71@gmx.de"},{"email":"12bor@gmx.de"},{"email":"yildirim@bor-e.com"},{"email":"kautz@lundr-gruppe.de"},{"email":"KautzFrank@aol.com"},{"email":"smc.nurcan27@gmail.com"},{"email":"smc.nurcan27@googlemail.com"},{"email":"schneider@nordhaus.de"},{"email":"nikolaus-esau@rambler.ru"},{"email":"irina_fff@bigmir.net"},{"email":"grucza-partner@t-online.de"},{"email":"a.saad@diamservice.de"},{"email":"lemmerzkfz@gmx.de"},{"email":"ak.hess@freenet.de"},{"email":"mollermartin72@gmail.com"}],"objekteinkauf_emails":[{"email":"gianna.fischer@ksk-immobilien.de"},{"email":"audrey.juanda@ksk-immobilien.de"},{"email":"roland.havenith@ksk-immobilien.de"},{"email":"ina.neunkirchen@ksk-immobilien.de"},{"email":"julia.schlemminger@ksk-immobilien.de"},{"email":"ruben.mueller@ksk-immobilien.de"},{"email":"daniel.althoefer@ksk-immobilien.de"},{"email":"frank.hanf@ksk-immobilien.de"},{"email":"katrin.prinz@ksk-immobilien.de"},{"email":"marlene.gaebler@ksk-immobilien.de"},{"email":"nikolas.mandt@ksk-immobilien.de"},{"email":"melanie.koehr@ksk-immobilien.de"},{"email":"paul.patt@ksk-immobilien.de"},{"email":"joerg.becker@ksk-immobilien.de"},{"email":"jolina.huhle@ksk-immobilien.de"},{"email":"sascha.kersting@ksk-immobilien.de"},{"email":"isabell.knieper@ksk-immobilien.de"},{"email":"anne.noss@ksk-immobilien.de"},{"email":"silke.paetzold@ksk-immobilien.de"},{"email":"lena.schink@ksk-immobilien.de"},{"email":"daniel.steiner@ksk-immobilien.de"},{"email":"lorraine.straub@ksk-immobilien.de"},{"email":"simone.wuttke@ksk-immobilien.de"},{"email":"daniela.rauch@ksk-immobilien.de"},{"email":"eva.walbroel@ksk-immobilien.de"},{"email":"marco.persicke@ksk-immobilien.de"},{"email":"tim.vierkoetter@ksk-immobilien.de"},{"email":"sabine.gasper@ksk-immobilien.de"},{"email":"saskia.kau@ksk-immobilien.de"},{"email":"kathrin.lobitz@ksk-immobilien.de"},{"email":"neveo.marzoll@ksk-immobilien.de"},{"email":"sjard.ridder@ksk-immobilien.de"},{"email":"niklas.weber@ksk-immobilien.de"},{"email":"ole.hellmich@ksk-immobilien.de"},{"email":"kathrin.gommert@ksk-immobilien.de"},{"email":"andreas.fielenbach@ksk-immobilien.de"},{"email":"juan.blanco@ksk-immobilien.de"},{"email":"julia.hupperich@ksk-immobilien.de"},{"email":"lisanne.schoeneberg@ksk-immobilien.de"},{"email":"frank.luerenbaum@ksk-immobilien.de"},{"email":"laura.joest@ksk-immobilien.de"},{"email":"benjamin.schmitz@ksk-immobilien.de"},{"email":"joel.johnel@ksk-immobilien.de"},{"email":"luis.meier@ksk-immobilien.de"},{"email":"jonas.schroeder@ksk-immobilien.de"},{"email":"britta.niessen@ksk-immobilien.de"},{"email":"sebastian.grosser@ksk-immobilien.de"},{"email":"christoph.hecker@ksk-immobilien.de"},{"email":"maximilian.heidrich@ksk-immobilien.de"},{"email":"david.lenze@ksk-immobilien.de"},{"email":"tobias.nick@ksk-immobilien.de"},{"email":"dominique.pohl@ksk-immobilien.de"},{"email":"amanda.priest@ksk-immobilien.de"},{"email":"swetlana.schmidt@ksk-immobilien.de"},{"email":"emilia.steiniger@ksk-immobilien.de"},{"email":"lucas.titz@ksk-immobilien.de"},{"email":"klaudia.kirchner@ksk-immobilien.de"},{"email":"markus.mueller@ksk-immobilien.de"},{"email":"martin.mueller@ksk-immobilien.de"},{"email":"till.pekie@ksk-immobilien.de"},{"email":"mario.spiluttini@ksk-immobilien.de"},{"email":"jannis.klutinius@ksk-immobilien.de"},{"email":"sarah.dassen@ksk-immobilien.de"},{"email":"gabriele.gruenbeck@ksk-immobilien.de"},{"email":"sabrina.gossmann@ksk-immobilien.de"},{"email":"emilia.zyla@ksk-immobilien.de"},{"email":"severin.josten@ksk-immobilien.de"},{"email":"marius.sandber@ksk-immobilien.de"},{"email":"mario.spiluttini@ksk-immobilien.de"},{"email":"giancarlo.giuliana@ksk-immobilien.de"},{"email":"maximilian.herchenbach@ksk-immobilien.de"},{"email":"lara.jonack@ksk-immobilien.de"},{"email":"jennifer.manz@ksk-immobilien.de"},{"email":"Chiara.manz@ksk-immobilien.de"},{"email":"karoline.komp@ksk-immobilien.de"},{"email":""}],"images_folder":"https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/resources/assets/images","foto_termin_form":"35","estate_search_default":{"address":""},"kskDistribution":[{"plz":"51545","stadt":"Waldbr\u00f6l"},{"plz":"51580","stadt":"Reichshof"},{"plz":"51597","stadt":"Morsbach"},{"plz":"51688","stadt":"Wipperf\u00fcrth"},{"plz":"51709","stadt":"Marienheide"},{"plz":"51766","stadt":"Engelskirchen"},{"plz":"51789","stadt":"Lindlar"},{"plz":"42477","stadt":"Radevormwald"},{"plz":"50126","stadt":"Bergheim"},{"plz":"50127","stadt":"Bergheim"},{"plz":"50129","stadt":"Bergheim"},{"plz":"50169","stadt":"Kerpen"},{"plz":"50170","stadt":"Kerpen"},{"plz":"50171","stadt":"Kerpen"},{"plz":"50181","stadt":"Bedburg"},{"plz":"50189","stadt":"Elsdorf"},{"plz":"50226","stadt":"Frechen"},{"plz":"50259","stadt":"Pulheim"},{"plz":"50321","stadt":"Br\u00fchl"},{"plz":"50354","stadt":"H\u00fcrth"},{"plz":"50374","stadt":"Erftstadt"},{"plz":"50389","stadt":"Wesseling"},{"plz":"51399","stadt":"Burscheid"},{"plz":"51427","stadt":"Bergisch Gladbach"},{"plz":"51429","stadt":"Bergisch Gladbach"},{"plz":"51465","stadt":"Bergisch Gladbach"},{"plz":"51467","stadt":"Bergisch Gladbach"},{"plz":"51469","stadt":"Bergisch Gladbach"},{"plz":"51491","stadt":"Overath"},{"plz":"51503","stadt":"R\u00f6srath"},{"plz":"51515","stadt":"K\u00fcrten"},{"plz":"51519","stadt":"Odenthal"},{"plz":"42799","stadt":"Leichlingen (Rheinland)"},{"plz":"51570","stadt":"Windeck"},{"plz":"53332","stadt":"Bornheim"},{"plz":"53340","stadt":"Meckenheim"},{"plz":"53343","stadt":"Wachtberg"},{"plz":"53347","stadt":"Alfter"},{"plz":"53359","stadt":"Rheinbach"},{"plz":"53604","stadt":"Bad Honnef"},{"plz":"53639","stadt":"K\u00f6nigswinter"},{"plz":"53721","stadt":"Siegburg"},{"plz":"53757","stadt":"Sankt Augustin"},{"plz":"53783","stadt":"Eitorf"},{"plz":"53797","stadt":"Lohmar"},{"plz":"53804","stadt":"Much"},{"plz":"53819","stadt":"Neunkirchen-Seelscheid"},{"plz":"53840","stadt":"Troisdorf"},{"plz":"53842","stadt":"Troisdorf"},{"plz":"53844","stadt":"Troisdorf"},{"plz":"53859","stadt":"Niederkassel"},{"plz":"53809","stadt":"Ruppichteroth"},{"plz":"53773","stadt":"Hennef (Sieg)"},{"plz":"53913","stadt":"Swisttal"},{"plz":"53111","stadt":"Bonn"},{"plz":"53113","stadt":"Bonn"},{"plz":"53115","stadt":"Bonn"},{"plz":"53117","stadt":"Bonn"},{"plz":"53119","stadt":"Bonn"},{"plz":"53121","stadt":"Bonn"},{"plz":"53123","stadt":"Bonn"},{"plz":"53125","stadt":"Bonn"},{"plz":"53127","stadt":"Bonn"},{"plz":"53129","stadt":"Bonn"},{"plz":"53173","stadt":"Bonn"},{"plz":"53175","stadt":"Bonn"},{"plz":"53177","stadt":"Bonn"},{"plz":"53179","stadt":"Bonn"},{"plz":"53225","stadt":"Bonn"},{"plz":"53227","stadt":"Bonn"},{"plz":"53229","stadt":"Bonn"},{"plz":"50667","stadt":"K\u00f6ln"},{"plz":"50668","stadt":"K\u00f6ln"},{"plz":"50670","stadt":"K\u00f6ln"},{"plz":"50672","stadt":"K\u00f6ln"},{"plz":"50674","stadt":"K\u00f6ln"},{"plz":"50676","stadt":"K\u00f6ln"},{"plz":"50677","stadt":"K\u00f6ln"},{"plz":"50678","stadt":"K\u00f6ln"},{"plz":"50679","stadt":"K\u00f6ln"},{"plz":"50733","stadt":"K\u00f6ln"},{"plz":"50735","stadt":"K\u00f6ln"},{"plz":"50737","stadt":"K\u00f6ln"},{"plz":"50739","stadt":"K\u00f6ln"},{"plz":"50765","stadt":"K\u00f6ln"},{"plz":"50767","stadt":"K\u00f6ln"},{"plz":"50769","stadt":"K\u00f6ln"},{"plz":"50823","stadt":"K\u00f6ln"},{"plz":"50825","stadt":"K\u00f6ln"},{"plz":"50827","stadt":"K\u00f6ln"},{"plz":"50829","stadt":"K\u00f6ln"},{"plz":"50858","stadt":"K\u00f6ln"},{"plz":"50859","stadt":"K\u00f6ln"},{"plz":"50931","stadt":"K\u00f6ln"},{"plz":"50933","stadt":"K\u00f6ln"},{"plz":"50935","stadt":"K\u00f6ln"},{"plz":"50937","stadt":"K\u00f6ln"},{"plz":"50939","stadt":"K\u00f6ln"},{"plz":"50968","stadt":"K\u00f6ln"},{"plz":"50969","stadt":"K\u00f6ln"},{"plz":"50996","stadt":"K\u00f6ln"},{"plz":"50997","stadt":"K\u00f6ln"},{"plz":"50999","stadt":"K\u00f6ln"},{"plz":"51061","stadt":"K\u00f6ln"},{"plz":"51063","stadt":"K\u00f6ln"},{"plz":"51065","stadt":"K\u00f6ln"},{"plz":"51067","stadt":"K\u00f6ln"},{"plz":"51069","stadt":"K\u00f6ln"},{"plz":"51103","stadt":"K\u00f6ln"},{"plz":"51105","stadt":"K\u00f6ln"},{"plz":"51107","stadt":"K\u00f6ln"},{"plz":"51109","stadt":"K\u00f6ln"},{"plz":"51143","stadt":"K\u00f6ln"},{"plz":"51145","stadt":"K\u00f6ln"},{"plz":"51147","stadt":"K\u00f6ln"},{"plz":"51149","stadt":"K\u00f6ln"}]};
+//# sourceURL=sage%2Fmain.js-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="sage/main.js-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "dhsv_theme", {"translation-revision-date":"2021-11-23 16:22+0100","generator":"WP-CLI\/2.5.0","source":"dist\/scripts\/main.js","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","lang":"de","plural-forms":"nplurals=2; plural=(n != 1);"},"React is working :)":["React funktioniert :p"]}}} );
+//# sourceURL=sage%2Fmain.js-js-translations
+</script>
+<script id="sage/main.js-js" src="https://www.ksk-immobilien.de/wp-content/themes/360vier-theme/dist/scripts/main.js?ver=1d11e04f52de43da1fb0f4121754b856" data-rocket-defer defer></script>
+<script id="wp-dom-ready-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23" data-rocket-defer defer></script>
+<script id="wp-a11y-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2026-12-08 01:06:14+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"de"},"Notifications":["Benachrichtigungen"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+//# sourceURL=wp-a11y-js-translations
+</script>
+<script id="wp-a11y-js" src="https://www.ksk-immobilien.de/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d" data-rocket-defer defer></script>
+<script id="gform_json-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"deaktiviert","markedTxt":"Ausgew\u00e4hlt","prevTxt":"Zur\u00fcck","nextTxt":"Weiter","monthTxt":"Monat","yearTxt":"Jahr","months":["Januar","Februar","M\u00e4rz","April","May","Juni","Juli","August","September","Oktober","November","Dezember"],"days":[{"s":"S","l":"Sonntag"},{"s":"M","l":"Montag"},{"s":"T","l":"Dienstag"},{"s":"W","l":"Mittwoch"},{"s":"T","l":"Donnerstag"},{"s":"F","l":"Freitag"},{"s":"S","l":"Samstag"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"Dieser Dateityp kann nicht hochgeladen werden. Zul\u00e4ssig sind die folgenden:","file_uploaded":"Die Datei wurde hochgeladen","delete_file":"Diese Datei l\u00f6schen","in_progress":"In Bearbeitung","file_exceeds_limit":"Maximale Dateigr\u00f6\u00dfe \u00fcberschritten","illegal_extension":"Dateityp nicht zul\u00e4ssig.","max_reached":"Maximale Dateianzahl erreicht","unknown_error":"Ein Problem ist beim Speichern der Datei auf dem Server aufgetreten.","currently_uploading":"Bitte warte bis alle Dateien vollst\u00e4ndig hochgeladen wurden.","cancel":"Abbrechen","cancel_upload":"Upload abbrechen","cancelled":"Abgebrochen","error":"Fehler","message":"Nachricht"},"vars":{"images_url":"https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://www.ksk-immobilien.de/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"dc0afda0e9b210aded2a86d25d60a375","countries":{"AF":"Afghanistan","AX":"\u00c5landinseln","AL":"Albanien","DZ":"Algerien","AS":"Amerikanisch-Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarktis","AG":"Antigua und Barbuda","AR":"Argentinien","AM":"Armenien","AW":"Aruba","AU":"Australien","AT":"\u00d6sterreich","AZ":"Aserbaidschan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Wei\u00dfrussland","BE":"Belgien","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivien","BQ":"Karibische Niederlande","BA":"Bosnien und Herzegowina","BW":"Botswana","BV":"Bouvetinsel","BR":"Brasilien","IO":"Britisches Territorium im Indischen Ozean","BN":"Brunei Darussalam","BG":"Bulgarien","BF":"Burkina Faso","BI":"Burundi","CV":"Kap Verde","KH":"Kambodscha","CM":"Kamerun","CA":"Kanada","KY":"Caymen Inseln","CF":"Zentralafrikanische Republik","TD":"Tschad","CL":"Chile","CN":"China","CX":"Weihnachtsinsel","CC":"Kokosinseln","CO":"Kolumbien","KM":"Komoren","CD":"Kongo, Demokratische Republik des","CG":"Kongo","CK":"Cookinseln","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Kroatien","CU":"Kuba","CW":"Cura\u00e7ao","CY":"Zypern","CZ":"Tschechien","DK":"D\u00e4nemark","DJ":"Djibouti","DM":"Dominica","DO":"Dominikanische Republik","EC":"Ecuador","EG":"\u00c4gypten","SV":"El Salvador","GQ":"\u00c4quatorial Guinea","ER":"Eritrea","EE":"Estland","SZ":"Eswatini","ET":"\u00c4thopien","FK":"Falklandinseln","FO":"F\u00e4r\u00f6er-Inseln","FJ":"Fidschi","FI":"Finnland","FR":"Frankreich","GF":"Franz\u00f6sisch-Guayana","PF":"Franz\u00f6sisch-Polynesien","TF":"Franz\u00f6sische S\u00fcd- und Antarktisgebiete","GA":"Gabun","GM":"Gambia","GE":"Georgia","DE":"Deutschland","GH":"Ghana","GI":"Gibraltar","GR":"Griechenland","GL":"Gr\u00f6nland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard und McDonaldinseln","VA":"Heiliger Stuhl","HN":"Honduras","HK":"Hongkong","HU":"Ungarn","IS":"Island","IN":"Indien","ID":"Indonesien","IR":"Iran","IQ":"Irak","IE":"Irland","IM":"Isle of Man","IL":"Israel","IT":"Italien","JM":"Jamaika","JP":"Japan","JE":"Jersey","JO":"Jordanien","KZ":"Kasachstan","KE":"Kenia","KI":"Kiribati","KP":"Korea. Demokratische Volksrepublik","KR":"S\u00fcdkorea","KW":"Kuwait","KG":"Kirgistan","LA":"Demokratische Volksrepublik Laos","LV":"Lettland","LB":"Libanon","LS":"Lesotho","LR":"Liberia","LY":"Libyen","LI":"Liechtenstein","LT":"Litauen","LU":"Luxemburg","MO":"Macau","MG":"Madagaskar","MW":"Malawi","MY":"Malaysia","MV":"Malediven","ML":"Mali","MT":"Malta","MH":"Marshall-Inseln","MQ":"Martinique","MR":"Mauretanien","MU":"Mauritius","YT":"Mayotte","MX":"Mexiko","FM":"Mikronesien","MD":"Moldawien","MC":"Monaco","MN":"Mongolei","ME":"Montenegro","MS":"Montserrat","MA":"Marokko","MZ":"Mosambik","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Niederlande","NC":"Neukaledonien","NZ":"Neuseeland","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolkinsel","MK":"Nordmazedonien","MP":"N\u00f6rdliche Marianen","NO":"Norwegen","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Pal\u00e4stina, Bundesstaat","PA":"Panama","PG":"Papua Neu Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippinen","PN":"Pitcairninseln","PL":"Polen","PT":"Portugal","PR":"Puerto Rico","QA":"Katar","RE":"R\u00e9union","RO":"Rum\u00e4nien","RU":"Russische F\u00f6deration","RW":"Ruanda","BL":"Saint-Barth\u00e9lemy","SH":"St. Helena, Ascension und Tristan da Cunha","KN":"St. Kitts und Nevis","LC":"St. Lucia","MF":"St. Martin","PM":"Saint-Pierre und Miquelon","VC":"St. Vincent und die Grenadinen","WS":"Samoa","SM":"San Marino","ST":"S\u00e3o Tom\u00e9 und Pr\u00edncipe","SA":"Saudi-Arabien","SN":"Senegal","RS":"Serbien","SC":"Seychellen","SL":"Sierra Leone","SG":"Singapur","SX":"Sint Maarten","SK":"Slowakei","SI":"Slovenien","SB":"Salomonen","SO":"Somalia","ZA":"S\u00fcdafrika","GS":"S\u00fcdgeorgien und die S\u00fcdlichen Sandwichinseln","SS":"S\u00fcdsudan","ES":"Spanien","LK":"Sri Lanka","SD":"Sudan","SR":"Surinam","SJ":"Svalbard und Jan Mayen","SE":"Schweden","CH":"Schweiz","SY":"Syrien, Arabische Republik","TW":"Taiwan","TJ":"Tadschikistan","TZ":"Tansania, Vereinte Republik","TH":"Thailand","TL":"Osttimor","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad und Tobago","TN":"Tunesien","TR":"T\u00fcrkei","TM":"Turkmenistan","TC":"Turks- und Caicosinseln","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"Vereinigte Arabische Emirate","GB":"Gro\u00dfbritannien","US":"Vereinigte Staaten von Amerika","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Usbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Vietnam","VG":"Britische Jungferninseln","VI":"Amerikanische Jungferninseln","WF":"Futuna (Wallis und Futuna)","EH":"Westsahara","YE":"Jemen","ZM":"Sambia","ZW":"Simbabwe"},"strings":{"newRowAdded":"Neue Zeile hinzugef\u00fcgt.","rowRemoved":"Zeile entfernt","formSaved":"Das Formular wurde gespeichert. Der Inhalt beinhaltet den Link zum Zur\u00fcckkehren und Vervollst\u00e4ndigen des Formulars."}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://www.ksk-immobilien.de/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"dc0afda0e9b210aded2a86d25d60a375","countries":{"AF":"Afghanistan","AX":"\u00c5landinseln","AL":"Albanien","DZ":"Algerien","AS":"Amerikanisch-Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarktis","AG":"Antigua und Barbuda","AR":"Argentinien","AM":"Armenien","AW":"Aruba","AU":"Australien","AT":"\u00d6sterreich","AZ":"Aserbaidschan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Wei\u00dfrussland","BE":"Belgien","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivien","BQ":"Karibische Niederlande","BA":"Bosnien und Herzegowina","BW":"Botswana","BV":"Bouvetinsel","BR":"Brasilien","IO":"Britisches Territorium im Indischen Ozean","BN":"Brunei Darussalam","BG":"Bulgarien","BF":"Burkina Faso","BI":"Burundi","CV":"Kap Verde","KH":"Kambodscha","CM":"Kamerun","CA":"Kanada","KY":"Caymen Inseln","CF":"Zentralafrikanische Republik","TD":"Tschad","CL":"Chile","CN":"China","CX":"Weihnachtsinsel","CC":"Kokosinseln","CO":"Kolumbien","KM":"Komoren","CD":"Kongo, Demokratische Republik des","CG":"Kongo","CK":"Cookinseln","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Kroatien","CU":"Kuba","CW":"Cura\u00e7ao","CY":"Zypern","CZ":"Tschechien","DK":"D\u00e4nemark","DJ":"Djibouti","DM":"Dominica","DO":"Dominikanische Republik","EC":"Ecuador","EG":"\u00c4gypten","SV":"El Salvador","GQ":"\u00c4quatorial Guinea","ER":"Eritrea","EE":"Estland","SZ":"Eswatini","ET":"\u00c4thopien","FK":"Falklandinseln","FO":"F\u00e4r\u00f6er-Inseln","FJ":"Fidschi","FI":"Finnland","FR":"Frankreich","GF":"Franz\u00f6sisch-Guayana","PF":"Franz\u00f6sisch-Polynesien","TF":"Franz\u00f6sische S\u00fcd- und Antarktisgebiete","GA":"Gabun","GM":"Gambia","GE":"Georgia","DE":"Deutschland","GH":"Ghana","GI":"Gibraltar","GR":"Griechenland","GL":"Gr\u00f6nland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard und McDonaldinseln","VA":"Heiliger Stuhl","HN":"Honduras","HK":"Hongkong","HU":"Ungarn","IS":"Island","IN":"Indien","ID":"Indonesien","IR":"Iran","IQ":"Irak","IE":"Irland","IM":"Isle of Man","IL":"Israel","IT":"Italien","JM":"Jamaika","JP":"Japan","JE":"Jersey","JO":"Jordanien","KZ":"Kasachstan","KE":"Kenia","KI":"Kiribati","KP":"Korea. Demokratische Volksrepublik","KR":"S\u00fcdkorea","KW":"Kuwait","KG":"Kirgistan","LA":"Demokratische Volksrepublik Laos","LV":"Lettland","LB":"Libanon","LS":"Lesotho","LR":"Liberia","LY":"Libyen","LI":"Liechtenstein","LT":"Litauen","LU":"Luxemburg","MO":"Macau","MG":"Madagaskar","MW":"Malawi","MY":"Malaysia","MV":"Malediven","ML":"Mali","MT":"Malta","MH":"Marshall-Inseln","MQ":"Martinique","MR":"Mauretanien","MU":"Mauritius","YT":"Mayotte","MX":"Mexiko","FM":"Mikronesien","MD":"Moldawien","MC":"Monaco","MN":"Mongolei","ME":"Montenegro","MS":"Montserrat","MA":"Marokko","MZ":"Mosambik","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Niederlande","NC":"Neukaledonien","NZ":"Neuseeland","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolkinsel","MK":"Nordmazedonien","MP":"N\u00f6rdliche Marianen","NO":"Norwegen","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Pal\u00e4stina, Bundesstaat","PA":"Panama","PG":"Papua Neu Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippinen","PN":"Pitcairninseln","PL":"Polen","PT":"Portugal","PR":"Puerto Rico","QA":"Katar","RE":"R\u00e9union","RO":"Rum\u00e4nien","RU":"Russische F\u00f6deration","RW":"Ruanda","BL":"Saint-Barth\u00e9lemy","SH":"St. Helena, Ascension und Tristan da Cunha","KN":"St. Kitts und Nevis","LC":"St. Lucia","MF":"St. Martin","PM":"Saint-Pierre und Miquelon","VC":"St. Vincent und die Grenadinen","WS":"Samoa","SM":"San Marino","ST":"S\u00e3o Tom\u00e9 und Pr\u00edncipe","SA":"Saudi-Arabien","SN":"Senegal","RS":"Serbien","SC":"Seychellen","SL":"Sierra Leone","SG":"Singapur","SX":"Sint Maarten","SK":"Slowakei","SI":"Slovenien","SB":"Salomonen","SO":"Somalia","ZA":"S\u00fcdafrika","GS":"S\u00fcdgeorgien und die S\u00fcdlichen Sandwichinseln","SS":"S\u00fcdsudan","ES":"Spanien","LK":"Sri Lanka","SD":"Sudan","SR":"Surinam","SJ":"Svalbard und Jan Mayen","SE":"Schweden","CH":"Schweiz","SY":"Syrien, Arabische Republik","TW":"Taiwan","TJ":"Tadschikistan","TZ":"Tansania, Vereinte Republik","TH":"Thailand","TL":"Osttimor","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad und Tobago","TN":"Tunesien","TR":"T\u00fcrkei","TM":"Turkmenistan","TC":"Turks- und Caicosinseln","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"Vereinigte Arabische Emirate","GB":"Gro\u00dfbritannien","US":"Vereinigte Staaten von Amerika","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Usbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Vietnam","VG":"Britische Jungferninseln","VI":"Amerikanische Jungferninseln","WF":"Futuna (Wallis und Futuna)","EH":"Westsahara","YE":"Jemen","ZM":"Sambia","ZW":"Simbabwe"},"strings":{"newRowAdded":"Neue Zeile hinzugef\u00fcgt.","rowRemoved":"Zeile entfernt","formSaved":"Das Formular wurde gespeichert. Der Inhalt beinhaltet den Link zum Zur\u00fcckkehren und Vervollst\u00e4ndigen des Formulars."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"dc0afda0e9b210aded2a86d25d60a375"},"ajax":{"ajaxurl":"https://www.ksk-immobilien.de/wp-admin/admin-ajax.php","ajax_submission_nonce":"d40a3a5879","i18n":{"step_announcement":"Schritt %1$s von %2$s, %3$s","unknown_error":"Bei der Bearbeitung deiner Anfrage ist ein unbekannter Fehler aufgetreten. Bitte versuche es erneut.","error_403":"Die Anfrage wurde aus unbekannten Sicherheitsgr\u00fcnden blockiert (Fehler 403). Entferne alle code\u00e4hnlichen Textstellen (Skripte oder Datenbank-Abfragen) und versuche es erneut."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"a7f6500d24"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://www.ksk-immobilien.de/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script type="text/rocketlazyloadscript">
+  document.documentElement.style.setProperty('--scrollbar-width', (window.innerWidth - document.documentElement.clientWidth) + 'px');
+</script>
+</body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

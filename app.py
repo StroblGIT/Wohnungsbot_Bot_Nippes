@@ -23,6 +23,7 @@ FLAG_LABELS = {
     "lage_pruefen": ("Lage prüfen", "warn"),
     "lage_unbekannt": ("Lage?", "unknown"),
     "lage_geschaetzt": ("Lage per Koordinaten", "warn"),
+    "moebliert_auf_zeit": ("möbliert auf Zeit", "warn"),
     "zimmer_unbekannt": ("Zimmer?", "unknown"),
     "qm_unbekannt": ("m²?", "unknown"),
     "preis_unbekannt": ("Preis?", "unknown"),

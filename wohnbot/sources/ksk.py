@@ -2,15 +2,21 @@
 from __future__ import annotations
 
 import html
+import logging
 from typing import Any
+
+from bs4 import BeautifulSoup
 
 from ..geo import split_koeln_location
 from ..models import Listing
-from .base import Http, parse_number, register
+from .base import Http, enrich_from_details, parse_number, register
+
+log = logging.getLogger("wohnbot")
 
 API = "https://www.ksk-immobilien.de/wp-json/wp/v2/estate"
 FIELDS = "id,link,title,objektnr,objektart,vermarktungsart,kaufpreis,mietpreis,ort,zimmer,wohnflaeche,image"
 MAX_PAGES = 15
+MAX_DETAIL_LOOKUPS = 40   # pro Lauf; beim ersten Lauf ~25, danach nur neue Anzeigen
 
 
 def parse(items: list[dict[str, Any]]) -> list[Listing]:
@@ -45,6 +51,29 @@ def parse(items: list[dict[str, Any]]) -> list[Listing]:
     return out
 
 
+def parse_detail_location(html_text: str) -> str:
+    """Liest die Zeile 'Lage' der Detailseite, z. B. '51105 Köln' oder '50737 Köln / Nippes'."""
+    soup = BeautifulSoup(html_text, "lxml")
+    for pair in soup.select(".dhsv_estate_page_fieldpair"):
+        spans = pair.find_all("span")
+        if len(spans) >= 2 and spans[0].get_text(strip=True) == "Lage":
+            return " ".join(spans[1].get_text(" ").split())
+    return ""
+
+
+def parse_detail(html_text: str) -> dict[str, Any]:
+    lage = parse_detail_location(html_text)
+    if not lage:
+        return {}
+    postcode, district = split_koeln_location(lage)
+    return {"address": lage, "postcode": postcode, "district": district}
+
+
+def enrich_locations(listings: list[Listing], cfg: dict[str, Any], http: Http) -> int:
+    """Holt für Anzeigen ohne Lage (API sagt nur 'Köln') die PLZ von der Detailseite."""
+    return enrich_from_details(listings, cfg, http, parse_detail, MAX_DETAIL_LOOKUPS)
+
+
 @register("ksk")
 def fetch(cfg: dict[str, Any], http: Http) -> list[Listing]:
     items: list[dict[str, Any]] = []
@@ -55,4 +84,7 @@ def fetch(cfg: dict[str, Any], http: Http) -> list[Listing]:
         total_pages = int(r.headers.get("X-WP-TotalPages", page))
         if page >= total_pages or not batch:
             break
-    return parse(items)
+    listings = parse(items)
+    n = enrich_locations(listings, cfg, http)
+    log.info("ksk: %d Detailseiten für die Lage abgerufen", n)
+    return listings
