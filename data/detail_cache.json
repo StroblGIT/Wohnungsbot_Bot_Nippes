@@ -148,14 +148,6 @@
   "postcode": "53119",
   "sqm": 230.0
  },
- "kampmeyer:11659": {
-  "_type": "Erdgeschosswohnung",
-  "address": "Paul-Schallück-Straße 3, 50939 Köln-Sülz",
-  "district": "Sülz",
-  "elevator": true,
-  "postcode": "50939",
-  "sqm": 25.0
- },
  "kampmeyer:11864": {
   "_type": "Reiheneckhaus",
   "address": "Rochusstraße 56, 53123 Bonn-Duisdorf",
@@ -688,13 +680,6 @@
   "address": "Richard-Scherer-Straße 26, 53229 Bonn-Vilich",
   "postcode": "53229",
   "sqm": 80.0
- },
- "kampmeyer:14222": {
-  "_type": "Eigentumswohnung",
-  "address": "Dieringhauser Str. 12, 51109 Köln-Brück",
-  "district": "Brück",
-  "postcode": "51109",
-  "sqm": 128.0
  },
  "kampmeyer:14223": {
   "_type": "Mehrfamilienhaus",
@@ -1267,6 +1252,40 @@
   "price_type": "warm",
   "sqm": 38.0
  },
+ "kampmeyer:14630": {
+  "_type": "Apartment",
+  "address": "Xantener Straße 38, 50733 Köln",
+  "elevator": true,
+  "kind": "miete",
+  "postcode": "50733",
+  "price": 1285.0,
+  "price_type": "warm",
+  "sqm": 38.0
+ },
+ "kampmeyer:14634": {
+  "_type": "Etagenwohnung",
+  "address": "Melatengürtel 23, 50933 Köln-Braunsfeld",
+  "district": "Braunsfeld",
+  "elevator": true,
+  "floor": 11,
+  "postcode": "50933",
+  "sqm": 34.0
+ },
+ "kampmeyer:14636": {
+  "_type": "Maisonettewohnung",
+  "address": "Forststraße 100, 51107 Köln-Rath-Heumar",
+  "district": "Rath-Heumar",
+  "postcode": "51107",
+  "sqm": 96.0
+ },
+ "kampmeyer:14639": {
+  "_type": "Etagenwohnung",
+  "address": "Werderstraße 23, 50672 Köln-Neustadt-Nord",
+  "district": "Neustadt-Nord",
+  "floor": 4,
+  "postcode": "50672",
+  "sqm": 125.0
+ },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
   "address": "Schneppensiefen 3, 51491 Overath-Marialinden",
@@ -1392,6 +1411,11 @@
   "address": "50823 Köln",
   "district": "",
   "postcode": "50823"
+ },
+ "ksk:125076": {
+  "address": "50739 Köln",
+  "district": "",
+  "postcode": "50739"
  },
  "ksk:135658": {
   "address": "50676 Köln",
