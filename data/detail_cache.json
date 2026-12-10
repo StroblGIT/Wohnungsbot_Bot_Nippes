@@ -561,16 +561,6 @@
   "price_type": "warm",
   "sqm": 80.0
  },
- "kampmeyer:13951": {
-  "_type": "Erdgeschosswohnung",
-  "address": "Frenzenstraße 24, 50374 Erftstadt-Lechenich",
-  "elevator": true,
-  "kind": "miete",
-  "postcode": "50374",
-  "price": 1859.5,
-  "price_type": "warm",
-  "sqm": 109.0
- },
  "kampmeyer:13960": {
   "_type": "Eigentumswohnung",
   "address": "Hebbelstraße 74, 50968 Köln-Bayenthal",
@@ -773,16 +763,6 @@
   "floor": 1,
   "postcode": "53229",
   "sqm": 79.0
- },
- "kampmeyer:14337": {
-  "_type": "Etagenwohnung",
-  "address": "Hauptstraße 126, 51503 Rösrath",
-  "floor": 1,
-  "kind": "miete",
-  "postcode": "51503",
-  "price": 1240.0,
-  "price_type": "warm",
-  "sqm": 58.0
  },
  "kampmeyer:14339": {
   "_type": "Etagenwohnung",
