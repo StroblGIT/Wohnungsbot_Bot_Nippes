@@ -148,12 +148,6 @@
   "postcode": "53119",
   "sqm": 230.0
  },
- "kampmeyer:11864": {
-  "_type": "Reiheneckhaus",
-  "address": "Rochusstraße 56, 53123 Bonn-Duisdorf",
-  "postcode": "53123",
-  "sqm": 131.0
- },
  "kampmeyer:12040": {
   "_type": "Etagenwohnung",
   "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
@@ -1265,6 +1259,27 @@
   "floor": 4,
   "postcode": "50672",
   "sqm": 125.0
+ },
+ "kampmeyer:14679": {
+  "_type": "Etagenwohnung",
+  "address": "Münsterstraße 20, 53111 Bonn-Zentrum",
+  "elevator": true,
+  "floor": 4,
+  "kind": "miete",
+  "postcode": "53111",
+  "price": 2290.0,
+  "price_type": "warm",
+  "sqm": 149.0
+ },
+ "kampmeyer:14682": {
+  "_type": "Etagenwohnung",
+  "address": "Ehrenstraße 33-35, 50672 Köln",
+  "floor": 2,
+  "kind": "miete",
+  "postcode": "50672",
+  "price": 1399.0,
+  "price_type": "warm",
+  "sqm": 80.0
  },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
