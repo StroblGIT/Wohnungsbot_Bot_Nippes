@@ -737,14 +737,6 @@
   "postcode": "50676",
   "sqm": 319.0
  },
- "kampmeyer:14274": {
-  "_type": "Eigentumswohnung",
-  "address": "Namibiastraße 36, 50733 Köln-Nippes",
-  "district": "Nippes",
-  "floor": 3,
-  "postcode": "50733",
-  "sqm": 48.0
- },
  "kampmeyer:14311": {
   "_type": "Einfamilienhaus",
   "address": "Brunnenstraße 18, 50354 Hürth-Alstädten / Burbach",
@@ -1280,6 +1272,19 @@
   "price": 1399.0,
   "price_type": "warm",
   "sqm": 80.0
+ },
+ "kampmeyer:14685": {
+  "_type": "Grundstück Wohnen",
+  "address": "Am Höfchen 37, 50997 Köln-Rondorf",
+  "district": "Rondorf",
+  "postcode": "50997"
+ },
+ "kampmeyer:14686": {
+  "_type": "Eigentumswohnung",
+  "address": "Forststraße 100, 51107 Köln-Rath-Heumar",
+  "district": "Rath-Heumar",
+  "postcode": "51107",
+  "sqm": 96.0
  },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
