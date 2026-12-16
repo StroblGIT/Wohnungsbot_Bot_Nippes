@@ -43,15 +43,6 @@
   "postcode": "50823",
   "sqm": 55.0
  },
- "kampmeyer:11230": {
-  "_type": "Etagenwohnung",
-  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
-  "district": "Ehrenfeld",
-  "elevator": true,
-  "floor": 1,
-  "postcode": "50823",
-  "sqm": 63.0
- },
  "kampmeyer:11254": {
   "_type": "Etagenwohnung",
   "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
@@ -1285,6 +1276,20 @@
   "district": "Rath-Heumar",
   "postcode": "51107",
   "sqm": 96.0
+ },
+ "kampmeyer:14724": {
+  "_type": "Einfamilienhaus",
+  "address": "Westpreußenstraße 56, 53119 Bonn-Tannenbusch",
+  "postcode": "53119",
+  "sqm": 158.0
+ },
+ "kampmeyer:14753": {
+  "_type": "Etagenwohnung",
+  "address": "Weichselring 92, 50765 Köln-Chorweiler",
+  "district": "Chorweiler",
+  "floor": 1,
+  "postcode": "50765",
+  "sqm": 59.0
  },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
