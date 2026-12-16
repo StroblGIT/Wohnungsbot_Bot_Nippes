@@ -1097,5 +1097,110 @@
   },
   "duplicates": 6,
   "active": 25
+ },
+ {
+  "ts": "2026-12-16T17:17:10+00:00",
+  "sources": {
+   "manual": {
+    "ok": true,
+    "found": 1,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "ksk": {
+    "ok": true,
+    "found": 79,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "sparkasse": {
+    "ok": true,
+    "found": 135,
+    "kept": 23,
+    "new": 0,
+    "updated": 23
+   },
+   "engelvoelkers": {
+    "ok": true,
+    "found": 11,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonpoll": {
+    "ok": true,
+    "found": 25,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "roehricht": {
+    "ok": true,
+    "found": 66,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "cityhouse": {
+    "ok": true,
+    "found": 20,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "kampmeyer": {
+    "ok": true,
+    "found": 143,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "citak": {
+    "ok": true,
+    "found": 7,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "apartmentsb2b": {
+    "ok": true,
+    "found": 10,
+    "kept": 3,
+    "new": 0,
+    "updated": 3
+   },
+   "zeitwohnen": {
+    "ok": true,
+    "found": 100,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "ohnemakler": {
+    "ok": true,
+    "found": 192,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "gag": {
+    "ok": true,
+    "found": 1,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zvg": {
+    "ok": true,
+    "found": 9,
+    "kept": 1,
+    "new": 1,
+    "updated": 0
+   }
+  },
+  "duplicates": 6,
+  "active": 27
  }
 ]

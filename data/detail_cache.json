@@ -124,15 +124,6 @@
   "postcode": "50823",
   "sqm": 51.0
  },
- "kampmeyer:11513": {
-  "_type": "Doppelhaushälfte",
-  "address": "Von-Werth-Straße 208 D, 50259 Pulheim",
-  "kind": "miete",
-  "postcode": "50259",
-  "price": 3660.0,
-  "price_type": "warm",
-  "sqm": 237.0
- },
  "kampmeyer:11571": {
   "_type": "Einfamilienhaus",
   "address": "Agnetendorfer Straße 55, 53119 Bonn-Tannenbusch",
@@ -336,12 +327,6 @@
   "address": "Rheingasse 4, 53113 Bonn-Zentrum",
   "postcode": "53113",
   "sqm": 176.0
- },
- "kampmeyer:13427": {
-  "_type": "Eigentumswohnung",
-  "address": "Bernkasteler Straße 18, 53175 Bonn-Friesdorf",
-  "postcode": "53175",
-  "sqm": 104.0
  },
  "kampmeyer:13441": {
   "_type": "Grundstück Wohnen",
