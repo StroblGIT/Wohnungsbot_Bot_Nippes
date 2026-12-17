@@ -698,14 +698,6 @@
   "postcode": "51069",
   "sqm": 90.0
  },
- "kampmeyer:14269": {
-  "_type": "Dachgeschosswohnung",
-  "address": "Namibiastraße 36, 50733 Köln-Nippes",
-  "district": "Nippes",
-  "floor": 3,
-  "postcode": "50733",
-  "sqm": 48.0
- },
  "kampmeyer:14272": {
   "_type": "Mehrfamilienhaus",
   "address": "50676 Köln-Altstadt-Süd",
@@ -1506,6 +1498,11 @@
   "address": "50968 Köln",
   "district": "",
   "postcode": "50968"
+ },
+ "ksk:182282": {
+  "address": "51109 Köln",
+  "district": "",
+  "postcode": "51109"
  },
  "ksk:183564": {
   "address": "50996 Köln",

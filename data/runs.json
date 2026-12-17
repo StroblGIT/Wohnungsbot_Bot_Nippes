@@ -1202,5 +1202,104 @@
   },
   "duplicates": 6,
   "active": 27
+ },
+ {
+  "ts": "2026-12-17T13:10:37+00:00",
+  "sources": {
+   "manual": {
+    "ok": true,
+    "found": 1,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "ksk": {
+    "ok": true,
+    "found": 80,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "sparkasse": {
+    "ok": true,
+    "found": 131,
+    "kept": 23,
+    "new": 0,
+    "updated": 23
+   },
+   "engelvoelkers": {
+    "ok": true,
+    "found": 10,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonpoll": {
+    "ok": true,
+    "found": 25,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "roehricht": {
+    "ok": true,
+    "found": 66,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "cityhouse": {
+    "ok": true,
+    "found": 0,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "kampmeyer": {
+    "ok": true,
+    "found": 142,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "citak": {
+    "ok": true,
+    "found": 0,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "apartmentsb2b": {
+    "ok": false,
+    "error": "ConnectionError: HTTPSConnectionPool(host='apartments-b2b.com', port=443): Max retries exceeded with url: /wohnen-in-koeln/moeblierte-wohnungen-koeln-nippes/ (Caused by NewConnectionError(\"HTTPSConnection(host='apartments-b2b.com', port=443): Failed to establish a new connection: [Errno 101] Network"
+   },
+   "zeitwohnen": {
+    "ok": false,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.zeitwohnen.de', port=443): Max retries exceeded with url: /moeblierte-wohnungen-koeln/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zeitwohnen.de', port=443) at 0x7f014d902490>, 'Connection to www.zeitwohnen.de timed out. (connect timeout=30"
+   },
+   "ohnemakler": {
+    "ok": true,
+    "found": 192,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "gag": {
+    "ok": true,
+    "found": 2,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zvg": {
+    "ok": true,
+    "found": 9,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   }
+  },
+  "duplicates": 6,
+  "active": 26
  }
 ]
