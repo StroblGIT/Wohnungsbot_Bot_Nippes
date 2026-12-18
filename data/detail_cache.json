@@ -409,22 +409,6 @@
   "postcode": "50678",
   "sqm": 78.0
  },
- "kampmeyer:13663": {
-  "_type": "Etagenwohnung",
-  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
-  "district": "Mülheim",
-  "floor": 2,
-  "postcode": "51065",
-  "sqm": 52.0
- },
- "kampmeyer:13664": {
-  "_type": "Etagenwohnung",
-  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
-  "district": "Mülheim",
-  "floor": 2,
-  "postcode": "51065",
-  "sqm": 62.0
- },
  "kampmeyer:13668": {
   "_type": "Eigentumswohnung",
   "address": "Wöhlerstraße 16, 50823 Köln-Neuehrenfeld",
@@ -433,14 +417,6 @@
   "floor": 5,
   "postcode": "50823",
   "sqm": 21.0
- },
- "kampmeyer:13669": {
-  "_type": "Eigentumswohnung",
-  "address": "Montanusstraße 125, 51065 Köln-Mülheim",
-  "district": "Mülheim",
-  "floor": 2,
-  "postcode": "51065",
-  "sqm": 52.0
  },
  "kampmeyer:13670": {
   "_type": "Eigentumswohnung",
@@ -1262,6 +1238,14 @@
  },
  "kampmeyer:14753": {
   "_type": "Etagenwohnung",
+  "address": "Weichselring 92, 50765 Köln-Chorweiler",
+  "district": "Chorweiler",
+  "floor": 1,
+  "postcode": "50765",
+  "sqm": 59.0
+ },
+ "kampmeyer:14791": {
+  "_type": "Eigentumswohnung",
   "address": "Weichselring 92, 50765 Köln-Chorweiler",
   "district": "Chorweiler",
   "floor": 1,
