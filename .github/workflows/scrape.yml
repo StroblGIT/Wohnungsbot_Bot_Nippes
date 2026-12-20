@@ -4,7 +4,12 @@ on:
   schedule:
     # täglich 06:15 UTC (= 07:15 Winterzeit / 08:15 Sommerzeit)
     - cron: "15 6 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_mail:
+        description: "Nur Testmail schicken (keine Suche)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -17,6 +22,14 @@ jobs:
   scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # Mail-Zugangsdaten: Settings → Secrets and variables → Actions (siehe README)
+    env:
+      WOHNBOT_SMTP_HOST: ${{ secrets.WOHNBOT_SMTP_HOST }}
+      WOHNBOT_SMTP_PORT: ${{ secrets.WOHNBOT_SMTP_PORT }}
+      WOHNBOT_SMTP_USER: ${{ secrets.WOHNBOT_SMTP_USER }}
+      WOHNBOT_SMTP_PASSWORD: ${{ secrets.WOHNBOT_SMTP_PASSWORD }}
+      WOHNBOT_MAIL_TO: ${{ secrets.WOHNBOT_MAIL_TO }}
+      WOHNBOT_DASHBOARD_URL: ${{ vars.WOHNBOT_DASHBOARD_URL }}
     steps:
       - uses: actions/checkout@v4
 
@@ -32,13 +45,20 @@ jobs:
       # - name: Playwright
       #   run: python -m playwright install --with-deps chromium
 
+      - name: Testmail
+        if: ${{ inputs.test_mail }}
+        run: python -m wohnbot mail-test
+
       - name: Tests
+        if: ${{ !inputs.test_mail }}
         run: python -m pytest -q
 
       - name: Quellen abfragen
+        if: ${{ !inputs.test_mail }}
         run: python -m wohnbot run
 
       - name: Ergebnisse committen
+        if: ${{ !inputs.test_mail }}
         run: |
           git config user.name "wohnungsbot"
           git config user.email "wohnungsbot@users.noreply.github.com"

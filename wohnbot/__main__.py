@@ -6,7 +6,7 @@ import logging
 import sys
 import traceback
 
-from . import dedup, store
+from . import dedup, notify, store
 from .config import load_config
 from .filter import enrich_from_text, evaluate
 from .sources import REGISTRY, Http
@@ -19,6 +19,7 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
     crit = cfg["criteria"]
     http = Http(cfg)
     listings = store.load_listings()
+    known_ids = set(listings)
     ts = store.now_iso()
     run_info: dict = {"ts": ts, "sources": {}}
     failures = 0
@@ -69,6 +70,13 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
         store.save_listings(listings)
         store.append_run(run_info)
         log.info("Gespeichert. Aktiv: %d, Duplikate: %d", run_info["active"], dupes)
+        # Neu = in diesem Lauf zum ersten Mal gesehen und kein Duplikat einer bekannten Wohnung
+        new = [l for lid, l in listings.items()
+               if lid not in known_ids and l.active and not l.duplicate_of]
+        try:
+            notify.send_new_listings(new)
+        except Exception as e:  # Mail-Probleme dürfen den Lauf (und den Commit) nicht verhindern
+            log.error("E-Mail-Versand fehlgeschlagen: %s", e)
 
     # Exit-Code 0, solange nicht ALLE Quellen ausgefallen sind
     return 1 if names and failures == len(names) else 0
@@ -81,13 +89,21 @@ def main() -> None:
     r.add_argument("--dry-run", action="store_true", help="nichts speichern, Treffer anzeigen")
     r.add_argument("--only", help="kommagetrennte Quellennamen")
     r.add_argument("-v", "--verbose", action="store_true")
+    sub.add_parser("mail-test", help="Testmail mit den 3 neuesten Treffern verschicken")
     a = p.parse_args()
     logging.basicConfig(
-        level=logging.DEBUG if a.verbose else logging.INFO,
+        level=logging.DEBUG if getattr(a, "verbose", False) else logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S",
     )
     if a.cmd == "run":
         sys.exit(run(dry_run=a.dry_run, only=a.only.split(",") if a.only else None))
+    if a.cmd == "mail-test":
+        if notify.smtp_config() is None:
+            log.error("E-Mail nicht konfiguriert: WOHNBOT_SMTP_HOST/_USER/_PASSWORD und WOHNBOT_MAIL_TO fehlen")
+            sys.exit(1)
+        active = sorted((l for l in store.load_listings().values() if l.active and not l.duplicate_of),
+                        key=lambda l: l.first_seen, reverse=True)
+        sys.exit(0 if notify.send_new_listings(active[:3], test=True) else 1)
 
 
 if __name__ == "__main__":

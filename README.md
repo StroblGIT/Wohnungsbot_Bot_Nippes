@@ -72,6 +72,24 @@ Diese Portale werden **nicht automatisch abgefragt**: Ihre Nutzungsbedingungen v
 2. **GitHub Actions** läuft automatisch über [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml), täglich um 06:15 UTC. Zum Testen: *Actions → Wohnungssuche → Run workflow*. Unter *Settings → Actions → General → Workflow permissions* muss „Read and write“ aktiv sein, damit der Bot die Daten committen darf.
 3. **Dashboard**: Auf [share.streamlit.io](https://share.streamlit.io) mit GitHub anmelden, *Create app* wählen, das Repo und den Branch `main` auswählen und als Datei `app.py` angeben. Unter *Settings → Sharing* den Zugriff auf eure E-Mail-Adressen beschränken. Das Dashboard aktualisiert sich nach jedem Bot-Commit von selbst.
 
+## Mail bei neuen Wohnungen
+
+Findet ein Lauf neue passende Wohnungen (keine Duplikate), schickt der Bot eine Mail mit Titel, Preis, m², Zimmern und Link. Ohne neue Treffer kommt keine Mail. Schlägt der Versand fehl, läuft die Suche trotzdem weiter, der Fehler steht dann im Log.
+
+Zugangsdaten unter *Settings → Secrets and variables → Actions → Secrets → New repository secret* eintragen:
+
+| Secret | Beispiel (GMX) | Hinweis |
+|---|---|---|
+| `WOHNBOT_SMTP_HOST` | `mail.gmx.net` | Gmail: `smtp.gmail.com`, web.de: `smtp.web.de` |
+| `WOHNBOT_SMTP_PORT` | `587` | optional, Standard ist 587 (STARTTLS); 465 = SSL |
+| `WOHNBOT_SMTP_USER` | `eure-adresse@gmx.de` | wird auch als Absender benutzt |
+| `WOHNBOT_SMTP_PASSWORD` | … | Gmail: App-Passwort (braucht 2-Faktor), GMX/web.de: Postfach-Passwort, SMTP in den Einstellungen freischalten |
+| `WOHNBOT_MAIL_TO` | `a@example.org, b@example.org` | ein oder mehrere Empfänger, durch Komma getrennt |
+
+Optional unter *Variables* (nicht Secrets): `WOHNBOT_DASHBOARD_URL` mit der Streamlit-Adresse, dann enthält die Mail einen Link zum Dashboard.
+
+**Testen:** *Actions → Wohnungssuche → Run workflow*, Häkchen bei „Nur Testmail schicken“ setzen. Es kommt eine Mail mit `[TEST]` im Betreff und den drei neuesten Angeboten. Lokal geht dasselbe mit `python -m wohnbot mail-test`, wenn die Variablen gesetzt sind.
+
 ## Aufbau
 
 | Datei | Zweck |
