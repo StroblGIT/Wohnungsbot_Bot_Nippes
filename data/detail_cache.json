@@ -124,12 +124,6 @@
   "postcode": "50823",
   "sqm": 51.0
  },
- "kampmeyer:11571": {
-  "_type": "Einfamilienhaus",
-  "address": "Agnetendorfer Straße 55, 53119 Bonn-Tannenbusch",
-  "postcode": "53119",
-  "sqm": 230.0
- },
  "kampmeyer:12040": {
   "_type": "Etagenwohnung",
   "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
@@ -162,13 +156,6 @@
  },
  "kampmeyer:12412": {
   "_type": "Etagenwohnung",
-  "address": "Edith-Stein-Anlage 19, 53123 Bonn-Duisdorf",
-  "floor": 1,
-  "postcode": "53123",
-  "sqm": 73.0
- },
- "kampmeyer:12439": {
-  "_type": "Eigentumswohnung",
   "address": "Edith-Stein-Anlage 19, 53123 Bonn-Duisdorf",
   "floor": 1,
   "postcode": "53123",
@@ -279,18 +266,6 @@
   "elevator": true,
   "postcode": "50859",
   "sqm": 84.0
- },
- "kampmeyer:13362": {
-  "_type": "Etagenwohnung",
-  "address": "Ostlandstraße 50, 50858 Köln-Weiden",
-  "district": "Weiden",
-  "elevator": true,
-  "floor": 12,
-  "kind": "miete",
-  "postcode": "50858",
-  "price": 1869.0,
-  "price_type": "warm",
-  "sqm": 105.0
  },
  "kampmeyer:13396": {
   "_type": "Einfamilienhaus",
@@ -681,12 +656,6 @@
   "postcode": "50676",
   "sqm": 319.0
  },
- "kampmeyer:14311": {
-  "_type": "Einfamilienhaus",
-  "address": "Brunnenstraße 18, 50354 Hürth-Alstädten / Burbach",
-  "postcode": "50354",
-  "sqm": 110.0
- },
  "kampmeyer:14332": {
   "_type": "Eigentumswohnung",
   "address": "Nonnenpfad 2, 53229 Bonn-Beuel-Ost",
@@ -881,16 +850,6 @@
   "price": 3510.0,
   "price_type": "warm",
   "sqm": 237.0
- },
- "kampmeyer:14482": {
-  "_type": "Etagenwohnung",
-  "address": "Von-Ketteler-Straße 28, 53229 Bonn-Pützchen",
-  "floor": 0,
-  "kind": "miete",
-  "postcode": "53229",
-  "price": 1350.0,
-  "price_type": "warm",
-  "sqm": 83.0
  },
  "kampmeyer:14502": {
   "_type": "Mehrfamilienhaus",
