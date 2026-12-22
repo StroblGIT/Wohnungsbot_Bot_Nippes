@@ -140,14 +140,6 @@
   "postcode": "50765",
   "sqm": 100.0
  },
- "kampmeyer:12193": {
-  "_type": "Maisonettewohnung",
-  "address": "Marsdorfer Str. 36, 50858 Köln-Junkersdorf",
-  "district": "Junkersdorf",
-  "floor": 3,
-  "postcode": "50858",
-  "sqm": 87.0
- },
  "kampmeyer:12352": {
   "_type": "besondere Immobilie",
   "address": "Mönchstraße 7, 53881 Euskirchen-Flamersheim",
@@ -613,13 +605,6 @@
   "price_type": "warm",
   "sqm": 145.0
  },
- "kampmeyer:14249": {
-  "_type": "Maisonettewohnung",
-  "address": "Kekuléstraße 31, 53115 Bonn-Poppelsdorf",
-  "floor": 4,
-  "postcode": "53115",
-  "sqm": 123.0
- },
  "kampmeyer:14253": {
   "_type": "Etagenwohnung",
   "address": "Deutschherrenstraße 98, 53177 Bonn-Muffendorf",
@@ -876,29 +861,6 @@
   "address": "53121 Bonn-Dransdorf",
   "postcode": "53121",
   "sqm": 50.0
- },
- "kampmeyer:14524": {
-  "_type": "Etagenwohnung",
-  "address": "Iltisstr. 166, 50825 Köln-Ehrenfeld",
-  "district": "Ehrenfeld",
-  "floor": 1,
-  "kind": "miete",
-  "postcode": "50825",
-  "price": 1370.0,
-  "price_type": "warm",
-  "sqm": 58.0
- },
- "kampmeyer:14525": {
-  "_type": "Etagenwohnung",
-  "address": "Ostlandstraße 58, 50858 Köln-Weiden",
-  "district": "Weiden",
-  "elevator": true,
-  "floor": 6,
-  "kind": "miete",
-  "postcode": "50858",
-  "price": 700.0,
-  "price_type": "warm",
-  "sqm": 33.0
  },
  "kampmeyer:14529": {
   "_type": "Etagenwohnung",
@@ -1211,6 +1173,25 @@
   "postcode": "50765",
   "sqm": 59.0
  },
+ "kampmeyer:14801": {
+  "_type": "Dachgeschosswohnung",
+  "address": "Piusstraße 47, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "floor": 3,
+  "postcode": "50823",
+  "sqm": 58.0
+ },
+ "kampmeyer:14804": {
+  "_type": "Etagenwohnung",
+  "address": "Vogelsanger Straße 271, 50825 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "floor": 3,
+  "kind": "miete",
+  "postcode": "50825",
+  "price": 900.8,
+  "price_type": "warm",
+  "sqm": 74.0
+ },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
   "address": "Schneppensiefen 3, 51491 Overath-Marialinden",
@@ -1356,6 +1337,11 @@
   "address": "51107 Köln",
   "district": "",
   "postcode": "51107"
+ },
+ "ksk:160153": {
+  "address": "50676 Köln",
+  "district": "",
+  "postcode": "50676"
  },
  "ksk:164773": {
   "address": "50858 Köln",
