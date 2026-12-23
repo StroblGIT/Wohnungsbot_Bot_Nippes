@@ -206,13 +206,6 @@
   "postcode": "50678",
   "sqm": 78.0
  },
- "kampmeyer:13110": {
-  "_type": "Einfamilienhaus",
-  "address": "Brüsseler Straße 96, 50672 Köln-Neustadt-Nord",
-  "district": "Neustadt-Nord",
-  "postcode": "50672",
-  "sqm": 115.0
- },
  "kampmeyer:13205": {
   "_type": "Erdgeschosswohnung",
   "address": "Buchenhöhe 6A, 50169 Kerpen-Horrem",
@@ -454,16 +447,6 @@
   "floor": 4,
   "postcode": "50933",
   "sqm": 98.0
- },
- "kampmeyer:13943": {
-  "_type": "Doppelhaushälfte",
-  "address": "Auf dem Orth 3, 51069 Köln-Dellbrück",
-  "district": "Dellbrück",
-  "kind": "miete",
-  "postcode": "51069",
-  "price": 2770.0,
-  "price_type": "warm",
-  "sqm": 142.0
  },
  "kampmeyer:13944": {
   "_type": "Hochparterre-Wohnung",
@@ -788,12 +771,6 @@
   "floor": 2,
   "postcode": "50733",
   "sqm": 55.0
- },
- "kampmeyer:14370": {
-  "_type": "Einfamilienhaus",
-  "address": "Gerottener Weg 29 a, 51503 Rösrath",
-  "postcode": "51503",
-  "sqm": 120.0
  },
  "kampmeyer:14382": {
   "_type": "Eigentumswohnung",
@@ -1191,6 +1168,15 @@
   "price": 900.8,
   "price_type": "warm",
   "sqm": 74.0
+ },
+ "kampmeyer:14809": {
+  "_type": "Doppelhaushälfte",
+  "address": "Von-Werth-Straße 208 C, 50259 Pulheim-Brauweiler",
+  "kind": "miete",
+  "postcode": "50259",
+  "price": 3510.0,
+  "price_type": "warm",
+  "sqm": 237.0
  },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
