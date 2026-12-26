@@ -2132,5 +2132,107 @@
   },
   "duplicates": 5,
   "active": 25
+ },
+ {
+  "ts": "2026-12-26T13:10:17+00:00",
+  "sources": {
+   "manual": {
+    "ok": true,
+    "found": 1,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "ksk": {
+    "ok": true,
+    "found": 77,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "sparkasse": {
+    "ok": true,
+    "found": 126,
+    "kept": 21,
+    "new": 0,
+    "updated": 21
+   },
+   "engelvoelkers": {
+    "ok": true,
+    "found": 10,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonpoll": {
+    "ok": true,
+    "found": 26,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "roehricht": {
+    "ok": true,
+    "found": 66,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "cityhouse": {
+    "ok": true,
+    "found": 20,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "kampmeyer": {
+    "ok": true,
+    "found": 135,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "citak": {
+    "ok": true,
+    "found": 7,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "apartmentsb2b": {
+    "ok": true,
+    "found": 7,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "zeitwohnen": {
+    "ok": true,
+    "found": 100,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "ohnemakler": {
+    "ok": true,
+    "found": 192,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "gag": {
+    "ok": true,
+    "found": 1,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zvg": {
+    "ok": false,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.zvg-portal.de', port=443): Max retries exceeded with url: /index.php?button=Suchen&all=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zvg-portal.de', port=443) at 0x7f38571cc2d0>, 'Connection to www.zvg-portal.de timed out. (connect timeout="
+   }
+  },
+  "duplicates": 5,
+  "active": 25
  }
 ]
