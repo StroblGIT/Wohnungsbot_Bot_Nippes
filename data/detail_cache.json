@@ -554,13 +554,6 @@
   "postcode": "53129",
   "sqm": 100.0
  },
- "kampmeyer:14176": {
-  "_type": "Etagenwohnung",
-  "address": "Dieringhauser Str. 12, 51109 Köln-Brück",
-  "district": "Brück",
-  "postcode": "51109",
-  "sqm": 128.0
- },
  "kampmeyer:14209": {
   "_type": "Eigentumswohnung",
   "address": "Richard-Scherer-Straße 26, 53229 Bonn-Vilich",
@@ -641,15 +634,6 @@
   "price_type": "warm",
   "sqm": 82.0
  },
- "kampmeyer:14341": {
-  "_type": "Etagenwohnung",
-  "address": "Hauptstraße 126, 51503 Rösrath",
-  "kind": "miete",
-  "postcode": "51503",
-  "price": 1400.0,
-  "price_type": "warm",
-  "sqm": 66.0
- },
  "kampmeyer:14342": {
   "_type": "Etagenwohnung",
   "address": "Hauptstraße 126, 51503 Rösrath",
@@ -659,15 +643,6 @@
   "price": 2535.0,
   "price_type": "warm",
   "sqm": 116.0
- },
- "kampmeyer:14344": {
-  "_type": "Etagenwohnung",
-  "address": "Hauptstraße 126, 51503 Rösrath",
-  "kind": "miete",
-  "postcode": "51503",
-  "price": 1470.0,
-  "price_type": "warm",
-  "sqm": 69.0
  },
  "kampmeyer:14346": {
   "_type": "Etagenwohnung",
@@ -696,16 +671,6 @@
   "price_type": "warm",
   "sqm": 117.0
  },
- "kampmeyer:14350": {
-  "_type": "Etagenwohnung",
-  "address": "Hauptstraße 126, 51503 Rösrath",
-  "floor": 1,
-  "kind": "miete",
-  "postcode": "51503",
-  "price": 755.0,
-  "price_type": "warm",
-  "sqm": 35.0
- },
  "kampmeyer:14353": {
   "_type": "Etagenwohnung",
   "address": "Hauptstraße 126, 51503 Rösrath-Venauen",
@@ -715,16 +680,6 @@
   "price": 1170.0,
   "price_type": "warm",
   "sqm": 54.0
- },
- "kampmeyer:14355": {
-  "_type": "Etagenwohnung",
-  "address": "Hauptstraße 126, 51503 Rösrath",
-  "floor": 1,
-  "kind": "miete",
-  "postcode": "51503",
-  "price": 1170.0,
-  "price_type": "warm",
-  "sqm": 55.0
  },
  "kampmeyer:14356": {
   "_type": "Etagenwohnung",
@@ -1158,17 +1113,6 @@
   "postcode": "50823",
   "sqm": 58.0
  },
- "kampmeyer:14804": {
-  "_type": "Etagenwohnung",
-  "address": "Vogelsanger Straße 271, 50825 Köln-Ehrenfeld",
-  "district": "Ehrenfeld",
-  "floor": 3,
-  "kind": "miete",
-  "postcode": "50825",
-  "price": 900.8,
-  "price_type": "warm",
-  "sqm": 74.0
- },
  "kampmeyer:14809": {
   "_type": "Doppelhaushälfte",
   "address": "Von-Werth-Straße 208 C, 50259 Pulheim-Brauweiler",
@@ -1177,6 +1121,20 @@
   "price": 3510.0,
   "price_type": "warm",
   "sqm": 237.0
+ },
+ "kampmeyer:14819": {
+  "_type": "Eigentumswohnung",
+  "address": "Piusstraße 47, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "floor": 3,
+  "postcode": "50823",
+  "sqm": 58.0
+ },
+ "kampmeyer:14821": {
+  "_type": "Villa",
+  "address": "Kleinhurden 49a, 51491 Overath",
+  "postcode": "51491",
+  "sqm": 473.0
  },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
