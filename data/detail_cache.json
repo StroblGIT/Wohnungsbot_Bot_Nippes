@@ -1,10 +1,4 @@
 {
- "kampmeyer:10056": {
-  "_type": "Erdgeschosswohnung",
-  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
-  "postcode": "51503",
-  "sqm": 83.0
- },
  "kampmeyer:10060": {
   "_type": "Etagenwohnung",
   "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
@@ -88,6 +82,15 @@
   "postcode": "50823",
   "sqm": 56.0
  },
+ "kampmeyer:11283": {
+  "_type": "Etagenwohnung",
+  "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
+  "district": "Ehrenfeld",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50823",
+  "sqm": 64.0
+ },
  "kampmeyer:11285": {
   "_type": "Dachgeschosswohnung",
   "address": "Lindenbornstraße 2, 50823 Köln-Ehrenfeld",
@@ -139,12 +142,6 @@
   "district": "Chorweiler",
   "postcode": "50765",
   "sqm": 100.0
- },
- "kampmeyer:12352": {
-  "_type": "besondere Immobilie",
-  "address": "Mönchstraße 7, 53881 Euskirchen-Flamersheim",
-  "postcode": "53881",
-  "sqm": 164.0
  },
  "kampmeyer:12412": {
   "_type": "Etagenwohnung",
@@ -215,15 +212,6 @@
   "price_type": "warm",
   "sqm": 113.0
  },
- "kampmeyer:13207": {
-  "_type": "Hochparterre-Wohnung",
-  "address": "53115 Bonn-Weststadt",
-  "kind": "miete",
-  "postcode": "53115",
-  "price": 1540.0,
-  "price_type": "warm",
-  "sqm": 80.0
- },
  "kampmeyer:13227": {
   "_type": "Doppelhaushälfte",
   "address": "Leostraße 35, 53844 Troisdorf-Sieglar",
@@ -237,12 +225,6 @@
   "floor": 1,
   "postcode": "51063",
   "sqm": 47.0
- },
- "kampmeyer:13343": {
-  "_type": "Mehrfamilienhaus",
-  "address": "Adenauerallee 132a, 53113 Bonn-Zentrum",
-  "postcode": "53113",
-  "sqm": 345.0
  },
  "kampmeyer:13346": {
   "_type": "Etagenwohnung",
@@ -448,15 +430,6 @@
   "postcode": "50933",
   "sqm": 98.0
  },
- "kampmeyer:13944": {
-  "_type": "Hochparterre-Wohnung",
-  "address": "53115 Bonn-Weststadt",
-  "kind": "miete",
-  "postcode": "53115",
-  "price": 1540.0,
-  "price_type": "warm",
-  "sqm": 80.0
- },
  "kampmeyer:13960": {
   "_type": "Eigentumswohnung",
   "address": "Hebbelstraße 74, 50968 Köln-Bayenthal",
@@ -470,22 +443,6 @@
   "address": "Hoholzstraße 95, 53229 Bonn-Hoholz",
   "postcode": "53229",
   "sqm": 183.0
- },
- "kampmeyer:14007": {
-  "_type": "Apartment",
-  "address": "Breitestraße 68, 53111 Bonn-Altstadt",
-  "elevator": true,
-  "floor": 3,
-  "postcode": "53111",
-  "sqm": 26.0
- },
- "kampmeyer:14009": {
-  "_type": "Eigentumswohnung",
-  "address": "Breitestraße 68, 53111 Bonn-Altstadt",
-  "elevator": true,
-  "floor": 3,
-  "postcode": "53111",
-  "sqm": 26.0
  },
  "kampmeyer:14011": {
   "_type": "Eigentumswohnung",
@@ -1005,26 +962,6 @@
   "postcode": "53121",
   "sqm": 55.0
  },
- "kampmeyer:14626": {
-  "_type": "Zimmer",
-  "address": "Xantener Straße 38, 50733 Köln",
-  "elevator": true,
-  "kind": "miete",
-  "postcode": "50733",
-  "price": 1285.0,
-  "price_type": "warm",
-  "sqm": 38.0
- },
- "kampmeyer:14630": {
-  "_type": "Apartment",
-  "address": "Xantener Straße 38, 50733 Köln",
-  "elevator": true,
-  "kind": "miete",
-  "postcode": "50733",
-  "price": 1285.0,
-  "price_type": "warm",
-  "sqm": 38.0
- },
  "kampmeyer:14634": {
   "_type": "Etagenwohnung",
   "address": "Melatengürtel 23, 50933 Köln-Braunsfeld",
@@ -1136,6 +1073,15 @@
   "postcode": "51491",
   "sqm": 473.0
  },
+ "kampmeyer:14834": {
+  "_type": "Penthouse",
+  "address": "Waidmarkt 3, 50676 Köln-Neustadt-Süd",
+  "district": "Neustadt-Süd",
+  "elevator": true,
+  "floor": 4,
+  "postcode": "50676",
+  "sqm": 165.0
+ },
  "kampmeyer:2550": {
   "_type": "Einfamilienhaus",
   "address": "Schneppensiefen 3, 51491 Overath-Marialinden",
@@ -1238,12 +1184,6 @@
   "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
   "postcode": "51503",
   "sqm": 111.0
- },
- "kampmeyer:9910": {
-  "_type": "Erdgeschosswohnung",
-  "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
-  "postcode": "51503",
-  "sqm": 83.0
  },
  "kampmeyer:996": {
   "_type": "Eigentumswohnung",
