@@ -2846,5 +2846,181 @@
   },
   "duplicates": 4,
   "active": 21
+ },
+ {
+  "ts": "2027-01-01T19:03:31+00:00",
+  "sources": {
+   "manual": {
+    "ok": true,
+    "found": 1,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "ksk": {
+    "ok": true,
+    "found": 72,
+    "kept": 2,
+    "new": 0,
+    "updated": 2
+   },
+   "sparkasse": {
+    "ok": true,
+    "found": 131,
+    "kept": 20,
+    "new": 0,
+    "updated": 20
+   },
+   "engelvoelkers": {
+    "ok": true,
+    "found": 10,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonpoll": {
+    "ok": true,
+    "found": 25,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "roehricht": {
+    "ok": true,
+    "found": 0,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "cityhouse": {
+    "ok": true,
+    "found": 14,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "kampmeyer": {
+    "ok": true,
+    "found": 124,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "citak": {
+    "ok": true,
+    "found": 6,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "apartmentsb2b": {
+    "ok": true,
+    "found": 1,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zeitwohnen": {
+    "ok": true,
+    "found": 97,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "ohnemakler": {
+    "ok": true,
+    "found": 192,
+    "kept": 1,
+    "new": 0,
+    "updated": 1
+   },
+   "gag": {
+    "ok": true,
+    "found": 2,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "zvg": {
+    "ok": false,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.zvg-portal.de', port=443): Max retries exceeded with url: /index.php?button=Suchen&all=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zvg-portal.de', port=443) at 0x7fcf6cbd5d10>, 'Connection to www.zvg-portal.de timed out. (connect timeout="
+   },
+   "wvm": {
+    "ok": true,
+    "found": 132,
+    "kept": 3,
+    "new": 3,
+    "updated": 0
+   },
+   "cloudberry": {
+    "ok": true,
+    "found": 16,
+    "kept": 6,
+    "new": 6,
+    "updated": 0
+   },
+   "phoenix_neubau": {
+    "ok": true,
+    "found": 8,
+    "kept": 3,
+    "new": 3,
+    "updated": 0
+   },
+   "phoenix": {
+    "ok": true,
+    "found": 1,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "bpimmobilien": {
+    "ok": true,
+    "found": 11,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "cakan": {
+    "ok": true,
+    "found": 7,
+    "kept": 0,
+    "new": 0,
+    "updated": 0
+   },
+   "vonovia": {
+    "ok": true,
+    "found": 102,
+    "kept": 1,
+    "new": 1,
+    "updated": 0
+   },
+   "immobiliende": {
+    "ok": true,
+    "found": 116,
+    "kept": 1,
+    "new": 1,
+    "updated": 0
+   }
+  },
+  "duplicates": 14,
+  "active": 25,
+  "watch": {
+   "gwg": {
+    "ok": true,
+    "changed": false
+   },
+   "ehrenfelder": {
+    "ok": true,
+    "changed": false
+   },
+   "neubau_nippes": {
+    "ok": true,
+    "changed": false
+   },
+   "rhein_immobilien": {
+    "ok": true,
+    "changed": false
+   }
+  }
  }
 ]

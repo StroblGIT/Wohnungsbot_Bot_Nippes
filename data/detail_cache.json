@@ -1,4 +1,21 @@
 {
+ "cakan:739": {
+  "_subtype": "Etagenwohnung",
+  "_type": "Wohnung",
+  "address": "50769 Köln",
+  "description": "Diese attraktive und sehr gepflegte 3-Zimmer-Eigentumswohnung befindet sich im 5. Obergeschoss eines Mehrfamilienhauses in Köln-Chorweiler und bietet auf ca. 74 m² Wohnfläche eine durchdachte Raumaufteilung mit einem angenehmen Wohnambiente. Die Wohnung wurde im Jahr 2021 saniert und präsentiert sich in einem modernen und gepflegten Zustand. Im Zuge der Sanierung wurden das Badezimmer und das WC räumlich voneinander getrennt, wodurch zusätzlicher Wohnkomfort geschaffen wurde. Der großzügige Wohnbereich bildet den Mittelpunkt der Wohnung. Die Küche verfügt über eine praktische Durchreiche zum Wohnbereich, die für eine offene und einladende Wohnatmosphäre sorgt. Zwei weitere Zimmer bieten vielseitige Nutzungsmöglichkeiten als Schlaf-, Kinder- oder Arbeitszimmer. Die Wohnräume sind mit gepflegtem Laminat ausgestattet, während die entsprechenden Funktionsbereiche über Fliesenböden verfügen. Doppelt verglaste Fenster sowie eine erneuerte Wohnungseingangstür runden die Ausstattung ab. Ein ei",
+  "floor": 5,
+  "kind": "kauf",
+  "outdoor_space": true,
+  "parking": true,
+  "postcode": "50769",
+  "price": 249000.0,
+  "price_type": "kauf",
+  "rooms": 3.0,
+  "sqm": 74.0,
+  "title": "Gepflegte 3-Zimmer-Wohnung mit Tiefgaragenstellplatz in zentraler Lage von Köln-Chorweiler",
+  "year_built": 1981
+ },
  "kampmeyer:10060": {
   "_type": "Etagenwohnung",
   "address": "Hauptstraße 128, 51503 Rösrath-Hoffnungsthal",
@@ -1331,6 +1348,60 @@
   "address": "51105 Köln",
   "district": "",
   "postcode": "51105"
+ },
+ "vonovia:0555610002": {
+  "_vermietet": true,
+  "energy_class": "E",
+  "floor": 0,
+  "rooms": 2.0,
+  "year_built": 1958
+ },
+ "vonovia:0598070001": {
+  "_vermietet": true,
+  "energy_class": "E",
+  "floor": 0,
+  "outdoor_space": false,
+  "rooms": 3.0,
+  "sqm": 70.41,
+  "year_built": 1955
+ },
+ "wvm:in-koeln-zum-kauf-neusser-strasse-367-we-01": {
+  "address": "Neusser Straße 367, 50733 Köln",
+  "description": "Diese hochwertig geschnittene 3-Zimmer-Wohnung im Erdgeschoss überzeugt durch eine klare Grundrissstruktur und einen fließenden Übergang zwischen Innen- und Außenbereich. Beim Betreten gelangen Sie in einen zentralen Flurbereich, von dem aus alle Räume optimal erschlossen werden. Das Herzstück der Wohnung bildet der großzügige Wohn-/Ess-/Kochbereich, der durch seine Offenheit und den direkten Zugang zur Terrasse ein besonders angenehmes Wohngefühl schafft. Die angrenzende Gartenfläche erweitert den Wohnraum und bietet vielfältige Nutzungsmöglichkeiten im Freien. Die Ausstattung ist gehoben und umfasst unter anderem einen hochwertigen Parkettboden mit Fußbodenheizung, die für jeden Raum separat eingestellt werden kann. Dank elektrischer Rollläden können Sie die Lichtverhältnisse ganz einfach per Knopfdruck steuern. Durch das Farbdisplay der Video-Gegensprechanlage erkennen Sie sofort, wer vor Ihrer Tür steht. Ein vorhandener Aufzug gewährleistet einen barrierefreien Zugang zur Wohnung. Das ruhig gelegene Schlafzimmer bietet ausreichend Platz für einen großen Kleiderschrank, während ein weiteres Zimmer flexibel als Kinder-, Gäste- oder Arbeitszimmer genutzt werden kann. Besonders praktisch ist die Kombination aus modernem Duschbad und separatem WC – ideal für den Alltag. Ein Abstellraum innerhalb der Wohnung sorgt für zusätzlichen Stauraum und rundet das funktionale Raumkonzept ab.",
+  "district": "Nippes",
+  "elevator": true,
+  "energy_class": "A+",
+  "outdoor_space": true,
+  "parking": true,
+  "postcode": "50733",
+  "price": 549900.0,
+  "sqm": 81.52,
+  "year_built": 2026
+ },
+ "wvm:in-koeln-zum-kauf-neusser-strasse-367-we-19": {
+  "address": "Neusser Straße 367 a, 50733 Köln",
+  "description": "Diese 3-Zimmer-Wohnung im Erdgeschoss überzeugt durch ihren direkten Zugang zur Terrasse und einen privaten Außenbereich. Der offen gestaltete Wohn-/Ess-/Kochbereich bildet den Mittelpunkt der Wohnung und schafft eine einladende Atmosphäre. Die Terrasse erweitert den Wohnraum und bietet Platz für Erholung im Freien. Das Schlafzimmer sowie ein weiteres Zimmer bieten flexible Nutzungsmöglichkeiten. Das großzügige Duschbad ist modern ausgestattet. Ein Abstellraum sowie ein funktionaler Flur sorgen für zusätzlichen Komfort. Die Ausstattung ist gehoben und umfasst unter anderem einen hochwertigen Parkettboden mit Fußbodenheizung, die für jeden Raum separat eingestellt werden kann. Dank elektrischer Rollläden können Sie die Lichtverhältnisse ganz einfach per Knopfdruck steuern. Durch das Farbdisplay der Video-Gegensprechanlage erkennen Sie sofort, wer vor Ihrer Tür steht. Ein vorhandener Aufzug gewährleistet einen barrierefreien Zugang zur Wohnung.",
+  "district": "Nippes",
+  "elevator": true,
+  "energy_class": "A+",
+  "outdoor_space": true,
+  "parking": true,
+  "postcode": "50733",
+  "price": 482900.0,
+  "sqm": 73.51,
+  "year_built": 2026
+ },
+ "wvm:in-koeln-zum-kauf-neusser-strasse-367-we-29": {
+  "address": "Neusser Straße 367 b, 50733 Köln",
+  "description": "Diese 3-Zimmer-Wohnung kombiniert eine klare Raumstruktur mit einem attraktiven Außenbereich. Der offene Wohnraum bildet das Herzstück und öffnet sich zur Terrasse. Zwei weitere Zimmer bieten flexible Nutzungsmöglichkeiten. Ein modernes Bad sowie ein Abstellraum runden das Angebot ab. Die Ausstattung ist gehoben und umfasst unter anderem einen hochwertigen Parkettboden mit Fußbodenheizung, die für jeden Raum separat eingestellt werden kann. Dank elektrischer Rollläden können Sie die Lichtverhältnisse ganz einfach per Knopfdruck steuern. Durch das Farbdisplay der Video-Gegensprechanlage erkennen Sie sofort, wer vor Ihrer Tür steht. Ein vorhandener Aufzug gewährleistet einen barrierefreien Zugang zur Wohnung.",
+  "elevator": true,
+  "energy_class": "A+",
+  "outdoor_space": true,
+  "parking": true,
+  "postcode": "50733",
+  "price": 548900.0,
+  "sqm": 77.05,
+  "year_built": 2026
  },
  "zeitwohnen:20120": {}
 }
