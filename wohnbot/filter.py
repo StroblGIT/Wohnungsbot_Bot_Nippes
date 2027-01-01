@@ -7,12 +7,17 @@ from typing import Any
 
 from .models import Listing
 
-OUTDOOR_WORDS = ("balkon", "terrasse", "loggia", "garten", "dachterrasse", "wintergarten")
+OUTDOOR_WORDS = ("balkon", "terrasse", "loggia", "loggien", "garten", "dachterrasse", "wintergarten")
 ELEVATOR_WORDS = ("aufzug", "fahrstuhl", "personenaufzug", " lift")
 PARKING_WORDS = ("stellplatz", "garage", "tiefgarage", "carport", "duplexparker")
 WBS_REQUIRED = re.compile(r"\bwbs\b(?!\s*(nicht|kein))[^.]{0,30}(erforderlich|notwendig|benötigt|nötig|pflicht)|nur mit wbs|wohnberechtigungsschein (erforderlich|notwendig)", re.I)
 WBS_NOT_REQUIRED = re.compile(r"(kein|ohne)\s+(wbs|wohnberechtigungsschein)|wbs\s+(nicht|kein)", re.I)
 EFFICIENT_CLASSES = {"A+", "A", "B", "C"}
+# Kaufwohnung ist vermietet (kein Einzug möglich), aber nicht "unvermietet"/"nicht vermietet"
+# ("Kapitalanlage" allein reicht nicht: Neubauten werden oft auch so beworben.)
+RENTED_OUT = re.compile(r"(?<!un)(?<!nicht )\bvermietete?[nrs]?\b(?!\s+werden)", re.I)
+VACANT = re.compile(r"bezugsfrei|leerstehend|unvermietet|nicht vermietet|frei ab|frei werdend|eigennutzung", re.I)
+LEASEHOLD = re.compile(r"erbbau|erbpacht", re.I)
 
 
 @dataclass
@@ -40,6 +45,11 @@ def enrich_from_text(listing: Listing) -> Listing:
         m = re.search(r"\b(5\d{4})\b", f"{listing.address} {listing.title}")
         if m:
             listing.postcode = m.group(1)
+    if listing.kind == "kauf":
+        if RENTED_OUT.search(text) and not VACANT.search(text) and "vermietet" not in listing.flags:
+            listing.flags.append("vermietet")
+        if LEASEHOLD.search(text) and "erbbaurecht" not in listing.flags:
+            listing.flags.append("erbbaurecht")
     return listing
 
 
@@ -71,7 +81,10 @@ def evaluate(listing: Listing, crit: dict[str, Any]) -> Verdict:
     loc_text = f"{listing.district} {listing.address} {listing.title}".lower()
     districts = [d.lower() for d in crit.get("districts", [])]
     if any(d in loc_text for d in districts):
-        pass
+        # "Köln-Nippes/Mauenheim": Nippes genannt, aber auch ein Nachbarviertel -> selbst prüfen
+        if _names_other_district(listing, crit) or (
+                listing.district and not any(d in listing.district.lower() for d in districts)):
+            v.flags.append("lage_pruefen")
     elif listing.district:
         reject(f"Lage {listing.district}")
     elif _names_other_district(listing, crit):

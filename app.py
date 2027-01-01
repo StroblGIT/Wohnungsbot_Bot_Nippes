@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 import pandas as pd
 import streamlit as st
 
-from wohnbot import store
+from wohnbot import store, watch
 
 st.set_page_config(page_title="Wohnungssuche Nippes", page_icon="🏠", layout="wide")
 
@@ -29,6 +29,9 @@ FLAG_LABELS = {
     "preis_unbekannt": ("Preis?", "unknown"),
     "warmmiete_geschaetzt": ("warm geschätzt", "unknown"),
     "art_unbekannt": ("Miete/Kauf?", "unknown"),
+    "erbbaurecht": ("Erbbaurecht", "warn"),
+    "provisionsfrei": ("provisionsfrei", "plus"),
+    "vermietet": ("vermietet", "warn"),
 }
 BADGE_COLOR = {"plus": "green", "warn": "orange", "unknown": "gray"}
 KIND_LABEL = {"miete": "Miete", "kauf": "Kauf", "versteigerung": "Versteigerung"}
@@ -121,7 +124,9 @@ c4.metric("Ø €/m² Miete (Median)", fmt_num(round(med["miete"], 2), " €") i
 c5.metric("Letzter Lauf",
           pd.to_datetime(last_run).tz_convert("Europe/Berlin").strftime("%d.%m. %H:%M") if last_run else "–")
 
-tab_cards, tab_table, tab_sources = st.tabs([f"Angebote ({len(view)})", "Tabelle", "Quellen"])
+watched = watch.load_state()
+tab_cards, tab_table, tab_watch, tab_sources = st.tabs(
+    [f"Angebote ({len(view)})", "Tabelle", f"Beobachtete Seiten ({len(watched)})", "Quellen"])
 
 # --- Karten -----------------------------------------------------------------
 with tab_cards:
@@ -184,6 +189,37 @@ with tab_table:
     )
     st.download_button("Als CSV herunterladen", view[cols].to_csv(index=False).encode("utf-8"),
                        "wohnungen_nippes.csv", "text/csv")
+
+# --- Beobachtete Seiten ---------------------------------------------------------
+def _de(ts: str) -> str:
+    return pd.to_datetime(ts).tz_convert("Europe/Berlin").strftime("%d.%m.%Y %H:%M") if ts else "–"
+
+
+with tab_watch:
+    st.caption("Seiten ohne einzelne Angebote (Genossenschaften, Neubauprojekte). Der Bot meldet per Mail, "
+               "wenn sich dort etwas ändert. Die Seiten stehen in `config.yaml` unter `watch`.")
+    if not watched:
+        st.write("Noch nicht geprüft. Die Seiten werden beim nächsten Lauf zum ersten Mal abgerufen.")
+    recent = datetime.now(timezone.utc) - timedelta(days=7)
+    for name, w in watched.items():
+        changed = w.get("last_changed", "")
+        is_recent = bool(changed) and pd.to_datetime(changed) >= recent
+        with st.container(border=True):
+            st.markdown(f"#### {'🆕 ' if is_recent else ''}[{w.get('label', name)}]({w.get('url', '')})")
+            if w.get("hint"):
+                st.caption(w["hint"])
+            status = "❌ Abruf fehlgeschlagen: " + w.get("error", "") if not w.get("ok", True) else "✅ erreichbar"
+            st.markdown(f"{status} · zuletzt geprüft {_de(w.get('last_checked', ''))} · "
+                        f"**zuletzt geändert {_de(changed) if changed else 'noch nie (seit ' + _de(w.get('since', '')) + ')'}**")
+            if changed and (w.get("added") or w.get("removed")):
+                with st.expander("Was sich zuletzt geändert hat"):
+                    for a in w.get("added", []):
+                        st.markdown(f":green[+ {a}]")
+                    for r in w.get("removed", []):
+                        st.markdown(f":gray[~~{r}~~]")
+            if w.get("lines"):
+                with st.expander("Aktueller Text der Seite"):
+                    st.text("\n".join(w["lines"][:40]))
 
 # --- Quellen-Status -----------------------------------------------------------
 with tab_sources:

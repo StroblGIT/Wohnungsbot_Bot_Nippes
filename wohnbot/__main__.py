@@ -6,7 +6,7 @@ import logging
 import sys
 import traceback
 
-from . import dedup, notify, store
+from . import dedup, notify, store, watch
 from .config import load_config
 from .filter import enrich_from_text, evaluate
 from .sources import REGISTRY, Http
@@ -64,17 +64,27 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
     run_info["duplicates"] = dupes
     run_info["active"] = sum(1 for l in listings.values() if l.active and not l.duplicate_of)
 
+    # Änderungswächter (bei --only nur, wenn "watch" genannt ist)
+    changes: list[dict] = []
+    watch_state = watch.load_state()
+    if not only or "watch" in only:
+        changes, run_info["watch"] = watch.run(cfg, http, ts, watch_state)
+        if dry_run:
+            for c in changes:
+                print(f"  ~ GEÄNDERT: {c['label']}  +{c['added'][:3]}")
+
     if dry_run:
         log.info("Dry-run: nichts gespeichert. Aktiv: %d, Duplikate: %d", run_info["active"], dupes)
     else:
         store.save_listings(listings)
         store.append_run(run_info)
+        watch.save_state(watch_state)
         log.info("Gespeichert. Aktiv: %d, Duplikate: %d", run_info["active"], dupes)
         # Neu = in diesem Lauf zum ersten Mal gesehen und kein Duplikat einer bekannten Wohnung
         new = [l for lid, l in listings.items()
                if lid not in known_ids and l.active and not l.duplicate_of]
         try:
-            notify.send_new_listings(new)
+            notify.send_report(new, changes)
         except Exception as e:  # Mail-Probleme dürfen den Lauf (und den Commit) nicht verhindern
             log.error("E-Mail-Versand fehlgeschlagen: %s", e)
 

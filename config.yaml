@@ -71,3 +71,35 @@ sources:
   - ohnemakler      # Ohne-Makler.net Köln (privat)
   - gag             # GAG (städtisch, Miete)
   - zvg             # Zwangsversteigerungen Amtsgericht Köln
+  - wvm             # WvM Gruppe (Bauträger, provisionsfrei): Neubau "Das Tälchen", Neusser Str. 367
+  - cloudberry      # Cloudberry: Neubau TRIO am Nordpark, Kretzerstr. 9 (Erbbaurecht, Bezug 2028)
+  - phoenix_neubau  # Phönix: Neubau "Neues in Nippes", Knechtstedener Str. (Projektseite, 8 Wohnungen)
+  - phoenix         # Phönix Handelshaus (onOffice; Exposé-Links kaputt -> Link auf Angebotsliste)
+  - bpimmobilien    # BP Immobilien / Böhm & Plaßmann (onOffice, ~16 Seiten, Referenzen übersprungen)
+  - cakan           # Cakan Immobilien, Büro in Nippes (onOffice-Smartsite + Exposés, max. 30 je Lauf)
+  - vonovia         # Vonovia (Miete + Verkauf), Such-API von vonovia.de + Exposés (nur Eckdaten)
+  - immobiliende    # immobilien.de Köln-Listen (Cloudflare: von GitHub Actions evtl. HTTP 403, wird nicht umgangen)
+
+# Änderungswächter: Seiten ohne einzelne Angebote. Der Bot meldet per Mail und im
+# Dashboard, wenn sich der Text im Bereich `selector` ändert (wohnbot/watch.py).
+watch:
+  - name: gwg
+    label: "GWG zu Köln eG – freie Wohnungen"
+    url: "https://www.gwgzukoeln.de/mietangebote/vermietung.html"
+    selector: ".item-page"
+    hint: "Genossenschaft mit 162 Wohnungen in Nippes; vergibt vor allem an registrierte Mitglieder"
+  - name: ehrenfelder
+    label: "DIE EHRENFELDER eG – aktuelle Angebote"
+    url: "https://www.die-ehrenfelder.de/wohnungen/aktuelle-angebote"
+    selector: "main"
+    hint: "Genossenschaft mit Bestand in der Kevelaerer und Xantener Straße (Nippes)"
+  - name: neubau_nippes
+    label: "Neubau Knechtstedener Str. 24–26 (Sechzigviertel)"
+    url: "https://neubau-nippes.de/"
+    selector: "main"
+    hint: "8 Eigentumswohnungen, 2–4 Zimmer, 55–110 m², ab 398.500 €, fertig 2028; Preisliste nur auf Anfrage"
+  - name: rhein_immobilien
+    label: "Rhein-Immobilien – aufgeteilte Häuser"
+    url: "https://web.rhein-immobilien-gmbh.de/aktuelle-angebote/"
+    selector: "body"
+    hint: "Eigentumswohnungen u. a. Schwerinstr. 42, Nordstr. 53–55, Namibiastr. 28; Einzelpreise nur im PDF-Exposé"

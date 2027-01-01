@@ -70,3 +70,40 @@ def test_manual_url_handling():
     u = "https://www.immobilienscout24.de/expose/173040518?utm_medium=social&referrer=taf"
     assert clean_url(u) == "https://www.immobilienscout24.de/expose/173040518"
     assert source_id_from_url(u) == "is24-173040518"
+
+
+def test_dedup_neubau_aehnliche_einheiten_bleiben_getrennt():
+    # Sparkasse listet TRIO-Wohnung 474.900 € / 75,65 m²; Cloudberry hat 474.900 € UND 479.900 € mit 75 m²
+    spk = mk("sparkasse", "123", price=474900, sqm=75.65, first_seen="2026-12-01")
+    c11 = mk("cloudberry", "11", price=474900, sqm=75, first_seen="2027-01-01")
+    c17 = mk("cloudberry", "17", price=479900, sqm=75, first_seen="2027-01-01")
+    db = {l.id: l for l in (spk, c11, c17)}
+    assert dedup.mark_duplicates(db) == 1
+    assert c11.duplicate_of == spk.id and c17.duplicate_of == ""
+
+
+def test_dedup_aehnliches_anderes_projekt_nicht_zusammengelegt():
+    # WvM-Wohnung steht exakt im Sparkasse-Portal; eine Phönix-Wohnung ist nur ähnlich
+    spk = mk("sparkasse", "004", price=548900, sqm=77.05, first_seen="2026-12-01")
+    wvm = mk("wvm", "we29", price=548900, sqm=77.05, first_seen="2027-01-01")
+    phx = mk("phoenix_neubau", "x", price=552000, sqm=76.59, first_seen="2027-01-01")
+    db = {l.id: l for l in (spk, wvm, phx)}
+    assert dedup.mark_duplicates(db) == 1
+    assert wvm.duplicate_of == spk.id and phx.duplicate_of == ""
+
+
+def test_dedup_aehnlicher_preis_ohne_exakten_treffer_bleibt_duplikat():
+    a = mk("sparkasse", "1", price=500000, sqm=80, first_seen="2026-12-01")
+    b = mk("makler", "1", price=505000, sqm=80.5, first_seen="2027-01-01")
+    db = {l.id: l for l in (a, b)}
+    assert dedup.mark_duplicates(db) == 1 and b.duplicate_of == a.id
+
+
+def test_dedup_uebernimmt_details_vom_duplikat():
+    spk = mk("sparkasse", "1", price=474900, sqm=75.65, address="Köln", outdoor_space=None,
+             flags=["aussenbereich_unbekannt"], first_seen="2026-12-01")
+    cb = mk("cloudberry", "11", price=474900, sqm=75, address="Kretzerstraße 9, 50733 Köln", outdoor_space=True,
+            year_built=2028, flags=["erbbaurecht"], first_seen="2027-01-01")
+    dedup.mark_duplicates({l.id: l for l in (spk, cb)})
+    assert spk.address == "Kretzerstraße 9, 50733 Köln" and spk.outdoor_space is True and spk.year_built == 2028
+    assert "erbbaurecht" in spk.flags and "aussenbereich_unbekannt" not in spk.flags

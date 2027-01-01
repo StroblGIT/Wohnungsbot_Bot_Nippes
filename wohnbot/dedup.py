@@ -1,6 +1,8 @@
 """Erkennt dieselbe Wohnung auf mehreren Quellen (unscharfer Vergleich)."""
 from __future__ import annotations
 
+import re
+
 from .models import Listing
 
 SQM_TOL = 1.5        # m²
@@ -29,8 +31,17 @@ def is_same_flat(a: Listing, b: Listing) -> bool:
     return True
 
 
+def _closeness(o: Listing, l: Listing) -> tuple:
+    return (o.price != l.price, abs((o.price or 0) - (l.price or 0)), abs((o.sqm or 0) - (l.sqm or 0)))
+
+
 def mark_duplicates(listings: dict[str, Listing]) -> int:
-    """Setzt duplicate_of auf die zuerst gesehene Anzeige. Gibt Anzahl Duplikate zurück."""
+    """Setzt duplicate_of auf die zuerst gesehene Anzeige. Gibt Anzahl Duplikate zurück.
+
+    Neubauprojekte haben viele ähnliche Wohnungen (z. B. 75 m² für 474.900 € und 479.900 €).
+    Deshalb: Jede Anzeige nimmt pro Quelle höchstens ein Duplikat auf, und hat sie schon
+    eines mit exakt gleichem Preis, zählen nur ähnliche Preise nicht mehr als dieselbe Wohnung.
+    """
     active = sorted(
         (l for l in listings.values() if l.active),
         key=lambda l: (l.first_seen, l.id),
@@ -38,12 +49,46 @@ def mark_duplicates(listings: dict[str, Listing]) -> int:
     for l in listings.values():
         l.duplicate_of = ""
     originals: list[Listing] = []
-    dupes = 0
+    groups: dict[str, list[Listing]] = {}
     for lst in active:
-        match = next((o for o in originals if is_same_flat(o, lst)), None)
-        if match:
-            lst.duplicate_of = match.id
-            dupes += 1
-        else:
+        cands = [o for o in originals if is_same_flat(o, lst)]
+        if not cands:
             originals.append(lst)
-    return dupes
+            continue
+        best = min(cands, key=lambda o: _closeness(o, lst))
+        lst.duplicate_of = best.id
+        groups.setdefault(best.id, []).append(lst)
+
+    for oid, dups in groups.items():
+        orig = listings[oid]
+        confirmed = any(d.price == orig.price for d in dups)
+        taken: set[str] = set()
+        for d in sorted(dups, key=lambda d: _closeness(orig, d)):
+            if (confirmed and d.price != orig.price) or d.source in taken:
+                d.duplicate_of = ""          # doch eine eigene Wohnung
+            else:
+                taken.add(d.source)
+
+    for d in active:
+        if d.duplicate_of:
+            share_details(listings[d.duplicate_of], d)
+    return sum(1 for l in active if l.duplicate_of)
+
+
+SHARED_FLAGS = ("erbbaurecht", "vermietet", "provisionsfrei")
+STREET = re.compile(r"[a-zäöüß]{3,}(straße|strasse|str\.|weg|platz|allee|gasse|ring|wall|ufer)\b", re.I)
+
+
+def share_details(orig: Listing, dup: Listing) -> None:
+    """Die sichtbare Anzeige übernimmt, was ein Duplikat genauer weiß (Adresse, Merkmale, Hinweise)."""
+    for f in SHARED_FLAGS:
+        if f in dup.flags and f not in orig.flags:
+            orig.flags.append(f)
+    if STREET.search(dup.address or "") and not STREET.search(orig.address or ""):
+        orig.address = dup.address
+    for attr, unknown_flag in (("outdoor_space", "aussenbereich_unbekannt"), ("elevator", "aufzug_unbekannt"),
+                               ("parking", ""), ("year_built", ""), ("energy_class", "")):
+        if getattr(orig, attr) in (None, "") and getattr(dup, attr) not in (None, ""):
+            setattr(orig, attr, getattr(dup, attr))
+            if unknown_flag in orig.flags:
+                orig.flags.remove(unknown_flag)

@@ -96,3 +96,22 @@ def test_text_anreicherung_und_pluspunkte():
 
 def test_versteigerung_verkehrswert():
     assert evaluate(mk(kind="versteigerung", price_type="verkehrswert", price=450000), CRIT).keep
+
+
+def test_nippes_mit_nachbarviertel_im_titel_wird_markiert():
+    l = mk(title="2-Zi-Wohnung Köln-Nippes/Mauenheim", district="", postcode="50739")
+    v = evaluate(l, CRIT)
+    assert v.keep and "lage_pruefen" in v.flags
+    l = mk(title="Schöne Wohnung in Nippes", district="Mauenheim", postcode="50739")
+    v = evaluate(l, CRIT)
+    assert v.keep and "lage_pruefen" in v.flags
+    assert "lage_pruefen" not in evaluate(mk(title="Altbau in Nippes"), CRIT).flags
+
+
+def test_koordinaten_ausserhalb_verworfen():
+    assert not evaluate(mk(district="außerhalb (laut Koordinaten)", postcode="50739"), CRIT).keep
+
+
+def test_loggien_zaehlen_als_aussenbereich():
+    l = enrich_from_text(mk(title="3,5-Zimmer mit zwei Loggien", outdoor_space=None))
+    assert l.outdoor_space is True

@@ -21,7 +21,7 @@ python -m venv .venv
 Alles steht in [`config.yaml`](config.yaml): Preise, m², Zimmer, Stadtteil/PLZ, Muss-Kriterien, Pluspunkte und aktive Quellen.
 Muss-Kriterien greifen nur, wenn die Quelle die Angabe sicher liefert. Unbekannte Werte führen nicht zum Ausschluss, sondern zu einem grauen Hinweis im Dashboard (z. B. „Balkon?“).
 
-## Quellen (Stand 2026-12-07)
+## Quellen (Stand 2027-01-01)
 
 | Quelle | Was | Technik |
 |---|---|---|
@@ -37,17 +37,35 @@ Muss-Kriterien greifen nur, wenn die Quelle die Angabe sicher liefert. Unbekannt
 | `zeitwohnen` | zeitwohnen.de, möbliert auf Zeit, ganz Köln (PLZ von der Detailseite) | HTML |
 | `ohnemakler` | Ohne-Makler.net Köln (private Anbieter) | HTML |
 | `gag` | GAG (städtische Wohnungsgesellschaft), Miete | HTML |
-| `zvg` | Zwangsversteigerungen beim Amtsgericht Köln (nur die Liste; Detailseiten sind per robots.txt gesperrt) | Formular-POST |
+| `zvg` | Zwangsversteigerungen beim Amtsgericht Köln (nur die Liste; Detailseiten sind per robots.txt gesperrt). Seit 23.12.2026 Timeout aus GitHub Actions | Formular-POST |
+| `wvm` | WvM Gruppe (Bauträger, provisionsfrei), u. a. Neubau „Das Tälchen“, Neusser Str. 367 | HTML + Detailseiten für Karten ohne Stadtteil |
+| `cloudberry` | Cloudberry, Neubau „TRIO am Nordpark“, Kretzerstr. 9 (Erbbaurecht, Bezug 2028) | JS-Array `allObjects` in der Seite |
+| `phoenix_neubau` | Phönix Handelshaus, Neubau „Neues in Nippes“, Knechtstedener Str. (vermutlich dasselbe Projekt wie neubau-nippes.de) | Projektseite (Elementor) |
+| `phoenix`, `bpimmobilien` | Phönix Handelshaus und BP Immobilien (Böhm & Plaßmann) | onOffice-Plugin; BP blättert über `/page/N/`, Referenzen und verkaufte Objekte werden übersprungen |
+| `cakan` | Cakan Immobilien (Büro in Nippes) | onOffice-Smartsite + Exposés (max. 30 pro Lauf) |
+| `vonovia` | Vonovia, Miete und Verkauf (Verkauf meist vermietete Wohnungen) | Such-API von vonovia.de (Token ohne Login) + Exposés; nur Eckdaten, keine Texte/Bilder |
+| `immobiliende` | immobilien.de, Köln-Listen (überschneidet sich stark mit Ohne-Makler) | ld+json in der Seite; Cloudflare kann GitHub Actions mit 403 sperren, das wird nicht umgangen |
 
 **Bewusst nicht dabei:**
 - ImmoScout24, Immowelt und Kleinanzeigen: Ihre Nutzungsbedingungen verbieten Scraper.
 - S-Immobilienpartner (Sparkasse KölnBonn) und Rudkowski & Hag: Bot-Sperre („Sicherheitscheck“), wird nicht umgangen. S-Immobilienpartner ist teilweise über `sparkasse` abgedeckt.
 - Philipp Weiß Immobilien: keine eigene Angebotsliste; die Angebote erscheinen im Sparkassen-Portal.
-- Cloudberry „TRIO am Nordpark“: Neubauprojekt ohne Einzelliste; die Einheiten erscheinen im Sparkassen-Portal.
 - FALC Köln, Schmidt Immobilien Köln: keine funktionierende Webseite gefunden.
-- Volksbank/VR, Dahler, Vonovia: brauchen JavaScript und sind für Phase 2 mit Playwright vorgesehen.
-- Kölner Wohnungsgenossenschaft: veröffentlicht nur über ImmoScout24.
-- Erbbauverein: veröffentlicht keine Angebote online, nur Anfrage per Mail.
+- Volksbank Köln Bonn, PlanetHome (beide über Wohnglück), immobilie1.de, McMakler, neubaukompass.de, Wunderflats, markt.de: Nutzungsbedingungen verbieten automatisierte Abfragen. Dahler: nur JavaScript, robots.txt sperrt die API.
+- Greif & Contzen (fast nur Gewerbe, Filter per robots.txt gesperrt), Höppner (robots.txt sperrt alle Bots), meinestadt.de, RE/MAX, regionalimmobilien24 (Bot-Sperren).
+- LEG, Aachener SWG, Vivawest: kein Bestand im Stadtteil Nippes.
+- Kölner Wohnungsgenossenschaft, Baugelast, Antoniter: veröffentlichen nur über ImmoScout24.
+- Erbbauverein: veröffentlicht keine Angebote online, nur Anfrage per Mail an vermietung@erbbauverein.de.
+
+**Änderungswächter** (`watch:` in `config.yaml`, Modul `wohnbot/watch.py`): Für Seiten ohne einzelne Angebote merkt sich der Bot den Text und meldet Änderungen per Mail und im Dashboard-Reiter „Beobachtete Seiten“. Der erste Abruf legt nur den Vergleichsstand an.
+- GWG zu Köln eG (162 Wohnungen in Nippes), DIE EHRENFELDER eG, Neubau Knechtstedener Str. 24–26 (neubau-nippes.de), Rhein-Immobilien (aufgeteilte Häuser in Nippes).
+
+**Selbst erledigen (Wartelisten):**
+- GWG zu Köln eG: Mitglied werden und als Mietinteressent registrieren (Anteile ca. 2.000 € für 65 m², zurück beim Austritt, plus 100 € Eintritt): https://www.gwgzukoeln.de/mietangebote/mitgliedschaft.html
+- DIE EHRENFELDER eG: Mitgliedschaft erfragen: https://www.die-ehrenfelder.de/wohnungen/aktuelle-angebote
+- Mieterschutz eG: derzeit Aufnahmestopp.
+
+**Duplikate:** Dieselbe Wohnung auf mehreren Quellen wird zusammengelegt (m² ±1,5, Preis ±3 %, gleiche Zimmerzahl und PLZ). Bei Neubauten mit vielen ähnlichen Wohnungen gilt: pro Quelle höchstens ein Duplikat je Wohnung, und ein exakt gleicher Preis hat Vorrang. Die sichtbare Anzeige übernimmt Adresse, Merkmale und die Hinweise „Erbbaurecht“, „vermietet“ und „provisionsfrei“ von ihren Duplikaten.
 
 **Annahmen:**
 - Bei KSK, Von Poll und Ohne-Makler gilt der Mietpreis als Kaltmiete. Die Warmmiete wird mit 3,50 €/m² Nebenkosten geschätzt und im Dashboard als „warm geschätzt“ markiert.
